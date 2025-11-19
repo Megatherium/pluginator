@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "seleneLinter": {
+      "type": "stdio",
+      "command": "/home/horst/.mcp/selene/serve",
+      "args": [],
+      "env": {}
+    }
+  }
+}

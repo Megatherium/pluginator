@@ -1,0 +1,57 @@
+Reddit - The heart of the internet
+Skip to main content
+r/neovim
+113K
+visitors and
+1K
+contributions per week
+Create Post
+Feed
+About
+Best
+Best
+Hot
+New
+Top
+Rising
+Card
+Compact
+Community highlights
+Monthly Dotfile Review Thread
+votes •  comments
+Weekly 101 Questions Thread
+votes •  comments
+Announcing blink-bibtex
+u/krisniem
+•
+Announcing blink-bibtex
+Plugin
+Note: repo renamed https://github.com/krissen/blink-cmp-bibtex and the module to blink-cmp-bibtex
+blink-cmp-bibtex, a small plugin that adds BibTeX completion support to blink.cmp.
+Most people probably rely on vimtex and omni completion for BibTeX already, so wrote this mainly for my personal peace of mind and sense of completeness.
+"Why would I use this instead of VimTex?"Honestly, you're probably better off with VimTex! But in case you're not using it, or want to leverage your bib-files for autocompletion of @bibkeys in md-files, maybe there's reason enough to give it a shot. 🤷‍♂️
+The plugin is still in early days, but it seems to work reasonably well so far. It can be used both in LaTeX and Markdown workflows.
+I’m mentioning it here in case someone happens to be interested.
+First time tried Snacks, It is way faster than telescope + fzf-native ,  Tested on ~/ home dir! 😱
+u/siduck13
+•
+First time tried Snacks, It is way faster than telescope + fzf-native ,  Tested on ~/ home dir! 😱
+Discussion
+Project build setup
+u/Sshorty4
+•
+Project build setup
+Discussion
+Hi fellow nvimers,
+So I just want to understand how people usually do the build stuff in nvim environment.
+I have keymaps for `pb` ([P]roject [B]uild) or `pd` ([P]roject [D]ebug) for the main project I'm working on.
+But if I have different language from my main one I usually just open a small tmux pane and run `go run .` or `rust ...` or `npm start` or whatever in terminal.
+How do ya'll have setup build keymaps or something for your environment based on which language you're using?
+I'm thinking of creating a `project.lua` file where I load all my plugins and conditionally set keymaps.
+For now the way I work is fine as my work project is set up to have quick keymaps like I mentioned where other projects are not that huge for me to manually run them in terminal but would be nice to have a single setup I imagine.
+It doesn't have to be in nvim either it could be a tmux binding but I just want to know how most of y'all have your setup working
+See Reddit in...
+Reddit App
+Open
+Browser
+Continue

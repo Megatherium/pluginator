@@ -1,0 +1,18 @@
+version: "3.8"
+
+services:
+  postgres:
+    image: pgvector/pgvector:pg15
+    env_file:
+      - .env
+    volumes:
+      - ./docker/database:/var/lib/postgresql/data
+    ports:
+      - "$POSTGRES_PORT:5432"
+    restart: unless-stopped
+    networks:
+      - pluginator-network
+
+networks:
+  pluginator-network:
+    driver: bridge

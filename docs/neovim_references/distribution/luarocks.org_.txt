@@ -1,0 +1,33 @@
+LuaRocks - The Lua package manager
+LuaRocks is the package manager for Lua modules.
+It allows you to create and install Lua modules as self-contained packages
+called rocks. You can download and install LuaRocks on Unix and Windows. Get started
+LuaRocks is free software and uses the same license as Lua.
+Recent Modules (View all) (Recent versions)iso3166 by jxtrt —  downloads: 0ISO 3166 reference library for Luatree-sitter-snl by neorocks —  downloads: 58tree-sitter parser and Neovim queries for snltree-sitter-rifleconf by neorocks —  downloads: 58tree-sitter parser and Neovim queries for rifleconftree-sitter-kitty by neorocks —  downloads: 59tree-sitter parser and Neovim queries for kittyngx_aws_token by whitfin —  downloads: 39A Lua module for OpenResty to simplify proxying to AWS servicesMost Downloaded (This week)lua-cjson by OpenResty —  downloads: 23mFast JSON encoding/parsing support for LuaLuaFileSystem by hisham —  downloads: 12mFile System Library for the Lua Programming Languagelua-resty-http by pintsized —  downloads: 9.1mLua HTTP client cosocket driver for OpenResty / ngx_lua.lua-resty-jwt by cdbattags —  downloads: 8.2mJWT for ngx_lua and LuaJIT.LuaSocket by lunarmodules —  downloads: 6.7mNetwork support for the Lua languageView Modules by Labelsaudio, authentication, awesome, aws, base-n, batteries, bitwise, commandline, compression, crypto, database, datastructure, dbus, debug, dns, doc, email, event, feed, ffi, filesystem, game, git, gui, haml, html, http, i18n, image, ini, irc, jit, json, kong, lapis, lint, linux, logs, love, lpeg, markdown, math, messagepack, metalua, midi, mjolnir, moonscript, mpi, neovim, network, nginx, object, openresty, posix, redis, regexp, rocks, search, security, serialization, spreadsheet, statemachine, strict, template, test, threads, time, torch, unicode, vim, web, wiki, windows, wsapi, xml, yaml, zeromqDaily Module Downloads (More graphs & stats)
+Quick Start
+Installing LuaRocks in a Unix system:
+$ wget https://luarocks.org/releases/luarocks-3.12.2.tar.gz
+$ tar zxpf luarocks-3.12.2.tar.gz
+$ cd luarocks-3.12.2
+$ ./configure && make && sudo make install
+$ sudo luarocks install luasocket
+$ lua
+Lua 5.3.5 Copyright (C) 1994-2018 Lua.org, PUC-Rio
+> require "socket"
+On Windows? Installation instructions for Windows.
+Contributing Modules
+Anyone can upload and host Lua modules.
+Register an account and upload a .rockspec to create a new module. If your
+module name is not taken it will be added to the root manifest.
+After you have uploaded a .rockspec, you can upload .rock files for a
+specific version by going to the version’s page. Rock files ensure that your
+module will be installable as long as this site is up.
+The most recent version of LuaRocks supports uploading modules with the
+upload command:
+$ luarocks upload my_thing-1.0-1.rockspec
+For older LuaRocks installations, you can use moonrocks:
+$ luarocks install moonrocks
+$ moonrocks upload my_thing-1.0-1.rockspec
+Read more on the About Page.
+Home · Search · Root Manifest · Manifests · Modules · Changes · About@luarocksorg · 6ae6d4a
+· Source · Issues

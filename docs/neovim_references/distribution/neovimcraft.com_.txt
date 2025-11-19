@@ -1,0 +1,8079 @@
+neovimcraft
+neovimcraft
+plugins
+configs
+about
+neovimcraft
+plugins
+configs
+about
+nvim.sh
+Search for plugins in the terminal
+pgs.sh
+Host static sites on our global platform using SSH
+tuns.sh
+Host public web services on localhost using SSH
+prose.sh
+Serve your blog using SSH
+bower.sh
+My personal blog
+Search through our curated list of neovim plugins.
+Submit a plugin
+colorscheme x 139
+treesitter-colorschemes x 119
+utility x 114
+programming-languages-support x 87
+editing-support x 86
+lsp x 69
+bars-and-lines x 41
+git x 39
+preconfigured-configuration x 36
+ai x 32
+markdown-and-latex x 31
+plugin x 31
+terminal-integration x 30
+split-and-window x 28
+motion x 28
+code-runner x 28
+note-taking x 27
+formatting x 26
+neovim-lua-development x 24
+file-explorer x 23
+marks x 21
+statusline x 21
+debugging x 21
+keybinding x 19
+search x 18
+color x 16
+project x 16
+fuzzy-finder x 15
+media x 15
+comment x 14
+golang x 13
+game x 13
+web-development x 13
+tmux x 12
+indent x 11
+scrolling x 11
+external x 11
+session x 11
+syntax x 10
+snippet x 10
+tabline x 10
+colorscheme-switchers x 10
+plugin-manager x 9
+remote-development x 9
+github x 8
+test x 8
+completion x 7
+diagnostics x 7
+startup x 7
+fennel x 7
+language x 7
+colorscheme-creation x 6
+register x 6
+scrollbar x 6
+quickfix x 5
+animation x 5
+boilerplate x 5
+cursorline x 4
+competitive-programming x 4
+command-line x 4
+dependency-management x 4
+csv-files x 4
+tree-sitter-based x 4
+icon x 3
+version-manager x 3
+database x 3
+os-specific x 3
+workflow x 2
+treesitter-based x 2
+text-object x 2
+tree-sitter-supported-colorscheme x 2
+yaml x 2
+telescope x 2
+lua-colorscheme x 2
+starter-templates x 2
+deployment x 2
+php x 2
+lsp-installer x 1
+mouse x 1
+discord x 1
+integration x 1
+rich-presence x 1
+folding x 1
+gitlab x 1
+buffer x 1
+gist x 1
+python x 1
+jupyter x 1
+powershell x 1
+jj x 1
+navigation x 1
+assembly x 1
+nvim.sh
+Search for plugins in the terminal
+pgs.sh
+Host static sites on our global platform using SSH
+tuns.sh
+Host public web services on localhost using SSH
+prose.sh
+Serve your blog using SSH
+bower.sh
+My personal blog
+1136 results
+stars
+created
+updated
+nvim-lua/kickstart.nvim
+28,245
+83
+created 2022-06-23 /
+updated 2025-05-22
+A launch point for your personal nvim configuration
+preconfigured-configuration
+siduck76/NvChad
+27,489
+1
+created 2021-03-07 /
+updated 2025-11-06
+Blazing fast Neovim framework providing solid defaults and a beautiful UI, enhancing your neovim experience.
+preconfigured-configuration
+LazyVim/LazyVim
+23,896
+14
+created 2022-12-30 /
+updated 2025-11-11
+Neovim config for the lazy
+preconfigured-configuration
+folke/lazy.nvim
+19,424
+40
+created 2022-11-20 /
+updated 2025-11-06
+💤 A modern plugin manager for Neovim
+plugin-manager
+LunarVim/LunarVim
+19,164
+37
+created 2018-08-16 /
+updated 2025-06-05
+🌙 LunarVim is an IDE layer for Neovim. Completely free and community driven.
+preconfigured-configuration
+nvim-telescope/telescope.nvim
+18,595
+494
+created 2020-07-15 /
+updated 2025-11-12
+Find, Filter, Preview, Pick. All lua, all the time.
+fuzzy-finder
+yetone/avante.nvim
+16,460
+81
+created 2024-08-14 /
+updated 2025-11-12
+Use your Neovim like using Cursor AI IDE!
+ai
+AstroNvim/AstroNvim
+13,904
+1
+created 2022-02-02 /
+updated 2025-11-13
+AstroNvim is an aesthetic and feature-rich neovim config that is extensible and easy to use with a great set of plugins
+preconfigured-configuration
+neovim/nvim-lspconfig
+12,972
+31
+created 2019-11-13 /
+updated 2025-11-16
+Quickstart configs for Nvim LSP
+lsp
+nvim-treesitter/nvim-treesitter
+12,826
+280
+created 2020-04-18 /
+updated 2025-05-24
+Nvim Treesitter configurations and abstraction layer
+syntax
+williamboman/mason.nvim
+9,742
+260
+created 2022-07-06 /
+updated 2025-11-13
+Portable package manager for Neovim that runs everywhere Neovim runs. Easily install and manage LSP servers, DAP servers, linters, and formatters.
+lsplsp-installer
+hrsh7th/nvim-cmp
+9,194
+299
+created 2021-06-29 /
+updated 2025-11-15
+A completion plugin for neovim coded in Lua.
+completion
+ThePrimeagen/harpoon
+8,683
+144
+created 2020-11-04 /
+updated 2024-08-29
+null
+marks
+nvim-mini/mini.nvim
+8,345
+31
+created 2021-06-18 /
+updated 2025-11-14
+Library of 40+ independent Lua modules improving Neovim experience with minimal effort
+split-and-window
+nvim-tree/nvim-tree.lua
+8,181
+97
+created 2020-02-04 /
+updated 2025-11-10
+A file explorer tree for neovim written in lua
+file-explorer
+folke/tokyonight.nvim
+7,594
+10
+created 2021-04-16 /
+updated 2025-11-05
+🏙  A clean, dark Neovim theme written in Lua, with support for lsp, treesitter and lots of plugins. Includes additional themes for Kitty, Alacritty, iTerm and Fish.
+colorschemetreesitter-colorschemes
+iamcco/markdown-preview.nvim
+7,540
+254
+created 2018-10-23 /
+updated 2023-10-16
+markdown preview plugin for (neo)vim
+programming-languages-supportmarkdown-and-latex
+nvim-lualine/lualine.nvim
+7,523
+257
+created 2020-12-30 /
+updated 2025-10-16
+A blazing fast and easy to configure neovim statusline plugin written in pure lua.
+bars-and-linesstatusline
+nvim-neorg/neorg
+7,121
+208
+created 2021-04-11 /
+updated 2025-10-30
+Modernity meets insane extensibility. The future of organizing your life in Neovim.
+note-taking
+catppuccin/nvim
+6,962
+14
+created 2021-08-17 /
+updated 2025-11-14
+🍨 Soothing pastel theme for (Neo)vim
+colorschemetreesitter-colorschemes
+mfussenegger/nvim-dap
+6,760
+33
+created 2020-04-14 /
+updated 2025-11-11
+Debug Adapter Protocol client implementation for Neovim
+debugging
+folke/which-key.nvim
+6,719
+32
+created 2021-04-28 /
+updated 2025-10-28
+💥   Create key bindings that stick. WhichKey helps you remember your Neovim keymaps, by showing available keybindings in a popup as you type.
+keybinding
+folke/trouble.nvim
+6,544
+15
+created 2021-04-21 /
+updated 2025-10-31
+🚦 A pretty diagnostics, references, telescope results, quickfix and location list to help you solve all the trouble your code is causing.
+lspdiagnostics
+folke/snacks.nvim
+6,491
+25
+created 2024-11-02 /
+updated 2025-11-15
+🍿 A collection of QoL plugins for Neovim
+fuzzy-finder
+lewis6991/gitsigns.nvim
+6,339
+46
+created 2020-10-18 /
+updated 2025-11-16
+Git integration for buffers
+git
+stevearc/oil.nvim
+5,883
+115
+created 2022-12-15 /
+updated 2025-10-19
+Neovim file explorer: edit your filesystem like a buffer
+file-explorer
+olimorris/codecompanion.nvim
+5,636
+20
+created 2023-12-27 /
+updated 2025-11-16
+✨ AI Coding, Vim Style
+ai
+rebelot/kanagawa.nvim
+5,612
+82
+created 2021-12-20 /
+updated 2025-10-15
+NeoVim dark colorscheme inspired by the colors of the famous painting by Katsushika Hokusai.
+colorschemetreesitter-colorschemes
+saghen/blink.cmp
+5,585
+114
+created 2024-07-30 /
+updated 2025-11-14
+Performant, batteries-included completion plugin for Neovim
+completion
+folke/noice.nvim
+5,440
+24
+created 2022-09-21 /
+updated 2025-11-03
+💥 Highly experimental plugin that completely replaces the UI for messages, cmdline and the popupmenu.
+utility
+akinsho/toggleterm.nvim
+5,212
+82
+created 2020-08-17 /
+updated 2025-03-09
+A neovim lua plugin to help easily manage multiple terminal windows
+terminal-integration
+sindrets/diffview.nvim
+5,087
+119
+created 2021-05-01 /
+updated 2024-06-13
+Single tabpage interface for easily cycling through diffs for all modified files for any git rev.
+git
+nvim-neo-tree/neo-tree.nvim
+5,018
+169
+created 2021-12-12 /
+updated 2025-11-14
+Neovim plugin to manage the file system and other tree like structures.
+file-explorer
+NeogitOrg/neogit
+4,956
+154
+created 2020-06-18 /
+updated 2025-11-12
+An interactive and powerful Git interface for Neovim, inspired by Magit
+git
+ggandor/leap.nvim
+4,935
+38
+created 2022-03-13 /
+updated 2025-11-11
+Neovim's answer to the mouse 🦘
+motion
+lukas-reineke/indent-blankline.nvim
+4,797
+23
+created 2020-04-11 /
+updated 2025-03-17
+Indent guides  for Neovim
+formattingindent
+stevearc/conform.nvim
+4,662
+79
+created 2023-08-24 /
+updated 2025-11-17
+Lightweight yet powerful formatter plugin for Neovim
+formatting
+numToStr/Comment.nvim
+4,513
+76
+created 2021-10-02 /
+updated 2024-06-09
+:brain: :muscle: // Smart and powerful comment plugin for neovim. Supports treesitter, dot repeat, left-right/up-down motions, hooks, and more
+editing-supportcomment
+L3MON4D3/LuaSnip
+4,153
+119
+created 2021-03-19 /
+updated 2025-11-03
+Snippet Engine for Neovim written in Lua.
+snippet
+akinsho/bufferline.nvim
+4,125
+91
+created 2020-05-07 /
+updated 2025-01-14
+A snazzy bufferline for Neovim
+bars-and-linestabline
+jackMort/ChatGPT.nvim
+4,010
+113
+created 2022-12-10 /
+updated 2024-10-12
+ChatGPT Neovim Plugin: Effortless Natural Language Generation with OpenAI's ChatGPT API
+ai
+kylechui/nvim-surround
+4,007
+9
+created 2022-04-29 /
+updated 2025-10-25
+Add/change/delete surrounding delimiter pairs with ease. Written with :heart: in Lua.
+syntax
+folke/todo-comments.nvim
+3,933
+16
+created 2021-05-10 /
+updated 2025-11-10
+✅  Highlight, list and search todo comments in your projects
+editing-supportcomment
+ibhagwan/fzf-lua
+3,871
+7
+created 2021-07-10 /
+updated 2025-11-16
+Improved fzf.vim written in lua
+fuzzy-finder
+windwp/nvim-autopairs
+3,856
+13
+created 2021-01-09 /
+updated 2025-10-12
+autopairs for neovim written in lua
+editing-support
+zbirenbaum/copilot.lua
+3,839
+23
+created 2022-04-02 /
+updated 2025-11-14
+Fully featured & enhanced replacement for copilot.vim complete with API for interacting with Github Copilot
+completion
+EdenEast/nightfox.nvim
+3,796
+33
+created 2021-07-20 /
+updated 2025-02-09
+🦊A highly customizable theme for vim and neovim with support for lsp, treesitter and a variety of plugins.
+colorschemetreesitter-colorschemes
+ms-jpq/coq_nvim
+3,744
+186
+created 2020-07-15 /
+updated 2025-10-11
+Fast as FUCK nvim completion. SQLite, concurrent scheduler, hundreds of hours of optimization.
+completion
+MeanderingProgrammer/render-markdown.nvim
+3,715
+3
+created 2024-03-18 /
+updated 2025-11-16
+Plugin to improve viewing Markdown files in Neovim
+programming-languages-supportmarkdown-and-latex
+nvimdev/lspsaga.nvim
+3,710
+101
+created 2020-12-15 /
+updated 2025-06-25
+improve neovim lsp experience
+lsp
+folke/flash.nvim
+3,691
+20
+created 2023-06-08 /
+updated 2025-10-28
+Navigate your code with search labels, enhanced character motions and Treesitter integration
+motion
+sainnhe/everforest
+3,676
+7
+created 2019-03-03 /
+updated 2025-11-12
+🌲 Comfortable & Pleasant Color Scheme for Vim
+colorschemetreesitter-colorschemes
+nvim-orgmode/orgmode
+3,569
+112
+created 2021-05-13 /
+updated 2025-11-05
+Orgmode clone written in Lua for Neovim 0.11.0+.
+note-taking
+m4xshen/hardtime.nvim
+3,513
+12
+created 2023-04-24 /
+updated 2025-09-13
+Break bad habits, master Vim motions
+workflow
+rcarriga/nvim-notify
+3,480
+73
+created 2021-07-30 /
+updated 2025-09-06
+A fancy, configurable, notification manager for NeoVim
+utility
+justinmk/vim-sneak
+3,455
+17
+created 2013-09-21 /
+updated 2025-11-16
+The missing motion for Vim :athletic_shoe:
+pluginmotion
+CopilotC-Nvim/CopilotChat.nvim
+3,427
+18
+created 2023-12-11 /
+updated 2025-11-09
+Chat with GitHub Copilot in Neovim
+ai
+ThePrimeagen/refactoring.nvim
+3,426
+14
+created 2021-07-20 /
+updated 2025-10-21
+The Refactoring library based off the Refactoring book by Martin Fowler
+treesitter-basedprogramming-languages-supportediting-support
+ayamir/nvimdots
+3,303
+10
+created 2021-06-19 /
+updated 2025-11-15
+A well configured and structured Neovim.
+preconfigured-configuration
+nvim-lua/plenary.nvim
+3,300
+156
+created 2020-04-10 /
+updated 2025-07-26
+plenary: full; complete; entire; absolute; unqualified. All the lua functions I don't want to write twice.
+neovim-lua-development
+rcarriga/nvim-dap-ui
+3,199
+102
+created 2021-03-18 /
+updated 2025-07-09
+A UI for nvim-dap
+debugging
+nvimtools/none-ls.nvim
+3,171
+7
+created 2023-08-30 /
+updated 2025-11-06
+null-ls.nvim reloaded / Use Neovim as a language server to inject LSP diagnostics, code actions, and more via Lua.
+lsp
+OXY2DEV/markview.nvim
+3,064
+3
+created 2024-06-25 /
+updated 2025-11-16
+A hackable markdown, Typst, latex, html(inline) & YAML previewer for Neovim
+programming-languages-supportmarkdown-and-latex
+nvim-treesitter/nvim-treesitter-context
+3,018
+15
+created 2020-10-19 /
+updated 2025-11-10
+Show code context
+editing-support
+pwntester/octo.nvim
+3,002
+205
+created 2020-09-26 /
+updated 2025-11-15
+Edit and review GitHub issues and pull requests from the comfort of your favorite editor
+gitgithub
+nvim-neotest/neotest
+2,954
+95
+created 2022-01-02 /
+updated 2025-11-08
+An extensible framework for interacting with tests within NeoVim.
+test
+rose-pine/neovim
+2,843
+3
+created 2021-05-18 /
+updated 2025-11-12
+Soho vibes for Neovim
+colorschemetreesitter-colorschemes
+kevinhwang91/nvim-ufo
+2,815
+43
+created 2022-06-01 /
+updated 2025-10-06
+Not UFO in the sky, but an ultra fold in Neovim.
+utility
+nvimdev/dashboard-nvim
+2,716
+74
+created 2020-06-07 /
+updated 2025-08-31
+vim dashboard
+startup
+mrcjkb/rustaceanvim
+2,679
+22
+created 2021-05-11 /
+updated 2025-11-13
+🦀 Supercharge your Rust experience in Neovim! A heavily modified fork of rust-tools.nvim
+lsp
+romgrk/barbar.nvim
+2,604
+28
+created 2020-10-22 /
+updated 2025-10-20
+The neovim tabline plugin.
+bars-and-linestabline
+nvim-treesitter/nvim-treesitter-textobjects
+2,579
+122
+created 2020-09-20 /
+updated 2025-10-30
+null
+syntax
+rafamadriz/friendly-snippets
+2,577
+57
+created 2021-03-27 /
+updated 2025-04-29
+Set of preconfigured snippets for different languages.
+snippet
+nvim-tree/nvim-web-devicons
+2,540
+18
+created 2020-05-29 /
+updated 2025-10-25
+Provides Nerd Font icons (glyphs) for use by neovim plugins
+icon
+mfussenegger/nvim-lint
+2,535
+39
+created 2021-02-14 /
+updated 2025-11-15
+An asynchronous linter plugin for Neovim complementary to the built-in Language Server Protocol support.
+lsp
+ray-x/go.nvim
+2,535
+100
+created 2021-03-10 /
+updated 2025-11-06
+G'day Nvimer, Joyful Gopher: Explore the Feature-Packed Go Plugin for Neovim
+programming-languages-supportgolang
+RRethy/vim-illuminate
+2,414
+8
+created 2018-07-27 /
+updated 2025-05-24
+illuminate.vim - (Neo)Vim plugin for automatically highlighting other uses of the word under the cursor using either LSP, Tree-sitter, or regex matching.
+bars-and-linescursorline
+j-hui/fidget.nvim
+2,397
+17
+created 2022-01-21 /
+updated 2025-10-23
+💫  Extensible UI for Neovim notifications and LSP progress messages.
+lsp
+projekt0n/github-nvim-theme
+2,384
+26
+created 2021-06-21 /
+updated 2024-12-31
+GitHub's Neovim themes
+colorschemetreesitter-colorschemes
+sainnhe/gruvbox-material
+2,378
+8
+created 2019-07-20 /
+updated 2025-11-07
+Gruvbox with Material Palette
+colorschemetreesitter-colorschemes
+ellisonleao/gruvbox.nvim
+2,375
+28
+created 2020-11-02 /
+updated 2025-09-04
+Lua port of the most famous vim colorscheme
+colorschemetreesitter-colorschemes
+nvim-pack/nvim-spectre
+2,321
+12
+created 2021-03-28 /
+updated 2025-05-12
+Find the enemy and replace them with dark power.
+search
+ray-x/lsp_signature.nvim
+2,295
+90
+created 2021-02-27 /
+updated 2025-11-12
+LSP signature hint as you type
+lsp
+goolord/alpha-nvim
+2,282
+38
+created 2021-09-01 /
+updated 2025-10-28
+a lua powered greeter like vim-startify / dashboard-nvim
+startup
+stevearc/aerial.nvim
+2,138
+68
+created 2020-09-19 /
+updated 2025-09-27
+Neovim plugin for a code outline window
+lsp
+kdheepak/lazygit.nvim
+2,090
+48
+created 2020-04-03 /
+updated 2025-09-11
+Plugin for calling lazygit from within neovim.
+git
+Eandrju/cellular-automaton.nvim
+2,062
+13
+created 2022-11-13 /
+updated 2025-01-31
+A useless plugin that might help you cope with stubbornly broken tests or overall lack of sense in life. It lets you execute aesthetically pleasing, cellular automaton animations based on the content of neovim buffer.
+game
+folke/zen-mode.nvim
+2,053
+14
+created 2021-05-17 /
+updated 2025-10-28
+🧘  Distraction-free coding for Neovim
+editing-support
+sbdchd/neoformat
+2,046
+130
+created 2016-03-14 /
+updated 2025-07-29
+:sparkles: A (Neo)vim plugin for formatting code.
+formatting
+Olical/conjure
+2,008
+92
+created 2018-09-30 /
+updated 2025-11-09
+Interactive evaluation for Neovim (Clojure, Fennel, Scheme, Python, JavaScript, PHP, R, Lua, Rust and more!)
+fennel
+windwp/nvim-ts-autotag
+2,006
+9
+created 2021-03-07 /
+updated 2025-09-10
+Use treesitter to auto close and auto rename html tag
+editing-support
+MunifTanjim/nui.nvim
+1,964
+29
+created 2021-07-09 /
+updated 2025-06-08
+UI Component Library for Neovim.
+neovim-lua-development
+rest-nvim/rest.nvim
+1,964
+41
+created 2021-05-05 /
+updated 2025-10-07
+A very fast, powerful, extensible and asynchronous Neovim HTTP client written in Lua.
+programming-languages-supportweb-development
+kevinhwang91/nvim-bqf
+1,960
+16
+created 2020-10-01 /
+updated 2025-11-16
+Better quickfix window in Neovim, polish old quickfix window.
+debuggingquickfix
+karb94/neoscroll.nvim
+1,921
+11
+created 2021-03-27 /
+updated 2024-12-06
+Smooth scrolling neovim plugin written in lua
+scrolling
+MordechaiHadad/bob
+1,908
+24
+created 2022-02-06 /
+updated 2025-11-07
+A version manager for neovim
+externalversion-manager
+sainnhe/sonokai
+1,892
+1
+created 2020-02-16 /
+updated 2025-11-07
+High Contrast & Vivid Color Scheme based on Monokai Pro
+colorschemetreesitter-colorschemes
+kawre/leetcode.nvim
+1,882
+51
+created 2023-09-16 /
+updated 2025-09-21
+A Neovim plugin enabling you to solve LeetCode problems.
+gamecompetitive-programming
+navarasu/onedark.nvim
+1,869
+60
+created 2021-05-09 /
+updated 2025-11-11
+One dark and light colorscheme for neovim >= 0.5.0 written in lua based on Atom's One Dark and Light theme. Additionally, it comes with 5 color variant styles
+colorschemetreesitter-colorschemes
+3rd/image.nvim
+1,759
+53
+created 2023-06-23 /
+updated 2025-09-06
+🖼️ Bringing images to Neovim.
+media
+mistweaverco/kulala.nvim
+1,741
+9
+created 2024-06-24 /
+updated 2025-11-11
+A fully-featured 🤏 HTTP-client 🐼 interface 🖥️ for Neovim ❤️.
+programming-languages-supportweb-development
+stevearc/overseer.nvim
+1,741
+69
+created 2022-05-17 /
+updated 2025-11-16
+A task runner and job management plugin for Neovim
+code-runner
+rmagatti/auto-session
+1,720
+12
+created 2021-01-30 /
+updated 2025-10-30
+A small automated session manager for Neovim
+session
+rktjmp/lush.nvim
+1,713
+13
+created 2020-11-17 /
+updated 2025-09-01
+Create Neovim themes with real-time feedback, export anywhere.
+colorschemecolorscheme-creation
+ms-jpq/chadtree
+1,679
+93
+created 2020-07-08 /
+updated 2025-09-21
+File manager for Neovim. Better than NERDTree.
+file-explorer
+michaelb/sniprun
+1,645
+12
+created 2020-08-17 /
+updated 2025-11-09
+A neovim plugin to run lines/blocs of code (independently of the rest of the file), supporting multiples languages
+code-runner
+onsails/lspkind.nvim
+1,641
+16
+created 2021-02-04 /
+updated 2025-09-18
+VS Code–style pictograms for Neovim completion items
+lsp
+MagicDuck/grug-far.nvim
+1,625
+1
+created 2024-04-28 /
+updated 2025-11-10
+Find And Replace plugin for neovim
+search
+SmiteshP/nvim-navic
+1,613
+29
+created 2022-05-23 /
+updated 2025-10-13
+Simple winbar/statusline plugin that shows your current code context
+bars-and-lines
+nvim-telekasten/telekasten.nvim
+1,608
+67
+created 2021-11-20 /
+updated 2025-11-11
+A Neovim (lua) plugin for working with a markdown zettelkasten / wiki and mixing it with a journal, based on telescope.nvim
+note-taking
+danymat/neogen
+1,585
+42
+created 2021-08-15 /
+updated 2025-05-03
+A better annotation generator. Supports multiple languages and annotation conventions.
+editing-supportcomment
+ggandor/lightspeed.nvim
+1,557
+25
+created 2021-06-14 /
+updated 2023-12-01
+deprecated in favor of leap.nvim
+motion
+shaunsingh/nyoom.nvim
+1,544
+30
+created 2021-12-06 /
+updated 2023-11-05
+A Neovim framework and doom emacs alternative for the stubborn martian hacker. Powered by fennel and the oxocarbon theme
+preconfigured-configuration
+David-Kunz/gen.nvim
+1,493
+23
+created 2023-09-30 /
+updated 2025-05-03
+Neovim plugin to generate text using LLMs with customizable prompts
+ai
+folke/twilight.nvim
+1,481
+1
+created 2021-07-12 /
+updated 2025-10-28
+🌅  Twilight is a Lua plugin for Neovim 0.5 that dims inactive portions of the code you're editing using TreeSitter.
+color
+nyoom-engineering/oxocarbon.nvim
+1,469
+19
+created 2022-07-30 /
+updated 2025-09-05
+A dark and light Neovim theme written in fennel, inspired by IBM Carbon.
+treesitter-colorschemescolorscheme
+nvim-java/nvim-java
+1,468
+54
+created 2023-11-10 /
+updated 2025-08-06
+Painless Java in Neovim
+programming-languages-support
+Bekaboo/dropbar.nvim
+1,460
+5
+created 2023-05-25 /
+updated 2025-10-05
+IDE-like breadcrumbs, out of the box
+bars-and-lines
+gelguy/wilder.nvim
+1,459
+62
+created 2019-01-14 /
+updated 2022-08-12
+A more adventurous wildmenu
+command-line
+mrjones2014/smart-splits.nvim
+1,445
+16
+created 2022-03-19 /
+updated 2025-11-14
+🧠 Smart, seamless, directional navigation and resizing of Neovim + terminal multiplexer splits. Supports Zellij, Tmux, Wezterm, and Kitty. Think about splits in terms of "up/down/left/right".
+split-and-window
+mhartington/formatter.nvim
+1,439
+46
+created 2020-09-14 /
+updated 2025-05-29
+null
+formatting
+rachartier/tiny-inline-diagnostic.nvim
+1,437
+2
+created 2024-06-29 /
+updated 2025-11-14
+A Neovim plugin for displaying inline diagnostic messages with customizable styles and icons.
+lsp
+sphamba/smear-cursor.nvim
+1,437
+4
+created 2024-11-15 /
+updated 2025-11-16
+🌠 Neovim plugin to animate the cursor with a smear effect in all terminals
+animation
+edluffy/hologram.nvim
+1,413
+28
+created 2021-04-01 /
+updated 2022-10-09
+👻 A cross platform terminal image viewer for Neovim. Extensible and fast, written in Lua and C. Works on macOS and Linux.
+media
+mfussenegger/nvim-jdtls
+1,411
+3
+created 2020-04-14 /
+updated 2025-11-01
+MIRROR of: https://codeberg.org/mfussenegger/nvim-jdtls
+lsp
+jbyuki/instant.nvim
+1,396
+9
+created 2020-09-03 /
+updated 2022-06-25
+collaborative editing in Neovim using built-in capabilities
+utility
+ray-x/navigator.lua
+1,374
+23
+created 2021-04-18 /
+updated 2025-10-30
+Code analysis & navigation plugin for Neovim. Navigate codes like a breeze🎐  Exploring LSP and 🌲Treesitter symbols a piece of 🍰  Take control like a boss 🦍
+lsp
+dracula/vim
+1,370
+8
+created 2016-05-18 /
+updated 2025-03-27
+🧛🏻‍♂️ Dark theme for Vim
+colorschemetreesitter-colorschemes
+mikavilpas/yazi.nvim
+1,369
+4
+created 2024-02-25 /
+updated 2025-11-17
+A Neovim Plugin for the yazi terminal file manager
+file-explorer
+folke/lazydev.nvim
+1,346
+4
+created 2024-06-01 /
+updated 2025-11-06
+Faster LuaLS setup for Neovim
+neovim-lua-development
+chipsenkbeil/distant.nvim
+1,342
+26
+created 2021-07-31 /
+updated 2024-10-16
+🚧 (Alpha stage software) Edit files, run programs, and work with LSP on a remote machine from the comfort of your local environment 🚧
+remote-development
+kassio/neoterm
+1,334
+31
+created 2015-04-06 /
+updated 2023-03-09
+Wrapper of some vim/neovim's :terminal functions.
+terminal-integration
+nvim-flutter/flutter-tools.nvim
+1,306
+31
+created 2020-12-12 /
+updated 2025-10-20
+Tools to help create flutter apps in neovim using the native lsp
+programming-languages-support
+Robitx/gp.nvim
+1,293
+68
+created 2023-06-18 /
+updated 2025-08-11
+Gp.nvim (GPT prompt) Neovim AI plugin: ChatGPT sessions & Instructable text/code operations & Speech to text [OpenAI, Ollama, Anthropic, ..]
+ai
+Wansmer/treesj
+1,273
+6
+created 2022-11-11 /
+updated 2025-09-15
+Neovim plugin for splitting/joining blocks of code
+editing-support
+tris203/precognition.nvim
+1,269
+19
+created 2023-12-26 /
+updated 2025-08-14
+💭👀precognition.nvim - Precognition uses virtual text and gutter signs to show available motions.
+motion
+jake-stewart/multicursor.nvim
+1,267
+5
+created 2024-08-25 /
+updated 2025-11-14
+multiple cursors in neovim
+editing-support
+JoosepAlviste/nvim-ts-context-commentstring
+1,266
+22
+created 2021-02-24 /
+updated 2024-12-07
+Neovim treesitter plugin for setting the commentstring based on the cursor location in a file.
+editing-supportcomment
+justinmk/vim-dirvish
+1,247
+23
+created 2015-02-20 /
+updated 2025-11-14
+Directory viewer for Vim :zap: netrW => netrL
+file-explorerplugin
+Vigemus/iron.nvim
+1,237
+56
+created 2016-05-02 /
+updated 2025-09-27
+Interactive Repl Over Neovim
+code-runner
+Exafunction/windsurf.nvim
+1,224
+113
+created 2023-01-29 /
+updated 2025-04-30
+A native neovim extension for Codeium
+ai
+mrjones2014/legendary.nvim
+1,220
+12
+created 2022-02-02 /
+updated 2025-03-20
+🗺️ A legend for your keymaps, commands, and autocmds, integrates with which-key.nvim, lazy.nvim, and more.
+keybinding
+rebelot/heirline.nvim
+1,203
+29
+created 2022-01-01 /
+updated 2025-05-22
+Heirline.nvim is a no-nonsense Neovim Statusline plugin designed around recursive inheritance to be exceptionally fast and versatile.
+bars-and-linesstatusline
+bluz71/vim-moonfly-colors
+1,195
+0
+created 2017-05-10 /
+updated 2025-11-17
+A dark charcoal theme for modern Neovim & classic Vim
+colorschemetreesitter-colorschemes
+obsidian-nvim/obsidian.nvim
+1,186
+57
+created 2025-02-28 /
+updated 2025-11-14
+Obsidian 🤝 Neovim
+note-taking
+mhartington/oceanic-next
+1,178
+10
+created 2015-08-19 /
+updated 2023-05-01
+Oceanic Next theme for neovim
+colorschemetreesitter-colorschemes
+scottmckendry/cyberdream.nvim
+1,168
+2
+created 2023-12-20 /
+updated 2025-11-12
+🤖💤 High-contrast, Futuristic & Vibrant Neovim Colorscheme
+colorschemetreesitter-colorschemes
+kndndrj/nvim-dbee
+1,166
+69
+created 2023-01-24 /
+updated 2025-07-25
+Interactive database client for neovim
+database
+gbprod/yanky.nvim
+1,162
+32
+created 2022-03-01 /
+updated 2025-04-14
+Improved Yank and Put functionalities for Neovim
+editing-support
+CosmicNvim/CosmicNvim
+1,138
+2
+created 2021-10-19 /
+updated 2024-10-22
+CosmicNvim is a lightweight and opinionated Neovim config for web development, specifically designed to provide a 💫 COSMIC programming experience!
+preconfigured-configuration
+jbyuki/venn.nvim
+1,125
+4
+created 2021-06-01 /
+updated 2024-05-03
+Draw ASCII diagrams in Neovim
+note-taking
+AckslD/nvim-neoclip.lua
+1,110
+28
+created 2021-08-15 /
+updated 2025-02-09
+Clipboard manager neovim plugin with telescope integration
+register
+chentoast/marks.nvim
+1,094
+56
+created 2021-10-08 /
+updated 2025-05-13
+A better user experience for viewing and interacting with Vim marks.
+marks
+marko-cerovac/material.nvim
+1,062
+6
+created 2021-03-20 /
+updated 2025-10-18
+:trident: Material colorscheme for NeoVim written in Lua with built-in support for native LSP, TreeSitter and many more plugins
+colorschemetreesitter-colorschemes
+Saecki/crates.nvim
+1,046
+9
+created 2021-08-24 /
+updated 2025-08-23
+A neovim plugin that helps managing crates.io dependencies
+dependency-management
+f-person/git-blame.nvim
+1,045
+12
+created 2020-08-29 /
+updated 2025-11-04
+Git Blame plugin for Neovim written in Lua
+git
+benlubas/molten-nvim
+1,020
+33
+created 2023-10-05 /
+updated 2025-11-05
+A neovim plugin for interactively running code with the jupyter kernel. Fork of magma-nvim with improvements in image rendering, performance, and more
+code-runner
+theHamsta/nvim-dap-virtual-text
+1,018
+10
+created 2020-08-24 /
+updated 2025-05-25
+null
+debugging
+monaqa/dial.nvim
+1,013
+15
+created 2020-11-22 /
+updated 2025-08-31
+enhanced increment/decrement plugin for Neovim.
+editing-support
+zenbones-theme/zenbones.nvim
+1,010
+16
+created 2021-08-20 /
+updated 2025-09-04
+🪨 A collection of contrast-based Vim/Neovim colorschemes
+colorschemetreesitter-colorschemes
+rmagatti/goto-preview
+998
+12
+created 2021-06-07 /
+updated 2025-09-08
+A small Neovim plugin for previewing definitions using floating windows.
+lsp
+petertriho/nvim-scrollbar
+995
+31
+created 2022-01-06 /
+updated 2025-05-26
+Extensible Neovim Scrollbar
+scrollingscrollbar
+olimorris/onedarkpro.nvim
+991
+0
+created 2021-04-07 /
+updated 2025-09-30
+🎨 Atom's iconic One Dark theme. Cacheable, fully customisable, Tree-sitter and LSP semantic token support. Comes with variants
+colorschemetreesitter-colorschemes
+tomasiser/vim-code-dark
+991
+14
+created 2017-02-20 /
+updated 2024-05-21
+Dark color scheme for Vim and vim-airline, inspired by Dark+ in Visual Studio Code
+colorschemetreesitter-colorschemes
+cshuaimin/ssr.nvim
+981
+18
+created 2022-07-31 /
+updated 2024-09-07
+Treesitter based structural search and replace plugin for Neovim.
+editing-support
+nvim-neorocks/rocks.nvim
+981
+59
+created 2023-07-05 /
+updated 2025-11-14
+🌒 Neovim plugin management inspired by Cargo, powered by luarocks
+plugin-manager
+sainnhe/edge
+980
+2
+created 2019-07-30 /
+updated 2025-11-07
+Clean & Elegant Color Scheme inspired by Atom One and Material
+colorschemetreesitter-colorschemes
+catgoose/nvim-colorizer.lua
+960
+15
+created 2022-02-07 /
+updated 2025-11-02
+The fastest Neovim colorizer
+color
+dmtrKovalenko/fff.nvim
+957
+51
+created 2025-07-31 /
+updated 2025-11-03
+Finally a Fast Fuzzy File Finder for neovim
+fuzzy-finder
+b0o/incline.nvim
+956
+9
+created 2022-04-08 /
+updated 2025-11-16
+🎈 Floating statuslines for Neovim, winbar alternative
+bars-and-linesstatusline
+shaunsingh/nord.nvim
+952
+33
+created 2021-05-14 /
+updated 2023-12-19
+Neovim theme based off of the Nord Color Palette, written in lua with tree sitter support
+colorschemetreesitter-colorschemes
+uga-rosa/ccc.nvim
+944
+8
+created 2022-09-13 /
+updated 2025-05-06
+Color picker and highlighter plugin for Neovim.
+color
+AlexvZyl/nordic.nvim
+942
+11
+created 2023-01-21 /
+updated 2025-04-15
+🌒  Nord for Neovim, but warmer and darker.  Supports a variety of plugins and other platforms.
+colorschemetreesitter-colorschemes
+b0o/SchemaStore.nvim
+934
+10
+created 2021-10-07 /
+updated 2025-11-13
+🛍 JSON schemas for Neovim
+lsp
+jamestthompson3/nvim-remote-containers
+920
+11
+created 2020-02-23 /
+updated 2023-12-21
+Develop inside docker containers, just like VSCode
+remote-development
+bluz71/vim-nightfly-colors
+915
+0
+created 2020-01-23 /
+updated 2025-11-17
+A dark midnight theme for modern Neovim & classic Vim
+colorschemetreesitter-colorschemes
+dam9000/kickstart-modular.nvim
+911
+2
+created 2023-10-22 /
+updated 2025-06-14
+A launch point for your personal nvim configuration
+preconfigured-configuration
+folke/persistence.nvim
+910
+8
+created 2021-07-02 /
+updated 2025-10-28
+💾  Simple session management for Neovim
+session
+Mofiqul/vscode.nvim
+906
+51
+created 2021-05-19 /
+updated 2025-08-06
+Neovim/Vim color scheme inspired by Dark+ and Light+ theme in Visual Studio Code
+colorschemetreesitter-colorschemes
+artart222/CodeArt
+900
+8
+created 2020-11-26 /
+updated 2024-12-06
+Use NeoVim as general purpose IDE
+preconfigured-configuration
+hedyhli/outline.nvim
+899
+32
+created 2023-10-31 /
+updated 2025-09-07
+Fancy code outline sidebar to visualize and navigate code symbols in a tree hierarchy
+lsp
+savq/melange-nvim
+896
+8
+created 2021-02-07 /
+updated 2025-06-16
+🗡️ Warm color scheme for Neovim and beyond
+colorschemetreesitter-colorschemes
+utilyre/barbecue.nvim
+882
+29
+created 2022-07-14 /
+updated 2024-08-20
+Visual Studio Code inspired breadcrumbs plugin for the Neovim editor
+bars-and-lines
+SmiteshP/nvim-navbuddy
+876
+32
+created 2023-03-20 /
+updated 2025-05-01
+A simple popup display that provides breadcrumbs feature using LSP server
+lsp
+kevinhwang91/nvim-hlslens
+875
+9
+created 2020-11-15 /
+updated 2025-11-12
+Hlsearch Lens for Neovim
+search
+shortcuts/no-neck-pain.nvim
+870
+15
+created 2022-10-23 /
+updated 2025-11-14
+☕ Dead simple yet super extensible zen mode plugin to protect your neck.
+editing-support
+kosayoda/nvim-lightbulb
+868
+8
+created 2021-02-01 /
+updated 2025-03-29
+VSCode 💡 for neovim's built-in LSP.
+lsp
+ldelossa/nvim-ide
+866
+13
+created 2022-09-04 /
+updated 2025-07-27
+A full featured IDE layer for Neovim. Heavily inspired by VSCode.
+preconfigured-configuration
+shellRaining/hlchunk.nvim
+866
+29
+created 2023-02-11 /
+updated 2025-10-08
+This is the lua implementation of nvim-hlchunk, you can use this neovim plugin to highlight your indent line and the current chunk (context) your cursor stayed
+formattingindent
+milanglacier/minuet-ai.nvim
+861
+15
+created 2024-07-20 /
+updated 2025-10-23
+💃 Dance with Intelligence in Your Code. Minuet offers code completion as-you-type from popular LLMs including OpenAI, Gemini, Claude, Ollama, Llama.cpp, Codestral, and more.
+ai
+DNLHC/glance.nvim
+846
+15
+created 2022-11-24 /
+updated 2025-06-16
+Peek preview window for LSP locations in Neovim
+lsp
+mistricky/codesnap.nvim
+846
+32
+created 2024-02-13 /
+updated 2025-10-22
+📸 Snapshot plugin with rich features that can make pretty code snapshots for Neovim
+utility
+kevinhwang91/rnvimr
+839
+10
+created 2020-01-28 /
+updated 2025-08-03
+Make Ranger running in a floating window to communicate with Neovim via RPC
+file-explorer
+abecodes/tabout.nvim
+832
+7
+created 2021-07-23 /
+updated 2024-12-10
+tabout plugin for neovim
+motion
+HakonHarnes/img-clip.nvim
+822
+9
+created 2023-12-04 /
+updated 2025-10-11
+Embed images into any markup language, like LaTeX, Markdown or Typst
+media
+fenetikm/falcon
+817
+12
+created 2018-01-24 /
+updated 2025-04-28
+A colour scheme for terminals, Vim and friends.
+colorschemetreesitter-colorschemes
+stevearc/quicker.nvim
+817
+15
+created 2024-07-26 /
+updated 2025-09-27
+Improved UI and workflow for the Neovim quickfix
+debuggingquickfix
+tanvirtin/vgit.nvim
+817
+14
+created 2021-04-21 /
+updated 2025-11-10
+Visual git plugin for Neovim
+git
+toppair/peek.nvim
+814
+35
+created 2022-10-15 /
+updated 2024-04-09
+Markdown preview plugin for Neovim
+programming-languages-supportmarkdown-and-latex
+chrisgrieser/nvim-spider
+810
+1
+created 2023-03-20 /
+updated 2025-11-10
+Use the w, e, b motions like a spider. Move by subwords and skip insignificant punctuation.
+pluginkeybindingmotionediting-support
+smjonas/inc-rename.nvim
+798
+8
+created 2022-06-03 /
+updated 2025-11-05
+Incremental LSP renaming based on Neovim's command-preview feature.
+lsp
+HiPhish/rainbow-delimiters.nvim
+795
+17
+created 2023-07-02 /
+updated 2025-11-07
+Rainbow delimiters for Neovim with Tree-sitter
+editing-support
+numToStr/FTerm.nvim
+795
+25
+created 2020-12-09 /
+updated 2022-11-13
+:fire: No-nonsense floating terminal plugin for neovim :fire:
+terminal-integration
+nacro90/numb.nvim
+792
+0
+created 2021-04-05 /
+updated 2025-11-12
+Peek lines just when you intend
+editing-support
+nvim-focus/focus.nvim
+792
+22
+created 2021-02-12 /
+updated 2025-11-14
+Auto-Focusing and Auto-Resizing Splits/Windows for Neovim written in Lua. A full suite of window management enhancements. Vim splits on steroids!
+split-and-window
+debugloop/telescope-undo.nvim
+776
+6
+created 2022-12-16 /
+updated 2025-01-31
+A telescope extension to view and search your undo tree 🌴
+editing-support
+jmbuhr/otter.nvim
+776
+22
+created 2022-12-20 /
+updated 2025-10-07
+Just ask an otter! 🦦
+lsp
+jakewvincent/mkdnflow.nvim
+768
+64
+created 2021-08-03 /
+updated 2024-08-25
+Fluent navigation and management of markdown notebooks
+note-taking
+sakhnik/nvim-gdb
+765
+8
+created 2017-08-16 /
+updated 2025-11-07
+Neovim thin wrapper for GDB, LLDB, PDB/PDB++ and BashDB
+debugging
+aserowy/tmux.nvim
+762
+16
+created 2021-06-19 /
+updated 2025-03-19
+tmux integration for nvim features pane movement and resizing from within nvim.
+split-and-windowtmux
+max397574/better-escape.nvim
+759
+5
+created 2021-09-14 /
+updated 2025-04-29
+Map keys without delay when typing
+keybinding
+mikesmithgh/kitty-scrollback.nvim
+757
+29
+created 2023-03-08 /
+updated 2025-06-26
+😽 Open your Kitty scrollback buffer with Neovim. Ameowzing!
+terminal-integration
+zk-org/zk-nvim
+754
+4
+created 2021-08-16 /
+updated 2025-11-16
+Neovim extension for zk
+note-taking
+tjdevries/colorbuddy.nvim
+746
+4
+created 2017-11-08 /
+updated 2024-05-08
+Your color buddy for making cool neovim color schemes
+colorschemecolorscheme-creation
+Mofiqul/dracula.nvim
+739
+23
+created 2021-06-03 /
+updated 2025-11-04
+Dracula colorscheme for neovim written in Lua
+colorschemetreesitter-colorschemes
+chrisgrieser/nvim-various-textobjs
+735
+1
+created 2022-12-19 /
+updated 2025-10-13
+Bundle of more than 30 new text objects for Neovim.
+editing-supportkeybindingtext-object
+jbyuki/nabla.nvim
+728
+24
+created 2020-12-07 /
+updated 2025-04-21
+take your scientific notes :pencil2: in Neovim
+note-taking
+smoka7/hop.nvim
+725
+32
+created 2023-05-10 /
+updated 2025-08-22
+Neovim motions on speed!
+motion
+davidyz/vectorcode
+719
+11
+created 2025-01-11 /
+updated 2025-11-13
+A code repository indexing tool to supercharge your LLM experience.
+ai
+gbprod/substitute.nvim
+710
+6
+created 2021-12-20 /
+updated 2025-03-21
+Neovim plugin introducing a new operators motions to quickly replace and exchange text.
+editing-support
+embark-theme/vim
+708
+2
+created 2020-07-06 /
+updated 2025-10-07
+An ambitious theme for vim
+colorschemetreesitter-colorschemes
+nanozuki/tabby.nvim
+707
+8
+created 2021-09-23 /
+updated 2025-05-23
+A declarative, highly configurable, and neovim style tabline plugin. Use your nvim tabs as a workspace multiplexer!
+bars-and-linestabline
+savq/paq-nvim
+705
+4
+created 2020-09-18 /
+updated 2025-03-30
+🌚  Neovim package manager
+plugin-manager
+otavioschwanck/arrow.nvim
+704
+32
+created 2024-01-03 /
+updated 2025-03-31
+Bookmark your files, separated by project, and quickly navigate through them.
+marks
+kiyoon/jupynium.nvim
+703
+11
+created 2023-01-11 /
+updated 2025-11-13
+Selenium-automated Jupyter Notebook that is synchronised with Neovim in real-time.
+utility
+esensar/nvim-dev-container
+678
+10
+created 2022-05-07 /
+updated 2025-10-09
+Neovim dev container support - Mirror of https://codeberg.org/esensar/nvim-dev-container
+remote-development
+willothy/flatten.nvim
+676
+13
+created 2023-03-10 /
+updated 2025-05-27
+Pipe from wezterm, kitty, and neovim terminals into your current neovim instance. Like `code -r` on steroids.
+terminal-integration
+NormalNvim/NormalNvim
+675
+4
+created 2023-05-12 /
+updated 2025-11-13
+A normal Neovim distribution
+preconfigured-configuration
+lewis6991/satellite.nvim
+674
+16
+created 2022-05-10 /
+updated 2025-09-18
+Decorate scrollbar for Neovim
+scrollingscrollbar
+chomosuke/typst-preview.nvim
+671
+10
+created 2023-11-01 /
+updated 2025-10-29
+Low latency typst preview for Neovim
+programming-languages-support
+cbochs/grapple.nvim
+667
+24
+created 2022-10-24 /
+updated 2024-09-29
+Neovim plugin for tagging important files
+marks
+dstein64/nvim-scrollview
+667
+8
+created 2020-12-09 /
+updated 2025-10-01
+A Neovim plugin that displays interactive vertical scrollbars and signs.
+scrollingscrollbar
+CRAG666/code_runner.nvim
+658
+7
+created 2021-04-26 /
+updated 2025-10-19
+Neovim plugin.The best code runner you could have, it is like the one in vscode but with super powers, it manages projects like in intellij but without being slow
+code-runner
+nvim-lua/lsp-status.nvim
+656
+25
+created 2020-05-18 /
+updated 2022-08-02
+Utility functions for getting diagnostic status and progress messages from LSP servers, for use in the Neovim statusline
+lsp
+danielfalk/smart-open.nvim
+649
+16
+created 2022-09-20 /
+updated 2025-11-16
+Neovim plugin for fast file-finding
+fuzzy-finder
+Olical/aniseed
+643
+7
+created 2019-11-11 /
+updated 2025-06-12
+Neovim configuration and plugins in Fennel (Lisp compiled to Lua)
+fennel
+crivotz/nv-ide
+639
+1
+created 2020-01-10 /
+updated 2025-11-14
+Neovim custom configuration, oriented for full stack developers (Ruby on Rails, ruby, php, html, css, SCSS, javascript)
+preconfigured-configuration
+TaDaa/vimade
+634
+6
+created 2019-01-07 /
+updated 2025-11-09
+Vimade let's you dim, fade, tint, animate, and customize colors in your windows and buffers for (Neo)vim
+colorsplit-and-windowplugin
+Zeioth/compiler.nvim
+633
+7
+created 2023-06-16 /
+updated 2025-08-14
+Neovim compiler for building and running your code without having to configure anything
+code-runner
+ldelossa/gh.nvim
+627
+33
+created 2022-04-05 /
+updated 2025-01-21
+A fully featured GitHub integration for performing code reviews in Neovim.
+gitgithub
+smoka7/multicursors.nvim
+627
+12
+created 2023-07-01 /
+updated 2025-02-26
+A multi cursor plugin for Neovim.
+editing-support
+anuvyklack/windows.nvim
+620
+22
+created 2022-08-02 /
+updated 2023-01-16
+Automatically expand width of the current window. Maximizes and restore it. And all this with nice animations!
+split-and-window
+m4xshen/autoclose.nvim
+620
+12
+created 2022-02-07 /
+updated 2025-07-21
+A minimalist Neovim plugin that auto pairs & closes brackets
+editing-support
+tversteeg/registers.nvim
+617
+11
+created 2021-02-11 /
+updated 2024-11-05
+📑 Neovim plugin to preview the contents of the registers
+register
+rmehri01/onenord.nvim
+615
+0
+created 2021-10-17 /
+updated 2025-08-31
+🏔️ A Neovim theme that combines the Nord and Atom One Dark color palettes for a more vibrant programming experience.
+colorschemetreesitter-colorschemes
+willothy/nvim-cokeline
+613
+13
+created 2021-04-29 /
+updated 2025-01-24
+:nose: A Neovim bufferline for people with addictive personalities
+bars-and-linestabline
+nvim-zh/colorful-winsep.nvim
+612
+0
+created 2022-10-31 /
+updated 2025-09-30
+Make your nvim window separators colorful
+split-and-window
+RRethy/base16-nvim
+612
+0
+created 2021-03-12 /
+updated 2025-11-08
+Neovim plugin for building a sync base16 colorscheme. Includes support for Treesitter and LSP highlight groups.
+colorschemetreesitter-colorschemes
+Shatur/neovim-session-manager
+601
+15
+created 2021-04-17 /
+updated 2025-03-07
+A simple wrapper around :mksession.
+session
+luukvbaal/statuscol.nvim
+591
+9
+created 2022-11-21 /
+updated 2025-06-02
+Status column plugin that provides a configurable 'statuscolumn' and click handlers.
+bars-and-lines
+NMAC427/guess-indent.nvim
+585
+14
+created 2022-02-18 /
+updated 2025-03-25
+Automatic indentation style detection for Neovim
+formattingindent
+luckasRanarison/tailwind-tools.nvim
+581
+13
+created 2024-03-17 /
+updated 2025-05-23
+An unofficial Tailwind CSS integration and tooling for Neovim
+programming-languages-supportweb-development
+vuki656/package-info.nvim
+580
+25
+created 2021-08-01 /
+updated 2025-09-21
+✍️ All the npm/yarn/pnpm commands I don't want to type
+dependency-management
+Bryley/neoai.nvim
+575
+25
+created 2023-04-01 /
+updated 2025-07-25
+Neovim plugin for intracting with GPT models from OpenAI
+pluginediting-support
+aaronik/Treewalker.nvim
+567
+2
+created 2024-11-28 /
+updated 2025-11-15
+A neovim plugin for moving around your code in a syntax tree aware manner
+motion
+altermo/ultimate-autopair.nvim
+564
+19
+created 2023-02-02 /
+updated 2025-11-05
+A treesitter supported autopairing plugin with extensions, and much more
+editing-support
+p00f/clangd_extensions.nvim
+562
+9
+created 2022-02-05 /
+updated 2025-08-03
+Clangd's off-spec features for neovim's LSP client. Use https://sr.ht/~p00f/clangd_extensions.nvim instead
+lsp
+RRethy/nvim-treesitter-textsubjects
+562
+5
+created 2021-05-31 /
+updated 2025-08-14
+Location and syntax aware text objects which *do what you mean*
+syntax
+hackorum/VapourNvim
+561
+17
+created 2021-03-16 /
+updated 2022-05-30
+A NeoVim config for THE ULTIMATE vim IDE-like experience.
+preconfigured-configuration
+kkharji/sqlite.lua
+559
+21
+created 2020-12-29 /
+updated 2025-03-14
+SQLite LuaJIT binding with a very simple api.
+neovim-lua-development
+nvzone/minty
+559
+2
+created 2024-09-10 /
+updated 2025-02-28
+Most Beautifully crafted color tools for Neovim
+color
+piersolenski/wtf.nvim
+558
+1
+created 2023-08-14 /
+updated 2025-11-13
+Delicious diagnostic debugging in Neovim 🤤
+lspdiagnostics
+mrcjkb/haskell-tools.nvim
+554
+22
+created 2022-10-15 /
+updated 2025-11-08
+🦥 Supercharge your Haskell experience in neovim!
+lsp
+m-demare/hlargs.nvim
+549
+6
+created 2022-02-05 /
+updated 2025-09-23
+Highlight arguments' definitions and usages, using Treesitter
+syntax
+chrisgrieser/nvim-scissors
+547
+0
+created 2023-12-29 /
+updated 2025-10-13
+Automagical editing and creation of snippets.
+snippet
+xeluxee/competitest.nvim
+541
+16
+created 2022-01-21 /
+updated 2025-05-13
+CompetiTest.nvim is a Neovim plugin for Competitive Programming: it can manage and check testcases, download problems and contests from online judges and much more
+gamecompetitive-programming
+scalameta/nvim-metals
+537
+25
+created 2020-04-26 /
+updated 2025-10-05
+A Metals plugin for Neovim
+lsp
+A7Lavinraj/fyler.nvim
+536
+25
+created 2025-05-19 /
+updated 2025-11-17
+A neovim file manager which can edit file system like a buffer with tree view
+file-explorer
+smjonas/live-command.nvim
+536
+9
+created 2022-07-11 /
+updated 2025-09-28
+Easily create previewable commands in Neovim.
+editing-support
+notomo/gesture.nvim
+534
+0
+created 2018-10-27 /
+updated 2025-10-08
+Mouse gesture plugin for neovim
+mouse
+b3nj5m1n/kommentary
+533
+8
+created 2021-01-29 /
+updated 2023-11-29
+Neovim commenting plugin, written in lua.
+editing-supportcomment
+igorlfs/nvim-dap-view
+530
+8
+created 2024-11-02 /
+updated 2025-11-12
+Visualize debugging sessions in neovim
+debugging
+jbyuki/one-small-step-for-vimkind
+525
+7
+created 2021-03-23 /
+updated 2025-11-16
+Debug adapter for Neovim plugins
+neovim-lua-development
+mizlan/iswap.nvim
+524
+12
+created 2021-05-30 /
+updated 2024-05-23
+Interactively select and swap function arguments, list elements, and much more. Powered by tree-sitter.
+editing-support
+sindrets/winshift.nvim
+522
+7
+created 2021-09-13 /
+updated 2022-09-06
+Rearrange your windows with ease.
+split-and-window
+nvim-telescope/telescope-media-files.nvim
+519
+35
+created 2021-01-17 /
+updated 2023-02-19
+Telescope extension to preview media files using Ueberzug.
+fuzzy-finder
+famiu/bufdelete.nvim
+518
+1
+created 2021-05-25 /
+updated 2024-02-24
+Delete Neovim buffers without losing window layout
+split-and-window
+olimorris/persisted.nvim
+514
+0
+created 2021-09-07 /
+updated 2025-08-16
+💾 Simple session management for Neovim with git branching, autoloading and Telescope support
+session
+comfysage/evergarden
+513
+0
+created 2023-09-13 /
+updated 2025-11-16
+:rose: a comfy neovim colorscheme for cozy morning coding.
+colorschemetreesitter-colorschemes
+windwp/windline.nvim
+509
+1
+created 2021-05-14 /
+updated 2025-10-21
+Animation statusline, floating window statusline. Use lua + luv make some wind
+bars-and-linesstatusline
+dense-analysis/neural
+507
+19
+created 2022-12-21 /
+updated 2025-07-22
+AI Vim/Neovim code generation plugin (OpenAI, ChatGPT, and more)
+ai
+nvimdev/guard.nvim
+505
+0
+created 2023-02-15 /
+updated 2025-11-13
+Lightweight, fast and async formatting and linting plugin for Neovim
+formatting
+vyfor/cord.nvim
+504
+0
+created 2024-04-07 /
+updated 2025-10-29
+🚀 Discord Rich Presence for Neovim
+plugindiscordintegrationrich-presence
+andrewferrier/debugprint.nvim
+502
+11
+created 2022-08-08 /
+updated 2025-11-06
+Debugging in NeoVim the print() way!
+debugging
+camspiers/snap
+502
+28
+created 2021-05-24 /
+updated 2025-03-05
+A fast finder system for neovim.
+fuzzy-finder
+Civitasv/cmake-tools.nvim
+502
+27
+created 2022-05-07 /
+updated 2025-11-12
+CMake integration in Neovim
+code-runner
+dmmulroy/tsc.nvim
+501
+3
+created 2023-04-22 /
+updated 2025-11-12
+A Neovim plugin for seamless, asynchronous project-wide TypeScript type-checking using the TypeScript compiler (tsc)
+programming-languages-support
+aznhe21/actions-preview.nvim
+493
+12
+created 2022-09-29 /
+updated 2025-10-02
+Fully customizable previewer for LSP code actions.
+lsp
+slugbyte/lackluster.nvim
+493
+0
+created 2024-05-20 /
+updated 2025-10-06
+a delightful and customizable mostly monochrome colorscheme thats soft on the eyes and supports treesitter, lsp, and heaps of neovim plugins.
+colorschemetreesitter-colorschemes
+max397574/startup.nvim
+491
+9
+created 2021-10-04 /
+updated 2024-10-30
+A highly configurable neovim startup screen
+startup
+terrortylor/nvim-comment
+488
+14
+created 2021-02-09 /
+updated 2022-08-09
+A comment toggler for Neovim, written in Lua
+editing-supportcomment
+Zeioth/garbage-day.nvim
+483
+2
+created 2023-11-04 /
+updated 2025-09-16
+Garbage collector that stops inactive LSP clients to free RAM
+lsp
+quarto-dev/quarto-nvim
+476
+6
+created 2022-07-24 /
+updated 2025-08-23
+Quarto mode for Neovim
+programming-languages-support
+rgroli/other.nvim
+476
+9
+created 2022-03-08 /
+updated 2025-05-09
+Open alternative files for the current buffer
+utility
+gorbit99/codewindow.nvim
+472
+26
+created 2022-10-11 /
+updated 2025-05-22
+null
+scrollingscrollbar
+elixir-tools/elixir-tools.nvim
+468
+17
+created 2022-03-23 /
+updated 2025-10-14
+Neovim plugin for Elixir
+pluginlsp
+LudoPinelli/comment-box.nvim
+468
+15
+created 2022-01-12 /
+updated 2024-02-02
+:sparkles: Clarify and beautify your comments and plain text files using boxes and lines.
+editing-supportcomment
+f-person/auto-dark-mode.nvim
+457
+12
+created 2022-02-08 /
+updated 2025-08-03
+A Neovim plugin for macOS, Linux & Windows that automatically changes the editor appearance based on system settings.
+colorschemecolorscheme-switchers
+hat0uma/csvview.nvim
+457
+11
+created 2023-10-25 /
+updated 2025-11-08
+A Neovim plugin for CSV file editing.
+utilitycsv-files
+SuperBo/fugit2.nvim
+457
+14
+created 2023-10-13 /
+updated 2025-09-01
+Neovim git GUI powered by libgit2
+git
+xero/miasma.nvim
+455
+5
+created 2023-06-17 /
+updated 2025-07-12
+a fog descends upon your editor ☁  dark color scheme inspired by the woods for vim and neovim
+colorschemetreesitter-colorschemes
+Wansmer/symbol-usage.nvim
+452
+2
+created 2023-09-17 /
+updated 2025-05-03
+Display references, definitions and implementations of document symbols
+lsp
+hkupty/nvimux
+451
+4
+created 2016-03-08 /
+updated 2022-05-02
+Neovim as a TMUX replacement
+split-and-windowtmux
+luukvbaal/nnn.nvim
+451
+1
+created 2021-09-29 /
+updated 2025-04-18
+File manager for Neovim powered by nnn.
+file-explorer
+mfussenegger/nvim-treehopper
+450
+7
+created 2021-06-13 /
+updated 2025-06-16
+Region selection with hints on the AST nodes of a document powered by treesitter
+motiontree-sitter-based
+ya2s/nvim-cursorline
+446
+12
+created 2020-12-06 /
+updated 2022-04-15
+A plugin for neovim that highlights cursor words and lines
+bars-and-linescursorline
+luisiacc/gruvbox-baby
+439
+8
+created 2021-12-25 /
+updated 2024-01-25
+Gruvbox theme for neovim with full 🎄TreeSitter support.
+colorschemetreesitter-colorschemes
+Julian/lean.nvim
+435
+31
+created 2020-12-30 /
+updated 2025-11-09
+Neovim support for the Lean theorem prover
+programming-languages-support
+max397574/colortils.nvim
+434
+8
+created 2022-05-30 /
+updated 2025-01-10
+Some color utils for neovim
+color
+numToStr/Navigator.nvim
+432
+14
+created 2021-04-03 /
+updated 2023-02-02
+:sparkles: Smoothly navigate between neovim and terminal multiplexer(s) :sparkles:
+split-and-windowtmux
+ribru17/bamboo.nvim
+426
+2
+created 2023-06-01 /
+updated 2025-11-12
+Warm Green Theme for Neovim and Beyond
+colorschemetreesitter-colorschemes
+ecthelionvi/NeoComposer.nvim
+424
+1
+created 2023-04-21 /
+updated 2024-06-23
+Neovim plugin that simplifies macros, enhancing productivity with harmony.
+pluginkeybindingutility
+xzbdmw/colorful-menu.nvim
+419
+2
+created 2025-01-03 /
+updated 2025-11-07
+Bring enjoyment to your auto completion.
+color
+ellisonleao/nvim-plugin-template
+416
+2
+created 2022-02-14 /
+updated 2025-10-07
+A neovim plugin template for github repos
+externalboilerplate
+FeiyouG/commander.nvim
+413
+7
+created 2022-04-06 /
+updated 2024-06-07
+Create and manage keybindings and commands in a more organized manner, and search them quickly through Telescope
+keybinding
+jubnzv/virtual-types.nvim
+413
+2
+created 2020-08-11 /
+updated 2023-04-07
+Neovim plugin that shows type annotations as virtual text
+lsp
+rachartier/tiny-code-action.nvim
+412
+0
+created 2024-07-22 /
+updated 2025-11-11
+A Neovim plugin that provides a simple way to run and visualize code actions with Telescope.
+lsp
+dlants/magenta.nvim
+410
+23
+created 2024-12-02 /
+updated 2025-11-15
+A tool-use-focused LLM plugin for neovim.
+ai
+Kurama622/llm.nvim
+410
+3
+created 2024-08-17 /
+updated 2025-11-06
+A large language model (LLM) support for Neovim, provides commands to interact with LLM (like ChatGPT, ChatGLM, kimi, deepseek, openrouter and local llms). Support Github models.
+ai
+chrisgrieser/nvim-origami
+408
+2
+created 2023-07-27 /
+updated 2025-10-22
+Fold with relentless elegance. A collection of quality-of-life features related to folding.
+utilitymotionpluginediting-supportfolding
+andythigpen/nvim-coverage
+407
+15
+created 2022-02-26 /
+updated 2024-12-18
+Displays test coverage data in the sign column
+test
+andersevenrud/nvim_context_vt
+406
+5
+created 2021-04-24 /
+updated 2025-09-17
+Virtual text context for neovim treesitter
+editing-support
+axkirillov/easypick.nvim
+406
+4
+created 2022-06-27 /
+updated 2025-04-26
+A neovim plugin that lets you easily create Telescope pickers from arbitrary console commands
+fuzzy-finder
+doctorfree/nvim-lazyman
+406
+9
+created 2023-03-08 /
+updated 2025-02-06
+Neovim configuration manager and Lazy/Lua/Mason based Neovim config. Manage multiple Neovim configurations with the lazyman command.  ☕
+preconfigured-configuration
+ramojus/mellifluous.nvim
+405
+3
+created 2022-07-09 /
+updated 2025-07-30
+Pleasant and productive colorscheme for Neovim
+colorschemetreesitter-colorschemes
+ggandor/flit.nvim
+404
+18
+created 2022-08-20 /
+updated 2025-10-09
+Enhanced f/t motions for Leap
+motion
+lvim-tech/lvim
+404
+0
+created 2021-04-17 /
+updated 2025-11-16
+LVIM IDE is a modular Neovim configuration written in LUA with full customization.
+preconfigured-configuration
+pocco81/dap-buddy.nvim
+402
+25
+created 2021-06-01 /
+updated 2022-04-19
+🐞 Debug Adapter Protocol manager for Neovim
+debugging
+uloco/bluloco.nvim
+397
+11
+created 2022-10-11 /
+updated 2025-06-11
+bluloco theme port for neovim
+tree-sitter-supported-colorscheme
+declancm/cinnamon.nvim
+392
+8
+created 2022-02-28 /
+updated 2024-08-06
+Smooth scrolling for ANY command 🤯. A Neovim plugin written in Lua!
+scrolling
+gsuuon/model.nvim
+391
+13
+created 2023-04-16 /
+updated 2025-07-15
+Neovim plugin for interacting with LLM's and building editor integrated prompts.
+ai
+jedrzejboczar/possession.nvim
+391
+13
+created 2022-03-29 /
+updated 2025-10-21
+Flexible session management for Neovim.
+session
+tamton-aquib/staline.nvim
+391
+7
+created 2021-04-12 /
+updated 2024-06-02
+A modern lightweight statusline and bufferline plugin for neovim in lua.
+bars-and-linesstatusline
+mellow-theme/mellow.nvim
+390
+1
+created 2022-10-11 /
+updated 2025-09-02
+A soothing dark color scheme for neovim and friends.
+colorschemetreesitter-colorschemes
+neanias/everforest-nvim
+388
+7
+created 2022-10-13 /
+updated 2025-11-02
+A Lua port of the Everforest colour scheme
+colorschemetreesitter-colorschemes
+gen740/SmoothCursor.nvim
+386
+3
+created 2022-09-13 /
+updated 2024-09-18
+null
+animation
+aaronhallaert/advanced-git-search.nvim
+385
+4
+created 2023-03-01 /
+updated 2025-10-31
+Search your git history by commit message, content and author in Neovim
+git
+rktjmp/hotpot.nvim
+385
+11
+created 2021-07-20 /
+updated 2025-07-14
+:stew: Carl Weathers #1 Neovim Plugin.
+fennel
+rachartier/tiny-glimmer.nvim
+382
+1
+created 2025-01-12 /
+updated 2025-11-07
+A Neovim plugin that adds smooth, customizable animations to text operations like yank, paste, search, undo/redo, and more.
+animation
+bassamsdata/namu.nvim
+379
+6
+created 2024-12-21 /
+updated 2025-11-14
+Flexible and sleek fuzzy picker, LSP symbol navigator, and more. inspired by Zed.
+fuzzy-finder
+tanvirtin/monokai.nvim
+379
+14
+created 2021-03-08 /
+updated 2023-01-18
+Monokai theme for Neovim written in Lua.
+colorschemetreesitter-colorschemes
+dmmulroy/ts-error-translator.nvim
+378
+0
+created 2023-10-08 /
+updated 2025-11-15
+null
+programming-languages-support
+frabjous/knap
+378
+7
+created 2022-04-24 /
+updated 2024-10-22
+Neovim plugin for creating live-updating-as-you-type previews of LaTeX, markdown, and other files in the viewer of your choice.
+programming-languages-supportmarkdown-and-latex
+miikanissi/modus-themes.nvim
+376
+3
+created 2023-10-22 /
+updated 2025-10-05
+Highly accessible themes for Neovim, conforming with the highest standard for color contrast between background and foreground values (WCAG AAA). A Neovim port of the original Modus Themes built for GNU Emacs.
+colorschemetreesitter-colorschemes
+olexsmir/gopher.nvim
+376
+4
+created 2022-05-30 /
+updated 2025-08-31
+Enhance your golang experience
+programming-languages-supportgolang
+OXY2DEV/helpview.nvim
+376
+1
+created 2024-07-28 /
+updated 2025-09-26
+A hackable & fancy vimdoc/help file viewer for Neovim
+neovim-lua-development
+saxon1964/neovim-tips
+374
+2
+created 2025-08-06 /
+updated 2025-11-11
+Discover hundreds of Neovim tips, tricks, and shortcuts — and even add your own! You’ll also get a beautifully formatted PDF book with every tip inside.
+workflow
+CKolkey/ts-node-action
+372
+15
+created 2022-12-30 /
+updated 2025-11-10
+Neovim Plugin for running functions on nodes.
+editing-support
+tamago324/lir.nvim
+371
+12
+created 2020-11-20 /
+updated 2024-05-26
+Neovim file explorer
+file-explorer
+brenton-leighton/multiple-cursors.nvim
+370
+5
+created 2023-11-08 /
+updated 2025-05-27
+A multi-cursor plugin for Neovim that works in normal, insert/replace, or visual modes, and with almost every command
+editing-support
+nvimdev/zephyr-nvim
+370
+3
+created 2020-10-06 /
+updated 2022-12-30
+A dark neovim colorscheme written in lua
+colorschemetreesitter-colorschemes
+pgosar/CyberNvim
+370
+2
+created 2021-12-27 /
+updated 2025-02-19
+CyberNvim: A IDE-like Neovim distribution. Simplicity is Power.
+preconfigured-configuration
+ray-x/aurora
+370
+2
+created 2020-06-07 /
+updated 2025-04-06
+A vivid dark theme for modern Neovim.
+colorschemetreesitter-colorschemes
+mrcjkb/kickstart-nix.nvim
+369
+2
+created 2023-10-05 /
+updated 2025-10-11
+❄️ A dead simple Nix flake template repository for Neovim derivations [maintainer=@mrcjkb]
+preconfigured-configuration
+wuelnerdotexe/vim-enfocado
+368
+3
+created 2021-09-18 /
+updated 2023-10-21
+How themes should be.
+tree-sitter-supported-colorscheme
+nikvdp/neomux
+367
+1
+created 2019-06-09 /
+updated 2023-04-14
+Control Neovim from shells running inside Neovim.
+terminal-integration
+natecraddock/workspaces.nvim
+365
+8
+created 2022-01-20 /
+updated 2024-10-07
+a simple plugin to manage workspace directories in neovim
+project
+j-morano/buffer_manager.nvim
+364
+3
+created 2022-07-30 /
+updated 2025-10-09
+A simple plugin to easily manage Neovim buffers.
+utility
+AckslD/muren.nvim
+363
+12
+created 2023-04-17 /
+updated 2025-02-09
+Multiple replacements in neovim
+search
+cbochs/portal.nvim
+363
+7
+created 2022-10-31 /
+updated 2024-04-01
+Neovim plugin for improved location list navigation
+motion
+rlane/pounce.nvim
+362
+7
+created 2022-01-03 /
+updated 2024-09-11
+Incremental fuzzy search motion plugin for Neovim
+motion
+jvgrootveld/telescope-zoxide
+361
+7
+created 2021-03-27 /
+updated 2024-08-28
+An extension for telescope.nvim that allows you operate zoxide within Neovim.
+fuzzy-finder
+miversen33/netman.nvim
+360
+49
+created 2022-01-30 /
+updated 2025-09-13
+Neovim (Lua powered) Network Resource Manager
+remote-development
+GeorgesAlkhouri/nvim-aider
+358
+4
+created 2024-11-19 /
+updated 2025-10-28
+🤖 Seamlessly integrate Aider with Neovim for an enhanced AI-assisted coding experience!
+ai
+mawkler/modicator.nvim
+355
+4
+created 2022-10-04 /
+updated 2025-10-24
+Cursor line number mode indicator plugin for Neovim
+bars-and-linescursorline
+m4xshen/smartcolumn.nvim
+349
+2
+created 2023-02-17 /
+updated 2025-07-21
+A Neovim plugin hiding your colorcolumn when unneeded.
+bars-and-lines
+svermeulen/vimpeccable
+349
+9
+created 2020-09-06 /
+updated 2021-12-28
+Neovim plugin that allows you to easily map keys directly to lua code inside your init.lua
+neovim-lua-development
+nosduco/remote-sshfs.nvim
+348
+15
+created 2023-03-28 /
+updated 2025-09-29
+Explore, edit, and develop on a remote machine via SSHFS with Neovim
+remote-development
+vijaymarupudi/nvim-fzf
+347
+2
+created 2021-01-02 /
+updated 2024-10-21
+A Lua API for using fzf in neovim.
+fuzzy-finder
+2KAbhishek/nerdy.nvim
+344
+0
+created 2023-09-23 /
+updated 2025-11-16
+Find Nerd Glyphs Easily 🤓🔭
+icon
+NTBBloodbath/cheovim
+343
+8
+created 2021-05-21 /
+updated 2023-08-01
+Neovim configuration switcher written in Lua. Inspired by chemacs.
+plugin-manager
+ojroques/nvim-lspfuzzy
+343
+0
+created 2020-12-08 /
+updated 2025-08-17
+A Neovim plugin to make the LSP client use FZF
+lsp
+lewis6991/pckr.nvim
+339
+8
+created 2023-04-05 /
+updated 2025-09-25
+Spiritual successor of https://github.com/wbthomason/packer.nvim
+plugin-manager
+Bekaboo/deadcolumn.nvim
+337
+2
+created 2023-03-24 /
+updated 2025-09-03
+A neovim plugin that shows colorcolumn dynamically
+pluginbars-and-lines
+harrisoncramer/GitLab.nvim
+337
+24
+created 2023-04-16 /
+updated 2025-06-24
+Manage Gitlab resources in Neovim
+gitgitlab
+altermo/nwm
+336
+1
+created 2023-12-15 /
+updated 2024-06-19
+A graphical display window manager in neovim
+split-and-window
+dcampos/nvim-snippy
+336
+7
+created 2021-07-16 /
+updated 2025-09-20
+Snippet plugin for Neovim written in Lua
+snippet
+tamago324/nlsp-settings.nvim
+335
+10
+created 2021-03-21 /
+updated 2025-11-12
+A plugin for setting Neovim LSP with JSON or YAML files
+lsp
+zaldih/themery.nvim
+335
+18
+created 2023-04-19 /
+updated 2025-01-01
+A colorscheme picker with live preview and persistence for neovim ✨
+colorschemecolorscheme-switchers
+zbirenbaum/neodim
+335
+5
+created 2022-04-08 /
+updated 2025-01-09
+Neovim plugin for dimming the highlights of unused functions, variables, parameters, and more
+utility
+gennaro-tedesco/nvim-jqx
+334
+2
+created 2021-03-04 /
+updated 2024-05-30
+Populate the quickfix with json entries
+programming-languages-support
+t-troebst/perfanno.nvim
+333
+8
+created 2022-02-07 /
+updated 2024-12-28
+NeoVim lua plugin that annotates source code with profiling information from perf, LuaJIT, or other profilers.
+debugging
+ekickx/clipboard-image.nvim
+332
+10
+created 2021-01-12 /
+updated 2022-11-09
+Neovim Lua plugin to paste image from clipboard.
+media
+oxfist/night-owl.nvim
+327
+5
+created 2023-01-02 /
+updated 2024-09-11
+🦉 🌌 Night Owl colorscheme implementation for Neovim with support for Treesitter and semantic tokens
+colorschemetreesitter-colorschemes
+thesimonho/kanagawa-paper.nvim
+326
+2
+created 2024-06-02 /
+updated 2025-11-16
+🌊 Remixed Kanagawa colourschemes with muted colors. For Neovim.
+colorschemetreesitter-colorschemes
+soulis-1256/eagle.nvim
+325
+1
+created 2023-10-24 /
+updated 2025-11-02
+Show diagnostics and lsp info inside a custom window
+lsp
+Olical/nfnl
+324
+6
+created 2023-07-03 /
+updated 2025-11-02
+Enhance your Neovim with Fennel
+fennel
+potamides/pantran.nvim
+324
+8
+created 2022-02-08 /
+updated 2025-04-07
+Use your favorite machine translation engines without having to leave your favorite editor.
+language
+bngarren/checkmate.nvim
+323
+3
+created 2025-04-06 /
+updated 2025-11-15
+A full-featured, Markdown-based Neovim todo plugin
+note-taking
+gennaro-tedesco/nvim-peekup
+323
+1
+created 2021-02-09 /
+updated 2023-02-23
+👀 dynamically interact with vim registers
+register
+ghillb/cybu.nvim
+322
+0
+created 2022-04-02 /
+updated 2025-07-24
+Neovim plugin that offers context when cycling buffers in the form of a customizable notification window.
+utility
+dgagn/diagflow.nvim
+318
+13
+created 2023-07-08 /
+updated 2025-03-04
+LSP diagnostics in virtual text at the top right of your screen
+diagnosticsplugin
+svermeulen/text-to-colorscheme
+316
+6
+created 2023-06-14 /
+updated 2024-08-14
+Neovim colorschemes generated on the fly with a text prompt using ChatGPT
+colorschemetreesitter-colorschemes
+tjdevries/express_line.nvim
+316
+18
+created 2020-07-01 /
+updated 2021-12-01
+WIP: Statusline written in pure lua. Supports co-routines, functions and jobs.
+bars-and-linesstatusline
+filipdutescu/renamer.nvim
+314
+10
+created 2021-09-17 /
+updated 2022-08-29
+VS Code-like renaming UI for Neovim, writen in Lua.
+editing-support
+MunifTanjim/prettier.nvim
+314
+5
+created 2021-07-04 /
+updated 2025-04-08
+Prettier plugin for Neovim's built-in LSP client.
+formatting
+code-biscuits/nvim-biscuits
+313
+6
+created 2021-03-28 /
+updated 2025-10-08
+A neovim port of Assorted Biscuits. Ends up with more supported languages too.
+utility
+FrenzyExists/aquarium-vim
+309
+6
+created 2021-10-04 /
+updated 2024-11-27
+🌊 Aquarium, a simple vibrant dark theme for vim 🗒
+colorschemetreesitter-colorschemes
+kdheepak/panvimdoc
+307
+8
+created 2021-08-09 /
+updated 2025-09-25
+Write documentation in pandoc markdown. Generate documentation in vimdoc.
+programming-languages-supportmarkdown-and-latex
+ChristianChiarulli/nvcode-color-schemes.vim
+306
+25
+created 2020-10-29 /
+updated 2021-07-03
+A bunch of generated colorschemes (treesitter supported)
+colorschemetreesitter-colorschemes
+creativenull/efmls-configs-nvim
+304
+2
+created 2021-10-23 /
+updated 2025-11-03
+An unofficial collection of linters and formatters configured for efm-langserver for neovim.
+lsp
+VidocqH/lsp-lens.nvim
+304
+20
+created 2023-02-08 /
+updated 2023-12-07
+Neovim plugin for displaying references and difinition infos upon functions like JB's IDEA.
+lsp
+alex-popov-tech/store.nvim
+299
+2
+created 2025-06-23 /
+updated 2025-10-21
+🤖 5500+ neovim plugins database with automatic installation! 🚀
+plugin-manager
+keaising/im-select.nvim
+298
+8
+created 2022-07-27 /
+updated 2025-07-24
+Switch Input Method automatically depends on Neovim's edit mode
+editing-support
+Everblush/nvim
+287
+4
+created 2022-04-01 /
+updated 2025-05-18
+A port of everblush.vim but written in lua
+colorschemetreesitter-colorschemes
+gennaro-tedesco/nvim-possession
+287
+3
+created 2023-01-11 /
+updated 2025-09-07
+📌 the no-nonsense session manager
+session
+maxmx03/fluoromachine.nvim
+286
+1
+created 2022-09-03 /
+updated 2025-10-21
+Synthwave x Fluoromachine port for Neovim
+colorschemetreesitter-colorschemes
+azorng/goose.nvim
+284
+8
+created 2025-03-01 /
+updated 2025-11-07
+seamless neovim integration with goose - work with a powerful AI agent without leaving your editor
+ai
+gbprod/nord.nvim
+283
+6
+created 2022-12-01 /
+updated 2025-10-15
+An arctic, north-bluish clean and elegant Neovim theme.
+colorschemetreesitter-colorschemes
+matbme/JABS.nvim
+283
+12
+created 2021-05-30 /
+updated 2023-05-09
+Just Another Buffer Switcher for Neovim
+utility
+bfredl/nvim-luadev
+282
+2
+created 2018-10-30 /
+updated 2023-03-13
+REPL/debug console for nvim lua plugins
+neovim-lua-development
+okuuva/auto-save.nvim
+282
+3
+created 2022-10-09 /
+updated 2025-05-24
+🧶 Automatically save your changes in NeoVim
+editing-support
+Xuyuanp/scrollbar.nvim
+281
+9
+created 2020-09-17 /
+updated 2025-03-23
+scrollbar for neovim
+scrollingscrollbar
+ggandor/leap-spooky.nvim
+280
+8
+created 2022-10-29 /
+updated 2024-02-08
+👻 Actions at a distance
+motion
+chrisgrieser/nvim-rip-substitute
+279
+1
+created 2024-06-04 /
+updated 2025-10-13
+Search and replace in the current buffer with incremental preview, a convenient UI, and modern regex syntax.
+search
+LukasPietzschmann/telescope-tabs
+278
+1
+created 2022-10-06 /
+updated 2025-09-01
+Fly through your tabs in NeoVim ✈️
+utility
+0xstepit/flow.nvim
+277
+4
+created 2024-06-25 /
+updated 2025-02-16
+A flow-immersive Nvim colorscheme with fluorescent details.
+colorschemetreesitter-colorschemes
+LeonHeidelbach/trailblazer.nvim
+276
+4
+created 2023-01-11 /
+updated 2025-02-04
+TrailBlazer enables you to seemlessly move through important project marks as quickly and efficiently as possible to make your workflow blazingly fast ™.
+marks
+jpmcb/nvim-llama
+275
+9
+created 2023-08-26 /
+updated 2025-03-08
+🦙 Ollama interfaces for Neovim
+ai
+chrisgrieser/nvim-recorder
+272
+0
+created 2022-12-11 /
+updated 2025-10-13
+Enhance the usage of macros in Neovim.
+utilitykeybinding
+Mofiqul/adwaita.nvim
+272
+14
+created 2022-04-06 /
+updated 2025-07-03
+Neovim colorscheme using Gnome Adwaita syntax
+colorschemetreesitter-colorschemes
+iabdelkareem/csharp.nvim
+270
+15
+created 2023-07-12 /
+updated 2024-08-25
+Neovim plugin written in Lua, powered by omnisharp-roslyn, that aims to enhance the development experience for .NET developers.
+programming-languages-support
+LintaoAmons/bookmarks.nvim
+270
+16
+created 2024-02-02 /
+updated 2025-10-24
+Persistent bookmarks: hard disk of your thoughts
+marks
+axieax/urlview.nvim
+269
+4
+created 2022-01-30 /
+updated 2024-06-04
+🔎 Neovim plugin for viewing all the URLs in a buffer
+utility
+LintaoAmons/scratch.nvim
+268
+11
+created 2022-10-28 /
+updated 2025-09-07
+Create temporary playground files effortlessly. Find them later without worrying about filenames or locations.
+utility
+Shaobin-Jiang/IceNvim
+267
+3
+created 2023-07-30 /
+updated 2025-11-16
+A beautiful, powerful and customizable neovim config that is blazing fast
+preconfigured-configuration
+nvimdev/indentmini.nvim
+266
+4
+created 2023-04-13 /
+updated 2025-10-07
+A minimal and blazing fast indentline plugin
+formattingindent
+someone-stole-my-name/yaml-companion.nvim
+266
+18
+created 2022-04-28 /
+updated 2024-07-14
+Get, set and autodetect YAML schemas in your buffers.
+programming-languages-supportyaml
+norcalli/nvim-terminal.lua
+265
+8
+created 2019-10-16 /
+updated 2019-10-17
+A high performance filetype mode for Neovim which leverages conceal and highlights your buffer with the correct color codes.
+terminal-integration
+coffebar/neovim-project
+263
+3
+created 2023-09-17 /
+updated 2025-11-14
+Neovim project plugin simplifies project management by maintaining project history and providing quick access to projects via Telescope, snacks.nvim or fzf-lua
+session
+tzachar/cmp-ai
+263
+7
+created 2023-05-05 /
+updated 2025-04-21
+null
+ai
+piersolenski/import.nvim
+260
+0
+created 2023-09-03 /
+updated 2025-11-12
+An import picker that learns from your codebase
+dependency-management
+ThemerCorp/themer.lua
+259
+7
+created 2021-09-15 /
+updated 2023-10-15
+A simple, minimal highlighter plugin for neovim
+colorschemecolorscheme-creation
+adelarsq/neoline.vim
+257
+11
+created 2020-05-07 /
+updated 2024-04-25
+Status Line for Neovim focused on beauty and performance ✅💙💛🤍💚
+bars-and-linesstatusline
+brianhuster/live-preview.nvim
+257
+22
+created 2024-07-24 /
+updated 2025-10-19
+A Live Preview Plugin for Neovim that allows you to view Markdown, HTML (along with CSS, JavaScript), AsciiDoc, SVG files in a web browser with live updates.
+programming-languages-supportmarkdown-and-latex
+jinzhongjia/LspUI.nvim
+255
+0
+created 2023-01-19 /
+updated 2025-11-14
+A modern and useful UI plugin that wraps lsp operations.
+lsp
+prichrd/netrw.nvim
+255
+3
+created 2022-10-02 /
+updated 2024-07-23
+It's not because we use netrw that we cannot have nice things!
+file-explorer
+beauwilliams/statusline.lua
+253
+5
+created 2021-01-31 /
+updated 2025-04-30
+A zero-config minimal statusline for neovim written in lua featuring awesome integrations and blazing speed!
+bars-and-linesstatusline
+nvimtools/hydra.nvim
+252
+7
+created 2023-12-23 /
+updated 2025-05-03
+Create custom submodes and menus
+keybinding
+davidgranstrom/scnvim
+251
+22
+created 2019-01-29 /
+updated 2025-10-02
+Neovim frontend for SuperCollider.
+media
+AckslD/swenv.nvim
+248
+13
+created 2022-09-19 /
+updated 2025-02-09
+Tiny plugin to quickly switch python virtual environments from within neovim without restarting.
+programming-languages-support
+linrongbin16/gitlinker.nvim
+245
+2
+created 2023-02-18 /
+updated 2025-10-28
+Maintained fork of ruifm's gitlinker, refactored with bug fixes, ssh aliases, blame support and other improvements.
+git
+simonmclean/triptych.nvim
+245
+1
+created 2023-07-09 /
+updated 2025-08-22
+Directory browser plugin for Neovim, inspired by Ranger
+file-explorer
+toppair/reach.nvim
+245
+5
+created 2022-03-11 /
+updated 2022-11-21
+Buffer, mark, tabpage, colorscheme switcher for Neovim
+utility
+GnikDroy/projections.nvim
+243
+8
+created 2022-11-10 /
+updated 2023-06-29
+A map to your filesystem
+project
+Weissle/persistent-breakpoints.nvim
+243
+2
+created 2022-07-10 /
+updated 2025-03-22
+Neovim plugin for persistent breakpoints.
+debugging
+ray-x/starry.nvim
+242
+2
+created 2021-12-02 /
+updated 2025-04-15
+A pack of modern nvim color schemes: material, moonlight, Dracula (blood), Monokai, Mariana, Emerald, earlysummer, middlenight_blue... Fully support Treesitter, LSP and a variety of plugins.
+colorschemetreesitter-colorschemes
+crusj/bookmarks.nvim
+241
+10
+created 2022-05-03 /
+updated 2024-07-12
+Remember file locations and sort by time and frequency and support telescope.
+utility
+Iron-E/nvim-highlite
+241
+1
+created 2020-06-19 /
+updated 2025-11-13
+A colorscheme generator that is "lite" on logic for the developer.
+colorschemecolorscheme-creation
+zootedb0t/citruszest.nvim
+240
+2
+created 2023-06-27 /
+updated 2025-06-16
+A vibrant and refreshing neovim colorscheme inspired by citrus fruits.
+colorschemetreesitter-colorschemes
+nanotee/sqls.nvim
+239
+11
+created 2021-01-22 /
+updated 2025-09-02
+Neovim plugin for sqls that leverages the built-in LSP client
+programming-languages-support
+bfredl/nvim-miniyank
+238
+12
+created 2016-02-28 /
+updated 2023-11-06
+killring-alike plugin for neovim and vim 8 with no default mappings
+utility
+NTBBloodbath/doom-one.nvim
+238
+10
+created 2021-05-31 /
+updated 2025-06-28
+doom-emacs' doom-one Lua port for Neovim
+colorschemetreesitter-colorschemes
+tris203/hawtkeys.nvim
+237
+6
+created 2023-11-29 /
+updated 2024-05-07
+⌨️🔥 Suggest new easy to hit keymaps and find issues with your current key map configurations
+keybinding
+gfanto/fzf-lsp.nvim
+236
+11
+created 2020-11-29 /
+updated 2023-02-02
+Enable the power of fzf fuzzy search for the neovim built in lsp
+lsp
+junnplus/lsp-setup.nvim
+236
+1
+created 2022-04-24 /
+updated 2025-05-14
+A simple wrapper for nvim-lspconfig and mason-lspconfig to easily setup LSP servers.
+lsp
+milanglacier/yarepl.nvim
+236
+4
+created 2023-06-03 /
+updated 2025-11-04
+Versatile REPL/CLI manager. Multiple sending modes with parallel sessions, buffer attachments, and cross-language support. AI CLI integration for Aider  and OpenAI Codex. Picker support, project-level configs, code cell text objects, and native dot-repeat.
+code-runner
+rasulomaroff/reactive.nvim
+236
+9
+created 2023-07-23 /
+updated 2025-01-07
+Reactivity. Right in your neovim.
+color
+serenevoid/kiwi.nvim
+236
+8
+created 2023-07-13 /
+updated 2025-07-07
+A stripped down VimWiki for Neovim
+note-taking
+chrisgrieser/nvim-early-retirement
+235
+0
+created 2023-03-31 /
+updated 2025-10-13
+Send buffers into early retirement by automatically closing them after x minutes of inactivity.
+pluginsplit-and-windowbuffer
+cljoly/telescope-repo.nvim
+235
+14
+created 2021-06-04 /
+updated 2025-01-21
+🦘 Jump into the repositories (git, mercurial…) of your filesystem with telescope.nvim, without any setup
+project
+LionC/nest.nvim
+235
+9
+created 2021-08-14 /
+updated 2021-09-26
+null
+keybinding
+rockerBOO/boo-colorscheme-nvim
+234
+3
+created 2020-11-11 /
+updated 2025-05-19
+Boo is a colorscheme for Neovim with handcrafted support for LSP, Tree-sitter.
+colorschemetreesitter-colorschemes
+cuducos/yaml.nvim
+233
+1
+created 2021-06-09 /
+updated 2025-10-10
+🍒 YAML toolkit for Neovim users
+programming-languages-supportyaml
+Fildo7525/pretty_hover
+233
+3
+created 2023-04-09 /
+updated 2025-08-22
+A small and customizable Neovim plugin for pretty printing the hover information from LSP servers
+lsp
+jghauser/mkdir.nvim
+233
+1
+created 2021-05-16 /
+updated 2022-07-23
+This neovim plugin creates missing folders on save.
+utility
+linrongbin16/lsp-progress.nvim
+233
+0
+created 2023-01-30 /
+updated 2025-09-20
+A performant lsp progress status for Neovim.
+lsp
+samjwill/nvim-unception
+232
+9
+created 2022-05-21 /
+updated 2025-04-03
+A plugin that leverages Neovim's built-in RPC functionality to simplify opening files from within Neovim's terminal emulator without nesting sessions.
+terminal-integration
+artemave/workspace-diagnostics.nvim
+231
+1
+created 2024-02-07 /
+updated 2025-05-25
+Populate diagnostics for _all_ projects files, not just opened ones.
+lspdiagnostics
+dasupradyumna/midnight.nvim
+231
+2
+created 2023-05-07 /
+updated 2024-11-01
+:crescent_moon:  A modern black neovim theme written in Lua, with comfortable color contrast for a pleasant visual experience, with LSP and treesitter support
+plugincolorschemetreesitter-colorschemes
+hinell/lsp-timeout.nvim
+231
+0
+created 2023-09-22 /
+updated 2023-11-06
+Automatically start/stop LSP servers, keeps RAM usage low
+lsp
+tomiis4/hypersonic.nvim
+231
+4
+created 2023-01-25 /
+updated 2024-08-11
+A Neovim plugin that provides an explanation for regular expressions.
+editing-support
+azratul/live-share.nvim
+230
+0
+created 2024-07-17 /
+updated 2025-05-03
+Creates a "Live Share" server in Neovim, similar to the Visual Studio Code Live Share functionality
+remote-development
+udayvir-singh/tangerine.nvim
+226
+9
+created 2022-01-13 /
+updated 2024-10-18
+🍊 Sweet Fennel integration for Neovim
+fennel
+diegoulloao/neofusion.nvim
+225
+0
+created 2024-05-20 /
+updated 2025-03-17
+nvim theme blending lava red and ice blue for a vibrant coding experience ✨
+colorschemetreesitter-colorschemes
+lumen-oss/lz.n
+223
+0
+created 2024-01-05 /
+updated 2025-11-15
+🦥 A dead simple lazy-loading Lua library for Neovim plugins.
+neovim-lua-development
+axkirillov/hbac.nvim
+218
+0
+created 2023-04-05 /
+updated 2024-10-09
+Heuristic buffer auto-close
+utility
+gbprod/cutlass.nvim
+218
+2
+created 2021-12-08 /
+updated 2025-10-23
+Plugin that adds a 'cut' operation separate from 'delete'
+editing-support
+Wansmer/langmapper.nvim
+217
+1
+created 2022-12-30 /
+updated 2025-05-05
+A plugin that makes Neovim more friendly to non-English input methods 🤝
+keybinding
+jubnzv/mdeval.nvim
+215
+4
+created 2021-06-13 /
+updated 2024-11-30
+Neovim plugin that evaluates code blocks inside documents
+programming-languages-supportmarkdown-and-latex
+chrisgrieser/nvim-genghis
+214
+1
+created 2022-11-21 /
+updated 2025-10-13
+Lightweight and quick file operations without being a full-blown file manager.
+file-explorerutility
+David-Kunz/jester
+213
+4
+created 2021-07-11 /
+updated 2025-01-15
+A Neovim plugin to easily run and debug Jest tests
+test
+chrisgrieser/nvim-lsp-endhints
+212
+0
+created 2024-06-30 /
+updated 2025-10-13
+Display LSP inlay hints at the end of the line, rather than within the line.
+lsp
+askfiy/visual_studio_code
+209
+4
+created 2023-02-28 /
+updated 2024-09-24
+A `neovim` theme that highly restores `vscode`, so that your friends will no longer be surprised that you use `neovim`, because they will think you are using `vscode` ..
+colorschemetreesitter-colorschemes
+tadmccorkle/markdown.nvim
+209
+8
+created 2023-07-14 /
+updated 2025-10-02
+Configurable tools for working with Markdown in Neovim.
+programming-languages-supportmarkdown-and-latex
+winston0410/range-highlight.nvim
+209
+3
+created 2021-05-15 /
+updated 2025-06-20
+An extremely lightweight plugin (~ 120loc) that hightlights ranges you have entered in commandline.
+color
+sitiom/nvim-numbertoggle
+208
+2
+created 2022-07-04 /
+updated 2025-10-13
+Neovim plugin to automatically toggle between relative and absolute line numbers. Written in Lua.
+utility
+alec-gibson/nvim-tetris
+207
+7
+created 2021-03-13 /
+updated 2021-06-28
+Bringing emacs' greatest feature to neovim - Tetris!
+game
+alvarosevilla95/luatab.nvim
+207
+8
+created 2021-07-05 /
+updated 2025-03-21
+Tabline lua plugin for neovim
+bars-and-linestabline
+chomosuke/term-edit.nvim
+207
+7
+created 2023-01-09 /
+updated 2024-10-17
+Vim Keybindings in Neovim's Built-in Terminal
+terminal-integration
+Abstract-IDE/Abstract
+206
+2
+created 2021-07-22 /
+updated 2023-12-01
+neovim as an IDE
+preconfigured-configuration
+shaeinst/roshnivim
+206
+2
+created 2021-07-22 /
+updated 2023-12-01
+neovim as an IDE
+preconfigured-configuration
+Zeioth/markmap.nvim
+206
+2
+created 2023-05-24 /
+updated 2025-11-11
+Visualize your Markdown as mindmaps with markmap
+programming-languages-supportmarkdown-and-latex
+EthanJWright/vs-tasks.nvim
+205
+0
+created 2021-08-05 /
+updated 2025-10-27
+A telescope plugin that runs tasks similar to VS Code's task implementation.
+code-runner
+rockyzhang24/arctic.nvim
+204
+2
+created 2022-07-01 /
+updated 2024-12-18
+Neovim color schemes ported from VSCode Dark+ and Dark Modern with Treesitter and semantic token highlighting
+colorschemetreesitter-colorschemes
+Tsuzat/NeoSolarized.nvim
+203
+3
+created 2022-08-03 /
+updated 2025-05-15
+NeoSolarized colorscheme for NeoVim with full transparency
+colorschemetreesitter-colorschemes
+booperlv/nvim-gomove
+202
+3
+created 2021-10-30 /
+updated 2022-07-19
+A complete plugin for moving and duplicating blocks and lines, with complete fold handling, reindenting, and undoing in one go.
+editing-support
+MunifTanjim/nougat.nvim
+202
+3
+created 2022-10-26 /
+updated 2024-01-07
+🍫 Hyperextensible Statusline / Tabline / Winbar for Neovim 🚀
+bars-and-linesstatusline
+ray-x/sad.nvim
+201
+4
+created 2021-12-03 /
+updated 2025-04-30
+Space Age seD in Neovim. A project-wide find and replace plugin for Neovim.
+search
+chrisgrieser/nvim-tinygit
+200
+1
+created 2023-09-20 /
+updated 2025-11-08
+A lightweight bundle of commands focused on quick and streamlined git operations.
+plugingit
+ishan9299/nvim-solarized-lua
+199
+16
+created 2021-03-31 /
+updated 2024-03-04
+solarized colorscheme in lua for nvim 0.5
+colorschemetreesitter-colorschemes
+rawnly/gist.nvim
+199
+3
+created 2023-03-14 /
+updated 2025-04-08
+Neovim plugin that allows you to create a Github Gist from the current file
+plugingistgitutility
+Darazaki/indent-o-matic
+198
+0
+created 2021-09-18 /
+updated 2023-06-03
+Dumb automatic fast indentation detection for Neovim written in Lua
+formattingindent
+ojroques/nvim-hardline
+198
+2
+created 2020-12-22 /
+updated 2023-08-20
+A simple Neovim statusline
+bars-and-linesstatusline
+rafamadriz/neon
+198
+2
+created 2021-05-07 /
+updated 2022-11-27
+Customizable coloscheme with dark and light options, vivid colors and easy on the eye.
+colorschemetreesitter-colorschemes
+klen/nvim-test
+196
+20
+created 2021-12-30 /
+updated 2023-05-02
+A Neovim wrapper for running tests
+test
+sQVe/sort.nvim
+196
+0
+created 2021-11-15 /
+updated 2025-08-25
+Sorting plugin for Neovim that supports line-wise and delimiter sorting.
+editing-support
+nvim-mini/MiniMax
+194
+1
+created 2025-10-06 /
+updated 2025-11-13
+Neovim config examples based on MINI
+preconfigured-configuration
+nguyenvukhang/nvim-toggler
+190
+3
+created 2022-08-16 /
+updated 2024-06-15
+invert text in vim, purely with lua.
+utility
+cpea2506/one_monokai.nvim
+189
+1
+created 2021-10-29 /
+updated 2025-09-10
+One Monokai for Neovim
+colorschemetreesitter-colorschemes
+subnut/nvim-ghost.nvim
+189
+11
+created 2020-10-04 /
+updated 2024-11-25
+:ghost: GhostText plugin for Neovim with zero dependencies :tada: Supports neovim running inside WSL too! :partying_face: Windows/Linux/macOS supported out-of-the-box! :smile: (Other OSes need python3.6+ installed)
+utility
+ellisonleao/carbon-now.nvim
+188
+0
+created 2022-02-21 /
+updated 2025-11-05
+Create beautiful code snippets directly from your neovim terminal
+snippet
+Thiago4532/mdmath.nvim
+188
+13
+created 2024-09-26 /
+updated 2024-12-27
+A Neovim plugin for inline LaTeX equation previews in Markdown.
+programming-languages-supportmarkdown-and-latex
+tveskag/nvim-blame-line
+187
+3
+created 2019-03-04 /
+updated 2025-03-03
+A small plugin that uses neovims virtual text to print git blame info at the end of the current line.
+git
+adelarsq/image_preview.nvim
+186
+10
+created 2022-10-08 /
+updated 2024-10-21
+Image Preview for Neovim 🖼
+media
+datsfilipe/vesper.nvim
+184
+0
+created 2024-01-31 /
+updated 2025-04-21
+Porting Vesper theme from Visual Studio Code to Neovim.
+colorschemetreesitter-colorschemes
+FabianWirth/search.nvim
+184
+6
+created 2023-12-07 /
+updated 2024-05-21
+nvim plugin that adds tabs for telescope search
+search
+nat-418/boole.nvim
+184
+12
+created 2022-10-11 /
+updated 2023-07-08
+Neovim plugin for toggling booleans, etc.
+editing-support
+neo451/feed.nvim
+182
+8
+created 2024-08-24 /
+updated 2025-10-14
+Neovim feed reader, rss, atom and jsonfeed, all in lua
+media
+ray-x/guihua.lua
+182
+5
+created 2021-04-15 /
+updated 2025-11-12
+A GUI library for Neovim plugin developers
+neovim-lua-development
+SidOfc/carbon.nvim
+182
+1
+created 2021-12-14 /
+updated 2025-02-04
+The simple directory tree viewer for Neovim written in Lua.
+file-explorer
+barreiroleo/ltex_extra.nvim
+181
+12
+created 2022-06-25 /
+updated 2025-11-01
+Provides external LTeX file handling (off-spec lsp) and other functions.
+lsp
+kiddos/gemini.nvim
+181
+7
+created 2024-01-28 /
+updated 2025-09-07
+gemini bindings for Neovim
+ai
+smjonas/snippet-converter.nvim
+181
+6
+created 2021-12-23 /
+updated 2023-09-21
+Bundle snippets from multiple sources and convert them to your format of choice.
+snippet
+tomasky/bookmarks.nvim
+180
+13
+created 2022-06-29 /
+updated 2024-05-09
+A Bookmarks Plugin With Global File Store  For Neovim Written In Lua.
+marks
+kelly-lin/ranger.nvim
+179
+11
+created 2023-04-28 /
+updated 2024-11-18
+Ranger plugin for neovim
+file-explorer
+Wansmer/sibling-swap.nvim
+179
+2
+created 2022-11-14 /
+updated 2025-05-29
+Neovim plugin for swaps closest siblings with Tree-Sitter
+editing-support
+is0n/jaq-nvim
+178
+11
+created 2021-10-30 /
+updated 2022-10-10
+⚙️ Just Another Quickrun Plugin for Neovim in Lua
+code-runner
+Vonr/align.nvim
+178
+7
+created 2022-06-05 /
+updated 2024-04-10
+A minimal plugin for NeoVim for aligning lines
+formatting
+jghauser/papis.nvim
+177
+7
+created 2022-09-30 /
+updated 2025-10-26
+Manage your bibliography from within your favourite editor
+note-taking
+yorickpeterse/nvim-pqf
+177
+1
+created 2023-03-15 /
+updated 2024-05-20
+Prettier quickfix/location list windows for NeoVim
+debuggingquickfix
+andersevenrud/nordic.nvim
+175
+5
+created 2020-12-17 /
+updated 2024-06-16
+A nord-esque colorscheme for neovim
+colorschemetreesitter-colorschemes
+gruvw/strudel.nvim
+175
+4
+created 2025-06-18 /
+updated 2025-11-15
+A Neovim based strudel.cc controller, live coding using Strudel from Neovim.
+utility
+ishan9299/modus-theme-vim
+175
+4
+created 2020-09-02 /
+updated 2022-10-09
+Port of modus-themes in neovim
+colorschemetreesitter-colorschemes
+topaxi/pipeline.nvim
+175
+4
+created 2023-03-30 /
+updated 2025-08-20
+See status of ci/cd pipeline runs directly in neovim. Currently supports GitHub Actions and GitLab CI.
+gitgithub
+krady21/compiler-explorer.nvim
+173
+1
+created 2021-09-13 /
+updated 2025-11-13
+Run compilers and inspect assembly directly from Neovim with the help of https://godbolt.org
+code-runner
+AckslD/nvim-trevJ.lua
+172
+6
+created 2022-04-04 /
+updated 2025-07-21
+Nvim-plugin for doing the opposite of join-line (J) of arguments, powered by treesitter
+editing-support
+adoyle-h/one.nvim
+172
+0
+created 2022-11-09 /
+updated 2025-09-23
+All-in-one neovim config framework in Lua.
+preconfigured-configuration
+elentok/format-on-save.nvim
+172
+6
+created 2023-07-14 /
+updated 2025-07-20
+Automatically formats files when saving using either LSP or shell utilities like prettierd or shfmt
+pluginformattinglsp
+klen/nvim-config-local
+172
+5
+created 2021-12-22 /
+updated 2025-01-21
+Secure load local config files for neovim
+project
+kazhala/close-buffers.nvim
+171
+6
+created 2021-07-27 /
+updated 2021-11-14
+:bookmark_tabs: Delete multiple vim buffers based on different conditions
+utility
+CosmicNvim/cosmic-ui
+170
+1
+created 2021-12-04 /
+updated 2025-01-27
+Cosmic-UI is a simple wrapper around specific vim functionality. Built in order to provide a quick and easy way to create a Cosmic UI experience with Neovim!
+utility
+IndianBoy42/tree-sitter-just
+170
+7
+created 2021-07-03 /
+updated 2025-01-05
+Treesitter grammar for Justfiles (casey/just)
+syntax
+amrbashir/nvim-docs-view
+169
+0
+created 2022-05-13 /
+updated 2025-08-12
+A neovim plugin to display lsp hover documentation in a side panel.
+lsp
+marilari88/twoslash-queries.nvim
+169
+3
+created 2022-10-05 /
+updated 2025-09-26
+Nvim lua plugin which adds support for twoslash queries into typescript projects
+lsp
+gisketch/triforce.nvim
+168
+3
+created 2025-11-08 /
+updated 2025-11-16
+Triforce is a Neovim plugin with beautiful UI that adds a bit of RPG flavor to your coding — XP, levels, and achievements while you work.
+utility
+fredrikaverpil/godoc.nvim
+167
+1
+created 2025-02-15 /
+updated 2025-09-04
+Fuzzy search Go packages/symbols and view docs from within Neovim
+programming-languages-supportgolang
+NTBBloodbath/galaxyline.nvim
+167
+13
+created 2021-09-15 /
+updated 2022-01-21
+neovim statusline plugin written in lua
+bars-and-linesstatusline
+X3eRo0/dired.nvim
+166
+4
+created 2022-07-08 /
+updated 2025-09-24
+Emacs dired like file manager for neovim
+file-explorer
+jghauser/follow-md-links.nvim
+164
+7
+created 2021-05-16 /
+updated 2025-09-01
+Easily follow markdown links with this neovim plugin
+programming-languages-supportmarkdown-and-latex
+svrana/neosolarized.nvim
+164
+6
+created 2021-10-23 /
+updated 2025-06-12
+Truecolor solarized theme for neovim in Lua using colorbuddy
+colorschemetreesitter-colorschemes
+yorickpeterse/nvim-window
+163
+0
+created 2023-03-15 /
+updated 2025-08-25
+Easily jump between NeoVim windows.
+split-and-window
+philosofonusus/ecolog.nvim
+161
+3
+created 2024-12-09 /
+updated 2025-10-30
+The most sophisticated all-in-one toolkit to work with .env files and environment variables in NeoVim
+utility
+gregorias/coerce.nvim
+158
+0
+created 2024-01-02 /
+updated 2025-07-24
+A Neovim plugin for changing keyword case.
+editing-support
+jedrzejboczar/toggletasks.nvim
+158
+5
+created 2022-05-05 /
+updated 2023-03-08
+Neovim task runner: JSON/YAML + toggleterm.nvim + telescope.nvim
+code-runner
+niyabits/calvera-dark.nvim
+158
+4
+created 2021-07-06 /
+updated 2021-08-12
+Calvera Dark Colorscheme for Neovim written in Lua with built-in support for native LSP, TreeSitter and many more plugins
+colorschemetreesitter-colorschemes
+LhKipp/nvim-nu
+157
+4
+created 2021-05-03 /
+updated 2024-12-10
+Basic editor support for the nushell language
+syntax
+miversen33/sunglasses.nvim
+156
+7
+created 2023-10-13 /
+updated 2025-01-12
+Put on your shades so you only see what you care about
+color
+polirritmico/monokai-nightasty.nvim
+156
+0
+created 2023-07-13 /
+updated 2025-10-26
+🫖 A dark/light theme for Neovim based on the Monokai color palette written in Lua, support for LSP, Treesitter and lots of plugins.
+colorschemetreesitter-colorschemes
+Chaitanyabsprip/present.nvim
+155
+0
+created 2022-01-10 /
+updated 2025-03-03
+Presentation plugin for neovim written in lua
+media
+chrisgrieser/nvim-kickstart-python
+154
+0
+created 2023-09-18 /
+updated 2025-06-16
+A launch point for your nvim configuration for Python
+preconfigured-configurationpython
+Badhi/nvim-treesitter-cpp-tools
+153
+6
+created 2021-12-08 /
+updated 2025-05-09
+C++ Helper Snippets Using Treesitter
+treesitter-basedprogramming-languages-supportediting-support
+google/executor.nvim
+153
+8
+created 2022-10-17 /
+updated 2025-08-15
+null
+code-runner
+kdheepak/monochrome.nvim
+153
+1
+created 2021-07-07 /
+updated 2021-07-14
+A monochrome colorscheme for neovim
+colorschemetreesitter-colorschemes
+CWood-sdf/banana.nvim
+152
+1
+created 2024-02-03 /
+updated 2025-10-09
+Write your plugin ui in html
+neovim-lua-development
+linrongbin16/fzfx.nvim
+152
+4
+created 2023-07-26 /
+updated 2025-08-23
+A Neovim fuzzy finder that updates on every keystroke.
+fuzzy-finder
+crispgm/nvim-go
+151
+3
+created 2021-03-01 /
+updated 2025-08-18
+A minimal implementation of Golang development plugin for Neovim
+programming-languages-supportgolang
+drybalka/tree-climber.nvim
+151
+0
+created 2022-05-20 /
+updated 2022-10-14
+null
+motiontree-sitter-based
+cappyzawa/trim.nvim
+150
+8
+created 2020-09-16 /
+updated 2024-12-26
+This plugin trims trailing whitespace and lines.
+formatting
+willothy/moveline.nvim
+150
+6
+created 2023-02-23 /
+updated 2023-07-06
+Neovim plugin for moving lines up and down
+editing-support
+OXY2DEV/ui.nvim
+149
+3
+created 2025-04-03 /
+updated 2025-09-22
+A blueprint/template/guide to customize Neovim's UI using Lua.
+utility
+prochri/telescope-all-recent.nvim
+147
+1
+created 2022-12-11 /
+updated 2025-03-19
+(F)recency sorting for all Telescope pickers.
+search
+cstsunfu/.sea.nvim
+146
+0
+created 2017-10-09 /
+updated 2025-08-03
+21st-century NeoVim. Personal IDE. Mainly implemented by Lua.
+preconfigured-configuration
+SUSTech-data/neopyter
+145
+5
+created 2024-01-02 /
+updated 2025-10-24
+The  bridge between Neovim and Jupyterlab
+utility
+p00f/cphelper.nvim
+144
+3
+created 2021-02-20 /
+updated 2023-06-01
+Neovim helper for competitive programming. Use https://sr.ht/~p00f/cphelper.nvim instead
+gamecompetitive-programming
+Zeioth/heirline-components.nvim
+144
+3
+created 2024-02-04 /
+updated 2025-06-24
+Distro agnostic components for your Neovim heirline config
+bars-and-linesstatusline
+nvim-neotest/neotest-jest
+143
+11
+created 2022-06-08 /
+updated 2025-11-14
+null
+test
+Verf/deepwhite.nvim
+142
+0
+created 2023-08-10 /
+updated 2024-09-29
+DeepWhite colorscheme for Neovim.
+colorschemetreesitter-colorschemes
+backdround/global-note.nvim
+140
+4
+created 2024-02-11 /
+updated 2024-02-14
+Opens global note in a float window
+note-taking
+tjdevries/vlog.nvim
+140
+6
+created 2020-08-04 /
+updated 2020-08-04
+Single file, no dependency, easy copy & paste log file to add to your neovim lua plugins
+neovim-lua-development
+gregorias/coop.nvim
+139
+0
+created 2024-10-27 /
+updated 2025-07-24
+A Neovim plugin for readable concurrency with coroutines.
+neovim-lua-development
+HoNamDuong/hybrid.nvim
+138
+0
+created 2023-12-31 /
+updated 2025-07-09
+A dark Neovim theme written in Lua
+colorschemetreesitter-colorschemes
+crispgm/telescope-heading.nvim
+137
+5
+created 2021-04-29 /
+updated 2024-06-11
+An extension for telescope.nvim that allows you to switch between headings
+fuzzy-finder
+laktak/tome
+137
+1
+created 2024-05-04 /
+updated 2025-10-08
+🔁 Interactive Script playbooks for your terminal with Vim/Neovim (and Tmux)
+terminal-integration
+alexpasmantier/pymple.nvim
+136
+4
+created 2024-07-19 /
+updated 2025-04-21
+Refactor Python imports on file move/rename in Neovim
+lsp
+fdschmidt93/telescope-egrepify.nvim
+136
+10
+created 2023-03-21 /
+updated 2025-09-17
+Variable user customization for telescope.live_grep to set rg flags on-the-fly
+fuzzy-finder
+CWood-sdf/spaceport.nvim
+135
+0
+created 2023-09-13 /
+updated 2025-08-14
+The blazingly fastest way to get to your projects
+startup
+ZhiyuanLck/smart-pairs
+134
+7
+created 2022-02-09 /
+updated 2024-01-18
+Ultimate smart pairs written in lua!
+editing-support
+fei6409/log-highlight.nvim
+132
+0
+created 2023-04-24 /
+updated 2025-09-11
+Generic log syntax highlighting and log filetype management for Neovim
+syntax
+ofirgall/ofirkai.nvim
+132
+14
+created 2022-09-20 /
+updated 2024-10-26
+Color scheme for neovim, based on SublimeText 4 monokai
+colorschemetreesitter-colorschemes
+m00qek/plugin-template.nvim
+131
+2
+created 2021-04-24 /
+updated 2022-06-10
+A template to create Neovim plugins written in Lua
+externalboilerplate
+notomo/cmdbuf.nvim
+130
+0
+created 2021-01-30 /
+updated 2025-07-26
+Alternative command-line window plugin for neovim
+command-line
+nvim-telescope/telescope-bibtex.nvim
+130
+16
+created 2021-01-28 /
+updated 2024-03-28
+A telescope.nvim extension to search and paste bibtex entries into your TeX files.
+programming-languages-supportmarkdown-and-latex
+charludo/projectmgr.nvim
+129
+5
+created 2022-06-16 /
+updated 2025-06-26
+Quickly switch between projects and automate startup tasks.
+telescopesessionpluginutilityprojectstartup
+chrisgrieser/nvim-chainsaw
+129
+0
+created 2023-12-30 /
+updated 2025-10-26
+Smart and highly customizable insertion of various kinds of log statements.
+debugging
+gaborvecsei/usage-tracker.nvim
+129
+3
+created 2023-06-24 /
+updated 2023-11-10
+NeoVim plugin with which you can track the time you spent on files, projects, repos, filetypes
+utility
+Myzel394/easytables.nvim
+129
+2
+created 2023-10-04 /
+updated 2025-11-02
+Easily insert and edit markdown tables using Neovim with a live preview and useful helpers
+programming-languages-supportmarkdown-and-latex
+nyngwang/nvimgelion
+129
+4
+created 2023-04-23 /
+updated 2024-03-07
+Evangelion but for Vimmers
+colorschemetreesitter-colorschemes
+saghen/blink.indent
+129
+2
+created 2024-07-31 /
+updated 2025-11-12
+Performant indent guides for neovim
+formattingindent
+Owen-Dechow/videre.nvim
+128
+1
+created 2025-07-07 /
+updated 2025-09-21
+JSON explorer using Neovim's terminal interface.
+utility
+milisims/nvim-luaref
+126
+3
+created 2021-05-31 /
+updated 2022-02-16
+Add a vim :help reference for lua
+neovim-lua-development
+rachartier/tiny-devicons-auto-colors.nvim
+126
+0
+created 2024-05-17 /
+updated 2025-01-03
+A Neovim plugin that automatically assigns colors to devicons based on their nearest color in a predefined color palette.
+color
+woosaaahh/sj.nvim
+126
+0
+created 2022-09-10 /
+updated 2023-08-06
+Search based navigation combined with quick jump features.
+motion
+EvWilson/spelunk.nvim
+123
+2
+created 2024-10-15 /
+updated 2025-11-16
+Create and manage bookmarks as stacks in Neovim with a friendly UI.
+marks
+ptdewey/yankbank-nvim
+123
+0
+created 2024-03-14 /
+updated 2025-08-15
+Neovim plugin improving access to clipboard history
+editing-support
+DrKJeff16/wezterm-types
+122
+0
+created 2023-08-16 /
+updated 2025-11-17
+WezTerm Lua config types for Lua Language Server, with Neovim and VSCode compatibility.
+neovim-lua-development
+emmanueltouzery/decisive.nvim
+122
+2
+created 2024-05-23 /
+updated 2025-06-05
+Neovim plugin to assist work with CSV files
+utilitycsv-files
+LintaoAmons/cd-project.nvim
+122
+6
+created 2024-01-21 /
+updated 2025-05-17
+I tried quite a lot `Project Management` plugins. In the end, I found all I need is just an easier way to `cd` to another project directory.
+project
+metalelf0/jellybeans-nvim
+122
+2
+created 2021-04-05 /
+updated 2025-01-15
+A port of jellybeans colorscheme for neovim
+colorschemelua-colorscheme
+Shatur/neovim-tasks
+122
+4
+created 2022-09-10 /
+updated 2025-09-08
+A statefull task manager focused on integration with build systems.
+code-runner
+s1n7ax/nvim-terminal
+121
+2
+created 2021-01-28 /
+updated 2025-08-05
+A Lua-Neovim plugin that toggles a terminal
+terminal-integration
+VidocqH/data-viewer.nvim
+121
+9
+created 2023-09-28 /
+updated 2023-11-03
+Table view for data files, csv, tsv
+utilitycsv-files
+seandewar/actually-doom.nvim
+119
+3
+created 2025-04-02 /
+updated 2025-08-25
+Play DOOM in Neovim v0.11+ on Linux & macOS
+game
+nfrid/due.nvim
+118
+0
+created 2021-06-14 /
+updated 2023-09-04
+Neovim plugin for displaying due dates
+note-taking
+sschleemilch/slimline.nvim
+117
+3
+created 2024-08-23 /
+updated 2025-11-15
+A neovim statusline
+bars-and-linesstatusline
+samharju/yeet.nvim
+116
+0
+created 2024-02-03 /
+updated 2025-06-13
+Plugin for running shell commands in terminal buffers or tmux panes.
+terminal-integration
+tokiory/neovim-boilerplate
+115
+0
+created 2023-04-30 /
+updated 2025-06-23
+Modern Neovim Boilerplate ✨
+starter-templates
+vxpm/ferris.nvim
+115
+1
+created 2023-10-09 /
+updated 2025-08-04
+Neovim plugin for interacting with Rust-Analyzer's LSP extensions
+lsp
+Th3Whit3Wolf/one-nvim
+114
+5
+created 2021-01-25 /
+updated 2021-06-10
+Atom one theme
+colorschemetreesitter-colorschemes
+winston0410/commented.nvim
+114
+4
+created 2021-05-29 /
+updated 2022-03-12
+Neovim commenting plugin in Lua. Support operator, motions and more than 60 languages! :fire:
+editing-supportcomment
+axkirillov/unified.nvim
+113
+8
+created 2025-03-25 /
+updated 2025-11-06
+an inline, unified diff viewer for neovim
+git
+lalitmee/cobalt2.nvim
+113
+0
+created 2021-09-17 /
+updated 2025-09-05
+cobalt2 theme for neovim in Lua using colorbuddy
+colorschemelua-colorscheme
+davidgranstrom/nvim-markdown-preview
+111
+11
+created 2018-05-10 /
+updated 2022-05-21
+Markdown preview for neovim using pandoc and live-server
+programming-languages-supportmarkdown-and-latex
+Abstract-IDE/Abstract-cs
+110
+2
+created 2021-10-28 /
+updated 2025-06-30
+Colorscheme for (neo)vim written in lua, specially made for roshnivim with Tree-sitter support.
+colorschemetreesitter-colorschemes
+mawkler/demicolon.nvim
+110
+1
+created 2024-08-06 /
+updated 2025-10-07
+Overloaded ; and , keys in Neovim
+keybinding
+OXY2DEV/foldtext.nvim
+109
+1
+created 2024-07-13 /
+updated 2025-09-24
+Dynamic & stylized foldtext for Neovim
+editing-support
+phha/zenburn.nvim
+109
+4
+created 2022-03-31 /
+updated 2024-01-31
+Zenburn for the modern age
+colorschemetreesitter-colorschemes
+windwp/nvim-projectconfig
+109
+3
+created 2021-02-16 /
+updated 2024-07-28
+neovim projectconfig
+project
+echaya/neowiki.nvim
+108
+0
+created 2025-06-17 /
+updated 2025-09-26
+neowiki.nvim: modern vimwiki successor for instant notes & GTD 🚀📝
+note-taking
+cvigilv/esqueleto.nvim
+106
+5
+created 2022-11-25 /
+updated 2025-04-19
+Reduce your boilerplate code the lazy-bones way
+snippet
+jghauser/kitty-runner.nvim
+106
+7
+created 2021-05-16 /
+updated 2025-08-31
+A neovim plugin allowing you to easily send lines from the current buffer to another kitty terminal
+terminal-integration
+otavioschwanck/telescope-alternate.nvim
+106
+5
+created 2022-09-24 /
+updated 2025-07-05
+Alternate between common files using pre-defined regexp.  Just map the patterns and starting navigating between files that are related.
+project
+seandewar/nvimesweeper
+106
+1
+created 2021-08-28 /
+updated 2023-02-27
+Play Minesweeper in your favourite text editor (Neovim 0.7+)
+game
+chrisgrieser/nvim-rulebook
+105
+0
+created 2023-09-21 /
+updated 2025-10-16
+All-around helper for dealing with errors and diagnostics: Prettify typescript errors, add inline-comments to ignore rules, and lookup rule documentation online.
+plugindiagnosticscomment
+theory-of-everything/nii-nvim
+105
+1
+created 2021-08-06 /
+updated 2022-09-23
+A minimal neovim configuration
+preconfigured-configuration
+udayvir-singh/hibiscus.nvim
+105
+3
+created 2022-03-31 /
+updated 2024-06-21
+:hibiscus: Flavored Fennel Macros for Neovim
+fennel
+XXiaoA/atone.nvim
+105
+4
+created 2025-10-08 /
+updated 2025-11-14
+Modern undotree plugin for nvim
+editing-support
+mangelozzi/rgflow.nvim
+104
+1
+created 2020-07-15 /
+updated 2025-08-11
+Help you get in the flow with ripgrep in Neovim
+search
+moyiz/git-dev.nvim
+103
+2
+created 2024-04-14 /
+updated 2025-10-23
+Open remote git repositories in the comfort of Neovim.
+git
+ptdewey/pendulum-nvim
+103
+0
+created 2024-04-11 /
+updated 2025-06-25
+Track time spent coding in Neovim
+utility
+dzfrias/arena.nvim
+102
+3
+created 2023-09-17 /
+updated 2024-12-18
+A smart (frecency-based) buffer switcher
+utility
+liangxianzhe/nap.nvim
+102
+1
+created 2023-02-06 /
+updated 2023-11-12
+Quickly move between next and previous NeoVim buffer, tab, file, quickfix, diagnostic, etc.
+motion
+sontungexpt/url-open
+102
+9
+created 2023-08-19 /
+updated 2025-10-29
+Minimal plugin allow you to open url under cursor in neovim without netrw with default browser of your system and highlight url
+utility
+ecthelionvi/NeoColumn.nvim
+101
+0
+created 2023-03-20 /
+updated 2023-10-17
+Neovim plugin that highlights individual characters with a toggleable ColorColumn.
+bars-and-lines
+mluders/comfy-line-numbers.nvim
+101
+6
+created 2024-06-21 /
+updated 2025-11-07
+A Neovim plugin that makes vertical motions more comfortable
+utility
+Th3Whit3Wolf/onebuddy
+101
+4
+created 2020-10-13 /
+updated 2021-04-01
+Light and dark atom one theme
+colorschemetreesitter-colorschemes
+chrsm/impulse.nvim
+100
+3
+created 2022-05-25 /
+updated 2022-06-26
+notion.so client for neovim
+note-taking
+Pakrohk-DotFiles/NvPak
+100
+7
+created 2020-11-15 /
+updated 2025-07-05
+A clean config for neovim to be of particular complexity
+pluginpreconfigured-configuration
+quolpr/quicktest.nvim
+100
+4
+created 2024-06-16 /
+updated 2025-11-04
+Run your tests inside nvim in split window or popup with live feedback
+test
+s1n7ax/nvim-comment-frame
+100
+1
+created 2021-07-18 /
+updated 2025-08-05
+Detects the language using treesitter and adds a comment block
+editing-supportcomment
+tummetott/unimpaired.nvim
+100
+1
+created 2022-12-27 /
+updated 2025-10-16
+LUA port of tpope's famous vim-unimpaired plugin
+editing-support
+gbprod/stay-in-place.nvim
+99
+1
+created 2022-07-08 /
+updated 2023-01-20
+Neovim plugin that prevent cursor from moving when using shift and filter actions.
+editing-support
+rafcamlet/tabline-framework.nvim
+98
+4
+created 2021-11-28 /
+updated 2023-03-10
+User-friendly framework for building your dream tabline in a few lines of code.
+bars-and-linestabline
+Xuyuanp/yanil
+98
+5
+created 2020-09-29 /
+updated 2022-03-28
+Yet Another Nerdtree In Lua
+file-explorer
+Kicamon/markdown-table-mode.nvim
+97
+5
+created 2024-03-29 /
+updated 2025-07-13
+A lightweight markdown format plugin like vim-table-mode but write in lua
+programming-languages-supportmarkdown-and-latex
+OscarCreator/rsync.nvim
+97
+8
+created 2023-04-16 /
+updated 2024-08-08
+neovim plugin which synchronises project with rsync on save.
+deployment
+rktjmp/paperplanes.nvim
+97
+0
+created 2021-08-05 /
+updated 2025-07-11
+Neovim :airplane: Pastebins
+utility
+h-hg/fcitx.nvim
+96
+3
+created 2021-09-19 /
+updated 2022-06-24
+A Neovim plugin writing in Lua to switch and restore fcitx state for each buffer.
+editing-support
+Rolv-Apneseth/tfm.nvim
+96
+3
+created 2023-09-10 /
+updated 2025-05-25
+Neovim plugin for terminal file manager integration
+file-explorer
+frans-johansson/lazy-nvim-starter
+95
+1
+created 2023-03-05 /
+updated 2023-10-26
+A somewhat minimal but structured jumping-off point for Neovim with Lazy.nvim
+starter-templates
+TheBlob42/drex.nvim
+95
+1
+created 2021-11-09 /
+updated 2025-05-09
+Another directory/file explorer for Neovim written in Lua
+file-explorer
+sontungexpt/better-diagnostic-virtual-text
+94
+3
+created 2024-07-06 /
+updated 2024-07-27
+Enhances the display of virtual text for diagnostics in Neovim. This function aims to provide a more user-friendly and informative presentation of diagnostic messages directly within the editor.
+lspdiagnostics
+creativenull/diagnosticls-configs-nvim
+92
+2
+created 2021-03-07 /
+updated 2025-11-12
+An unofficial collection of linters and formatters configured for diagnostic-languageserver for neovim.
+lsp
+rktjmp/highlight-current-n.nvim
+92
+0
+created 2021-08-12 /
+updated 2023-06-26
+Highlights the current /, ? or * match under your cursor when pressing n or N and gets out of the way afterwards.
+search
+2KAbhishek/tdo.nvim
+91
+0
+created 2024-02-03 /
+updated 2025-10-15
+Fast & Simple Notes in Neovim 📃🚀
+note-taking
+crispgm/nvim-tabline
+91
+2
+created 2021-02-14 /
+updated 2024-06-02
+nvim port of tabline.vim with Lua
+bars-and-linestabline
+m-demare/attempt.nvim
+91
+2
+created 2022-05-05 /
+updated 2025-02-03
+Manage temporary buffers
+utility
+mhanberg/output-panel.nvim
+91
+2
+created 2023-04-14 /
+updated 2025-09-29
+A panel to view the logs from your LSP servers.
+pluginutility
+0styx0/abbreinder.nvim
+90
+0
+created 2021-07-11 /
+updated 2022-04-27
+Abbreviation reminder plugin for Neovim 0.5+
+note-taking
+DrKJeff16/project.nvim
+90
+1
+created 2024-06-29 /
+updated 2025-11-16
+A Neovim plugin that sets the cwd to the project root, stores projects in a history file, includes a telescope picker, supports fzf-lua, and provides UI tools
+project
+gbprod/phpactor.nvim
+90
+3
+created 2022-06-23 /
+updated 2025-11-07
+Lua version of the Phpactor vim plugin to take advantage of the latest Neovim features
+programming-languages-supportphp
+jghauser/fold-cycle.nvim
+90
+0
+created 2022-03-12 /
+updated 2025-08-31
+This neovim plugin allows you to cycle folds open or closed
+utility
+mozanunal/sllm.nvim
+90
+16
+created 2025-03-15 /
+updated 2025-08-24
+Integrate ChatGPT-style LLMs into Neovim: ask questions, keep multi-file context, pull diagnostics / command output, and chat without leaving your editor. Highly configurable, async, lua-only plugin.
+ai
+OXY2DEV/bars.nvim
+90
+1
+created 2024-07-13 /
+updated 2025-11-11
+A starting point/guide for creating custom statusline, statuscolumn, tabline & winbar for Neovim.
+bars-and-lines
+tomiis4/BufferTabs.nvim
+90
+0
+created 2023-07-10 /
+updated 2024-08-11
+A simple, fancy tabline for Neovim.
+bars-and-linestabline
+SunnyTamang/select-undo.nvim
+89
+1
+created 2024-07-13 /
+updated 2025-02-08
+undo specific lines or partial selections without affecting the rest of the file
+editing-support
+tenxsoydev/karen-yank.nvim
+89
+1
+created 2022-11-08 /
+updated 2023-07-29
+Neovim Lua plugin to improve register handling with delete, cut and yank mappings.
+register
+isak102/telescope-git-file-history.nvim
+88
+1
+created 2024-03-15 /
+updated 2025-05-27
+Open/preview contents of the current file at a specific commit, without using git checkout
+git
+VidocqH/auto-indent.nvim
+88
+0
+created 2023-10-18 /
+updated 2023-11-03
+Auto indent like VSCode when cursor at the first column and press  key
+formattingindent
+malbertzard/inline-fold.nvim
+87
+4
+created 2023-07-05 /
+updated 2023-07-31
+A neovim version of the inline fold plugin
+utility
+linrongbin16/lin.nvim
+86
+1
+created 2023-01-09 /
+updated 2025-10-23
+Lin Rongbin's Neovim Distribution
+preconfigured-configuration
+maxandron/goplements.nvim
+86
+1
+created 2024-07-27 /
+updated 2025-09-23
+Visualize Go struct and interface implementations
+programming-languages-supportgolang
+BirdeeHub/lze
+85
+0
+created 2024-08-26 /
+updated 2025-10-21
+A lazy-loading library for neovim, inspired by, but different from, nvim-neorocks/lz.n
+neovim-lua-development
+IlyasYOY/obs.nvim
+84
+6
+created 2023-03-05 /
+updated 2024-12-14
+Obsidian-like NeoVim plugin.
+note-taking
+antonk52/markdowny.nvim
+83
+3
+created 2023-01-11 /
+updated 2024-07-18
+Markdown like keymaps for toggling text formatting
+keybinding
+bennypowers/splitjoin.nvim
+83
+4
+created 2023-02-18 /
+updated 2025-07-08
+🪓🧷 Split or join list-like syntax constructs
+editing-support
+gennaro-tedesco/boilit
+83
+0
+created 2021-04-12 /
+updated 2022-11-22
+create boilerplate structure for neovim plugins
+externalboilerplate
+rktjmp/playtime.nvim
+83
+2
+created 2023-12-04 /
+updated 2025-08-29
+🃏 At last! A way to play card games on your computer!
+game
+TobinPalmer/rayso.nvim
+83
+1
+created 2023-05-31 /
+updated 2025-11-15
+A simple neovim plugin that enables you to instantly create snippets on ray.so
+snippet
+fnune/recall.nvim
+82
+1
+created 2024-03-07 /
+updated 2025-05-28
+Recall refines the use of Neovim marks by focusing on global marks, streamlining their usage and enhancing their visibility and navigability.
+marks
+trevorhauter/gitportal.nvim
+82
+8
+created 2024-09-10 /
+updated 2025-11-14
+Bridge the gap between your favorite git host & neovim.
+git
+YaroSpace/lua-console.nvim
+82
+0
+created 2024-10-15 /
+updated 2025-11-02
+A handy scratch pad / REPL / debug console for Lua development and Neovim exploration
+neovim-lua-development
+ysmb-wtsg/in-and-out.nvim
+82
+0
+created 2024-06-03 /
+updated 2025-08-15
+Neovim plugin for quick navigation in and out of surrounding characters like quotes, parentheses, curly braces, and square brackets.
+utility
+zdcthomas/yop.nvim
+82
+3
+created 2022-07-10 /
+updated 2023-05-28
+make you some user operators for great good
+utility
+jim-fx/sudoku.nvim
+79
+1
+created 2023-01-22 /
+updated 2023-12-11
+null
+game
+lkhphuc/jupyter-kernel.nvim
+79
+6
+created 2023-02-23 /
+updated 2023-10-24
+Get (IPython) Jupyter kernel completion suggestions and object inspection into Neovim.
+pluginprogramming-languages-supportcode-runnerdebuggingcompletionjupyter
+TobinPalmer/Tip.nvim
+79
+1
+created 2023-11-10 /
+updated 2024-02-04
+A simple plugin to greet you with a tip when you launch Neovim
+startup
+2KAbhishek/termim.nvim
+78
+0
+created 2024-02-18 /
+updated 2025-07-21
+Neovim Terminal, Improved 🦾💻
+terminal-integration
+MeanderingProgrammer/treesitter-modules.nvim
+78
+0
+created 2025-05-27 /
+updated 2025-11-13
+Original modules from nvim-treesitter master branch
+syntax
+norcalli/nvim-base16.lua
+78
+2
+created 2019-10-04 /
+updated 2019-10-16
+Programmatic lua library for setting base16 themes in Neovim.
+colorschemecolorscheme-creation
+nvimdev/hlsearch.nvim
+78
+0
+created 2022-11-20 /
+updated 2024-01-10
+auto remove search highlight and rehighlight when using n or N
+search
+2KAbhishek/octohub.nvim
+77
+0
+created 2024-09-26 /
+updated 2025-08-09
+All Your GitHub repos and more in Neovim 🐙🛠️
+gitgithub
+gpanders/nvim-moonwalk
+77
+0
+created 2021-08-07 /
+updated 2022-04-12
+Use any language that compiles to Lua in your Neovim configuration
+utility
+sontungexpt/stcursorword
+77
+0
+created 2023-09-24 /
+updated 2024-07-28
+A concise, precise, and high-performance cursor word highlighting plugin for Neovim, implemented in Lua.
+bars-and-linescursorline
+stevanmilic/nvim-lspimport
+77
+7
+created 2023-11-06 /
+updated 2024-03-10
+Automatically resolves imports for undefined terms in neovim.
+lsp
+lopi-py/luau-lsp.nvim
+76
+1
+created 2023-02-22 /
+updated 2025-10-02
+A luau-lsp extension to improve your experience in neovim.
+lsp
+ranjithshegde/ccls.nvim
+76
+4
+created 2022-04-22 /
+updated 2025-01-09
+Neovim plugin for ccls language server. Leverages off-spec extensions to  LSP client with AST browser
+lsp
+Jxstxs/conceal.nvim
+75
+1
+created 2022-10-27 /
+updated 2023-12-05
+A Neovim Plugin which uses Treesitter to conceal typical boiler Code
+editing-support
+killitar/obscure.nvim
+75
+4
+created 2024-07-21 /
+updated 2025-07-26
+A dark Neovim theme written in Lua, with support for LSP, Tree-sitter and lots of plugins.
+colorschemetreesitter-colorschemes
+seandewar/killersheep.nvim
+75
+1
+created 2022-03-01 /
+updated 2025-03-20
+Neovim port of killersheep (with blood!)
+game
+Aaronik/GPTModels.nvim
+74
+1
+created 2024-03-26 /
+updated 2025-06-26
+GPTModels - a multi model, window based LLM AI plugin for neovim, with an emphasis on stability and clean code
+ai
+apdot/doodle
+74
+0
+created 2025-08-17 /
+updated 2025-10-26
+Your second brain, inside Neovim.
+note-taking
+crispybaccoon/chaivim
+73
+0
+created 2023-12-01 /
+updated 2024-11-21
+:tea: easily configurable neovim system with solid defaults and a cozy editor experience.
+preconfigured-configuration
+theniceboy/nvim-deus
+73
+4
+created 2020-11-11 /
+updated 2025-04-29
+vim-deus with treesitter support
+colorschemetreesitter-colorschemes
+apyra/nvim-unity
+72
+8
+created 2025-04-04 /
+updated 2025-11-07
+Use Neovim as the default code editor for Unity — with .csproj generation, OmniSharp support and LSP-ready workflow.
+programming-languages-support
+chrisgrieser/nvim-puppeteer
+72
+0
+created 2023-09-18 /
+updated 2025-10-13
+Automatically convert strings to f-strings or template strings and back.
+editing-supportplugin
+s1n7ax/nvim-search-and-replace
+72
+1
+created 2021-09-01 /
+updated 2022-09-06
+Really simple plugin to search and replace multiple files
+search
+yarospace/dev-tools.nvim
+72
+0
+created 2025-04-28 /
+updated 2025-11-01
+Friendly developer tools for Nvim - Code Actions LSP server and library
+lsp
+lewpoly/sherbet.nvim
+71
+0
+created 2022-01-16 /
+updated 2022-12-17
+Neovim colorscheme written in Lua.
+colorschemetreesitter-colorschemes
+nyngwang/suave.lua
+71
+10
+created 2022-12-12 /
+updated 2025-08-02
+Multi-tabs project session automation
+project
+TheLeoP/powershell.nvim
+71
+0
+created 2023-11-08 /
+updated 2025-10-25
+First class powershell editor integration into Neovim
+programming-languages-supportpowershell
+cryptomilk/nightcity.nvim
+70
+0
+created 2023-04-17 /
+updated 2025-08-11
+🏙 Night City - A dark colorscheme for Neovim with LSP support
+colorschemetreesitter-colorschemes
+kr40/nvim-macros
+69
+1
+created 2024-01-31 /
+updated 2024-02-16
+Easy way to save and load Macros!
+register
+ldelossa/vimdark
+69
+0
+created 2019-04-16 /
+updated 2022-03-20
+A dark theme for vim based on vim-monotonic and chrome's dark reader
+colorschemetreesitter-colorschemes
+rasulomaroff/telepath.nvim
+69
+1
+created 2023-09-03 /
+updated 2024-04-15
+Actions at a distance using telepathy 🫢✨
+motion
+sontungexpt/witch
+69
+3
+created 2024-01-28 /
+updated 2024-07-22
+The main theme for stinvim  Easy to use, easy to config, easy to extend.
+colorschemetreesitter-colorschemes
+justinhj/battery.nvim
+68
+9
+created 2022-07-24 /
+updated 2025-07-23
+Neovim plugin to detect and view battery information
+statuslinediagnostics
+nyngwang/NeoTerm.lua
+68
+7
+created 2022-06-19 /
+updated 2023-06-22
+You can attach a terminal-buffer for each buffer.
+terminal-integration
+ofirgall/open.nvim
+68
+1
+created 2022-10-16 /
+updated 2023-07-06
+Open the current word with custom openers, GitHub shorthands for example.
+marks
+Nexmean/caskey.nvim
+67
+5
+created 2022-12-29 /
+updated 2023-01-06
+Declarative keymappings configuration using cascading trees
+keybinding
+ptdewey/darkearth-nvim
+67
+1
+created 2024-04-05 /
+updated 2025-08-20
+A dark and earthy colorscheme for Neovim.
+colorschemetreesitter-colorschemes
+wurli/visimatch.nvim
+67
+5
+created 2025-01-11 /
+updated 2025-09-25
+A tiny Neovim plugin to highlight text matching the current selection in visual mode 💫
+search
+alanfortlink/blackjack.nvim
+66
+0
+created 2023-02-24 /
+updated 2023-09-23
+Classic Black Jack game in Neovim
+game
+desdic/agrolens.nvim
+66
+0
+created 2023-03-14 /
+updated 2025-10-12
+Use Telescope or fzf to view pre-defined/custom treesitter queries
+syntax
+kiyoon/treesitter-indent-object.nvim
+66
+1
+created 2022-12-11 /
+updated 2025-10-30
+Context-aware indent textobject powered by Treesitter. `vai` to select current context.
+motiontree-sitter-based
+polirritmico/telescope-lazy-plugins.nvim
+66
+0
+created 2024-02-04 /
+updated 2025-02-15
+🧭 A Telescope extension to quickly access configurations of plugins managed by lazy.nvim.
+search
+2nthony/vitesse.nvim
+65
+1
+created 2023-01-06 /
+updated 2024-08-17
+Vitesse theme for neovim in Lua using colorbuddy
+colorschemetreesitter-colorschemes
+SCJangra/table-nvim
+65
+1
+created 2024-06-29 /
+updated 2025-11-09
+A markdown table editor for Neovim that formats the table as you type.
+programming-languages-supportmarkdown-and-latex
+y3owk1n/undo-glow.nvim
+65
+0
+created 2025-02-14 /
+updated 2025-09-27
+🌈 Add animated glow/highlight effects to your neovim operation (undo, redo, yank, paste and more) with simple APIs. Alternatives to highlight-undo.nvim and tiny-glimmer.nvim.
+animation
+doctorfree/cheatsheet.nvim
+64
+6
+created 2023-02-06 /
+updated 2025-10-31
+A cheatsheet plugin for neovim with bundled cheatsheets for the editor, multiple vim plugins, nerd-fonts, regex, etc. with a Telescope fuzzy finder interface !
+utility
+esmuellert/nvim-eslint
+64
+2
+created 2024-10-23 /
+updated 2025-10-18
+An ESLint plugin for Neovim, using VSCode ESLint LSP and native nvim LSP client
+lsp
+niuiic/code-shot.nvim
+64
+0
+created 2023-08-18 /
+updated 2025-01-03
+Neovim plugin to shot code
+media
+askfiy/nvim-picgo
+63
+2
+created 2022-04-23 /
+updated 2025-05-01
+🥳🥳 A neovim plugin based on picgo-core, written in Lua. 🌲 Allows you to add pictures to various picture beds at any time, and they can be accessed from any corner of the Internet. 🎆
+media
+y3owk1n/time-machine.nvim
+63
+0
+created 2025-04-20 /
+updated 2025-08-10
+Undo. Redo. Time travel. Take control of your edit history with an interactive timeline, diff previews, taggings, live reloading trees and cleanup functions.
+utility
+figsoda/nix-develop.nvim
+62
+0
+created 2023-01-09 /
+updated 2023-07-23
+Run `nix develop` without restarting neovim
+utility
+inhesrom/remote-ssh.nvim
+62
+6
+created 2024-08-13 /
+updated 2025-10-29
+null
+remote-development
+Kasama/nvim-custom-diagnostic-highlight
+62
+0
+created 2022-06-07 /
+updated 2023-05-09
+Simple plugin to add Highlights based on diagnostics
+lsp
+SalOrak/whaler.nvim
+62
+3
+created 2023-09-28 /
+updated 2025-04-26
+Telescope extension to change between directories blazingly fast
+project
+YousefHadder/markdown-plus.nvim
+62
+4
+created 2025-09-28 /
+updated 2025-11-14
+The full Markdown editing experience in neovim
+programming-languages-supportmarkdown-and-latex
+declancm/windex.nvim
+61
+1
+created 2022-03-23 /
+updated 2022-07-12
+🧼 Clean window maximizing, terminal toggling, window/tmux pane movements and more!
+split-and-windowtmux
+mong8se/actually.nvim
+61
+2
+created 2022-08-29 /
+updated 2025-10-13
+A plugin to help load the file you actually meant to load.
+startup
+NTBBloodbath/nvenv
+61
+2
+created 2021-04-09 /
+updated 2025-05-14
+A lightweight and blazing fast Neovim version manager.
+externalversion-manager
+ahkohd/buffer-sticks.nvim
+60
+0
+created 2025-09-28 /
+updated 2025-11-15
+buffers indicator & picker like no other
+utility
+backdround/improved-search.nvim
+60
+0
+created 2023-10-10 /
+updated 2023-12-21
+Add search abilities
+search
+adigitoleo/vim-mellow
+59
+0
+created 2020-09-10 /
+updated 2024-07-10
+A warm, minimalist colorscheme for (neo)vim
+colorscheme
+backdround/neowords.nvim
+59
+2
+created 2023-12-17 /
+updated 2024-09-04
+Flexible and reliable hops by any type of words
+motion
+m15a/flake-awesome-neovim-plugins
+59
+0
+created 2021-12-11 /
+updated 2025-11-17
+A Nix flake providing the Awesome Neovim plugins
+externalos-specific
+samharju/synthweave.nvim
+59
+1
+created 2023-11-15 /
+updated 2025-09-25
+Synthwave '84 colorscheme port for Neovim
+colorschemetreesitter-colorschemes
+ariel-frischer/bmessages.nvim
+58
+3
+created 2023-12-16 /
+updated 2025-01-10
+Bmessages.nvim better :messages window using an auto-updating buffer.
+utility
+Dan7h3x/neaterm.nvim
+58
+1
+created 2024-10-10 /
+updated 2025-07-25
+A little (smart maybe) terminal plugin for neovim.
+terminal-integration
+LmanTW/themify.nvim
+58
+1
+created 2024-08-24 /
+updated 2025-05-13
+A lightweight colorscheme manager and switcher.
+colorschemecolorscheme-switchers
+jlesquembre/nterm.nvim
+57
+1
+created 2021-01-25 /
+updated 2022-05-10
+neovim plugin to interact with the terminal
+terminal-integration
+backdround/tabscope.nvim
+56
+4
+created 2023-03-10 /
+updated 2023-10-08
+Manages buffers as tab-local buffers!
+utility
+jakewvincent/texmagic.nvim
+56
+4
+created 2021-06-11 /
+updated 2022-05-15
+null
+lsp
+neko-night/nvim
+56
+0
+created 2024-12-19 /
+updated 2025-01-24
+✨ Looking for a theme that fits your vibe? Whether you're into dark mode, light mode, or something in between, this NekoNight has got you covered. Written in Lua for snappy performance, it's a buffet of color schemes for every taste and mood. 🍭
+colorschemetreesitter-colorschemes
+tristone13th/lspmark.nvim
+56
+3
+created 2024-06-09 /
+updated 2025-07-16
+A Sane Project-wise Bookmarks Plugin with Persistent Storage Based on LSP for Neovim.
+marks
+CWood-sdf/pineapple
+55
+0
+created 2023-09-01 /
+updated 2025-11-07
+Find, preview, and install any colorscheme without leaving neovim
+colorschemecolorscheme-switchers
+gh-liu/fold_line.nvim
+55
+1
+created 2024-06-21 /
+updated 2025-05-15
+Lines indicating code folds.
+formattingindent
+HawkinsT/pathfinder.nvim
+55
+3
+created 2025-03-18 /
+updated 2025-11-16
+A Neovim plugin which enhances gf/gF/gx with look-ahead and smarter file, line/column number, and link resolution. Also provides visual targets for files/links, new motion commands, and link description retrieval.
+motion
+imbacraft/dusk.nvim
+55
+0
+created 2022-05-29 /
+updated 2024-06-02
+Dusk is a blazing fast Lua config suited for Full Stack Java development.
+preconfigured-configuration
+Iron-E/nvim-cartographer
+55
+0
+created 2021-07-06 /
+updated 2023-06-19
+Create Neovim `:map`pings in Lua with ease!
+keybinding
+kiyoon/python-import.nvim
+55
+0
+created 2024-06-07 /
+updated 2025-08-11
+Add import statements FAST ⚡️
+programming-languages-support
+rafaelsq/nvim-goc.lua
+55
+0
+created 2021-08-30 /
+updated 2025-11-13
+Go Coverage for Neovim
+programming-languages-supportgolang
+ashfinal/qfview.nvim
+54
+0
+created 2023-07-21 /
+updated 2023-09-09
+Pretty quickfix/location view for Neovim
+debuggingquickfix
+jpwol/thorn.nvim
+54
+0
+created 2025-10-04 /
+updated 2025-11-16
+A dark and light minimal green theme for Neovim
+colorschemetreesitter-colorschemes
+NicolasGB/jj.nvim
+54
+4
+created 2025-06-24 /
+updated 2025-11-12
+🥋 Drive Jujutsu (jj) VCS from Neovim like a pro
+pluginjj
+StackInTheWild/headhunter.nvim
+54
+0
+created 2025-09-12 /
+updated 2025-10-21
+Hunt and resolve merge conflicts directly in Neovim — fast and simple.
+git
+yaocccc/nvim-hlchunk
+54
+1
+created 2021-09-14 /
+updated 2025-08-18
+hignlight chunk numbercolumn plug of nvim
+formattingindent
+2KAbhishek/markit.nvim
+53
+0
+created 2024-06-02 /
+updated 2025-10-08
+Better marks for Neovim 🏹📌
+marks
+mawkler/refjump.nvim
+53
+0
+created 2024-08-21 /
+updated 2025-04-04
+Jump to next/previous LSP reference for item under cursor with ]r/[r
+lsp
+nvim-neorocks/luarocks-tag-release
+53
+10
+created 2023-01-13 /
+updated 2025-11-17
+GitHub workflow for automatically generating Luarocks releases from tags and running busted tests
+neovim-lua-development
+redoxahmii/json-to-types.nvim
+53
+0
+created 2024-02-01 /
+updated 2025-03-05
+A  neovim plugin to convert JSON objects to Type Definitions
+utility
+Dan7h3x/signup.nvim
+52
+0
+created 2024-10-03 /
+updated 2025-09-15
+A little (smart maybe) lsp signature helper for neovim.
+lsp
+datsfilipe/min-theme.nvim
+52
+1
+created 2023-04-30 /
+updated 2024-08-02
+Porting Min Theme from Visual Studio Code to Neovim.
+colorschemetreesitter-colorschemes
+ellisonleao/dotenv.nvim
+52
+3
+created 2022-02-15 /
+updated 2025-03-27
+A minimalist .env support for Neovim
+utility
+josephburgess/nvumi
+52
+0
+created 2025-02-13 /
+updated 2025-10-31
+Combining numi-cli and Snacks.scratch buffer to evaluate natural language expressions within Neovim
+utility
+MarcHamamji/runner.nvim
+52
+2
+created 2023-02-03 /
+updated 2025-03-04
+A customizable Neovim plugin to run code inside the editor
+code-runner
+dasupradyumna/launch.nvim
+51
+14
+created 2023-06-23 /
+updated 2024-11-11
+:rocket: A task launcher plugin for neovim allowing dynamic task configuration per directory, with optional support for debugging
+code-runner
+johann2357/nvim-smartbufs
+51
+0
+created 2021-02-11 /
+updated 2021-06-14
+Smart buffer management in neovim
+bars-and-linestabline
+waiting-for-dev/ergoterm.nvim
+51
+0
+created 2025-07-13 /
+updated 2025-11-15
+A Neovim plugin for seamless terminal workflow integration. Smart picker-based terminal selection, flexible text sending from any buffer, and persistent configuration with comprehensive lifecycle control.
+terminal-integration
+Abstract-IDE/penvim
+50
+1
+created 2022-04-05 /
+updated 2022-07-23
+Project's root directory and documents Indentation detector with project based config loader
+project
+Mr-LLLLL/interestingwords.nvim
+50
+0
+created 2023-03-08 /
+updated 2024-08-18
+☀️ A vim plugin for highlighting and navigating through different words in a buffer.
+color
+crusj/structrue-go.nvim
+49
+1
+created 2022-04-26 /
+updated 2022-09-29
+A better structured display of golang symbols information
+programming-languages-supportgolang
+lcheylus/overlength.nvim
+49
+1
+created 2022-08-09 /
+updated 2025-08-05
+A small Neovim plugin to highlight too long lines
+color
+lima1909/resty.nvim
+49
+2
+created 2024-05-04 /
+updated 2025-08-17
+A fast and easy-to-use HTTP-Rest-Client plugin for Neovim, completely written in LUA.
+programming-languages-supportweb-development
+sontungexpt/stinvim
+49
+1
+created 2023-10-10 /
+updated 2024-08-07
+Ready Neovim's configuration for fullstack developers.
+preconfigured-configuration
+sontungexpt/witch-line
+49
+0
+created 2024-02-13 /
+updated 2025-11-15
+A blazing fast statusline for neovim based on reference concept
+bars-and-linesstatusline
+bkegley/gloombuddy
+48
+0
+created 2020-11-29 /
+updated 2021-04-16
+Gloom inspired theme for neovim
+colorschemetreesitter-colorschemes
+jameswolensky/marker-groups.nvim
+48
+0
+created 2025-08-05 /
+updated 2025-09-04
+Create persistent code notes without modifying code
+note-taking
+kiran94/s3edit.nvim
+48
+0
+created 2022-10-13 /
+updated 2025-04-13
+Edit files from S3 directly from Neovim
+file-explorer
+Th3Whit3Wolf/space-nvim
+48
+2
+created 2020-09-28 /
+updated 2024-05-28
+null
+colorschemetreesitter-colorschemes
+Zeioth/dooku.nvim
+48
+0
+created 2023-07-28 /
+updated 2025-06-24
+Code documentation generator for Neovim
+editing-supportcomment
+anuvyklack/animation.nvim
+47
+0
+created 2022-09-01 /
+updated 2022-09-18
+Create animations in Neovim
+neovim-lua-development
+niuiic/typst-preview.nvim
+46
+0
+created 2023-09-16 /
+updated 2025-05-19
+Neovim plugin to preview typst document.
+programming-languages-support
+OXY2DEV/markdoc.nvim
+46
+1
+created 2025-10-08 /
+updated 2025-11-14
+Tree-sitter based markdown -> vimdoc converter plugin for Neovim
+programming-languages-supportmarkdown-and-latex
+adisen99/apprentice.nvim
+45
+1
+created 2021-08-29 /
+updated 2024-01-24
+Apprentice color scheme for Neovim written in Lua
+colorschemetreesitter-colorschemes
+brianaung/compl.nvim
+45
+0
+created 2024-06-01 /
+updated 2025-06-10
+A lightweight, native-first completion experience for Neovim.
+completion
+CamdenClark/flyboy
+45
+1
+created 2023-03-28 /
+updated 2023-10-31
+a lightweight ChatGPT plugin for neovim
+ai
+linrongbin16/colorbox.nvim
+45
+1
+created 2023-03-02 /
+updated 2025-11-09
+Load all the ultra colorschemes into Neovim player!
+colorschemecolorscheme-switchers
+mpas/marp-nvim
+45
+0
+created 2023-12-20 /
+updated 2024-07-31
+A neovim plugin for Marp
+programming-languages-supportmarkdown-and-latex
+yelog/i18n.nvim
+45
+0
+created 2025-09-02 /
+updated 2025-10-14
+i18n preview and management plugin for neovim
+programming-languages-supportweb-development
+adisen99/codeschool.nvim
+44
+1
+created 2021-06-24 /
+updated 2024-01-24
+Codeschool colorscheme for neovim written in lua with treesitter and built-in lsp support
+colorschemetreesitter-colorschemes
+duane9/nvim-rg
+44
+1
+created 2021-05-24 /
+updated 2025-02-09
+Run ripgrep from Neovim asynchronously.
+search
+isak102/ghostty.nvim
+44
+1
+created 2024-12-30 /
+updated 2025-01-04
+Automatically validate your Ghostty configuration on save
+terminal-integration
+niuiic/remote.nvim
+44
+0
+created 2023-10-10 /
+updated 2024-05-11
+Edit remote files locally.
+remote-development
+nxvu699134/vn-night.nvim
+44
+0
+created 2021-06-07 /
+updated 2025-02-17
+null
+colorschemetreesitter-colorschemes
+richardbizik/nvim-toc
+44
+0
+created 2023-07-21 /
+updated 2025-08-05
+Generate markdown table of contents
+programming-languages-supportmarkdown-and-latex
+samharju/serene.nvim
+44
+0
+created 2024-08-07 /
+updated 2024-08-08
+Mild colorscheme for Neovim
+colorschemetreesitter-colorschemes
+backdround/improved-ft.nvim
+43
+1
+created 2023-11-20 /
+updated 2024-01-16
+Improve default f/t hop abilities
+motion
+chrisgrieser/alfred-neovim-utilities
+43
+0
+created 2022-11-27 /
+updated 2025-11-14
+Search neovim plugins and the online :help via Alfred.
+externalos-specific
+uncleTen276/dark_flat.nvim
+43
+3
+created 2023-06-23 /
+updated 2024-06-18
+null
+colorschemetreesitter-colorschemes
+al1-ce/just.nvim
+42
+2
+created 2024-05-19 /
+updated 2025-02-12
+Just task runner for neovim
+code-runner
+gennaro-tedesco/nvim-commaround
+42
+0
+created 2021-02-01 /
+updated 2023-01-06
+nvim plugin to toggle comments on and off
+editing-supportcomment
+MisanthropicBit/decipher.nvim
+42
+4
+created 2022-11-28 /
+updated 2025-10-17
+A neovim plugin for encoding and decoding text
+utilitytext-objectplugin
+chrisgrieser/nvim-alt-substitute
+41
+0
+created 2023-04-06 /
+updated 2024-06-04
+A substitute of vim's :substitute that uses lua patterns instead of vim regex. Supports incremental preview.
+plugincommand-lineediting-support
+kiyoon/telescope-insert-path.nvim
+41
+1
+created 2022-12-10 /
+updated 2025-07-15
+Insert file path on the current buffer using Telescope.nvim
+editing-support
+niuiic/translate.nvim
+41
+0
+created 2023-01-06 /
+updated 2024-11-17
+Highly configurable translation plugin for neovim.
+language
+TheBlob42/houdini.nvim
+41
+1
+created 2022-03-18 /
+updated 2024-07-05
+Escape from insert mode, terminal mode & more without delay
+keybinding
+da-moon/telescope-toggleterm.nvim
+40
+0
+created 2022-02-04 /
+updated 2022-02-09
+An extension for telescope.nvim that allows you to manage Terminal buffers created with toggleterm.nvim plugin. Mirrored from Sourcehut.
+terminal-integration
+niuiic/dap-utils.nvim
+40
+0
+created 2023-07-11 /
+updated 2024-05-11
+Better use of nvim-dap
+debugging
+Zeioth/makeit.nvim
+40
+6
+created 2023-08-28 /
+updated 2025-06-24
+Neovim Makefile plugin
+code-runner
+jghauser/auto-pandoc.nvim
+39
+1
+created 2021-05-16 /
+updated 2025-08-31
+Use pandoc to convert markdown files according to options from a yaml block
+programming-languages-supportmarkdown-and-latex
+yaocccc/nvim-foldsign
+39
+0
+created 2023-02-20 /
+updated 2025-03-18
+Display folding info on sign column
+utility
+yaocccc/nvim-lines.lua
+39
+0
+created 2021-07-15 /
+updated 2023-04-06
+a neovim statusline & tabline plug
+bars-and-linesstatusline
+drybalka/clean.nvim
+38
+0
+created 2024-01-29 /
+updated 2024-01-29
+Plugin for cleaning up the default key mappings and plugins in Neovim leaving only the bare essentials.
+preconfigured-configuration
+Flemma-Dev/flemma.nvim
+38
+0
+created 2025-02-19 /
+updated 2025-10-20
+Flemma turns Neovim into a first-class AI workspace.
+ai
+slugbyte/unruly-worker.nvim
+38
+0
+created 2020-09-08 /
+updated 2025-04-02
+a ridiculously fun neovim plugin for the workman keyboard layout
+keybinding
+soemre/commentless.nvim
+38
+0
+created 2025-04-12 /
+updated 2025-04-26
+Hide comments, focus on the code flow, and reveal them if needed 🧘
+editing-supportcomment
+terje/simctl.nvim
+38
+0
+created 2024-03-23 /
+updated 2024-12-15
+NeoVim plugin to interact with iOS Simulators
+utility
+emileferreira/nvim-strict
+37
+1
+created 2022-12-12 /
+updated 2025-01-08
+Strict, native code style formatting plugin for Neovim. Expose deep nesting, overlong lines, trailing whitespace, trailing empty lines, todos and inconsistent indentation.
+formatting
+nkakouros-original/numbers.nvim
+37
+0
+created 2022-04-15 /
+updated 2025-02-11
+Toggles relativenumbers when not needed
+utility
+dharmx/nvim-colo
+36
+0
+created 2022-11-16 /
+updated 2023-05-04
+Theming utlilities for neovim. This is very experimental at the moment.
+colorschemetelescope
+LukasPietzschmann/boo.nvim
+36
+4
+created 2024-03-07 /
+updated 2024-05-22
+Quickly pop-up lsp-powered infos of the thing your cursor is on
+lsp
+theKnightsOfRohan/csvlens.nvim
+36
+1
+created 2024-01-11 /
+updated 2024-04-28
+A way to easily preview CSV files directly in Neovim using the csvlens CLI.
+utilitycsv-files
+XXiaoA/ns-textobject.nvim
+36
+3
+created 2022-10-14 /
+updated 2023-05-26
+Awesome textobject plugin works with nvim-surround
+editing-support
+2KAbhishek/co-author.nvim
+35
+0
+created 2022-12-20 /
+updated 2025-10-16
+Quickly add co-authors to commits 💻🪄
+git
+AllenDang/nvim-expand-expr
+35
+0
+created 2021-08-13 /
+updated 2021-08-14
+Expand and repeat expression to multiple lines for neovim.
+editing-support
+crusj/hierarchy-tree-go.nvim
+35
+1
+created 2022-05-07 /
+updated 2022-11-30
+Golang Hierarchy tree views.
+programming-languages-supportgolang
+yaocccc/nvim-hl-mdcodeblock.lua
+35
+0
+created 2023-04-27 /
+updated 2023-04-29
+a nvim plugin for hignlight markdown codeblock.
+programming-languages-supportmarkdown-and-latex
+yus-works/csc.nvim
+35
+0
+created 2025-09-12 /
+updated 2025-10-15
+Intelligent scope autocompletion for conventional commits in Neovim.
+git
+0xJohnnyboy/scretch.nvim
+34
+0
+created 2023-04-30 /
+updated 2025-09-11
+📝 Neovim plugin to manage scratch files !
+utility
+4e554c4c/darkman.nvim
+34
+3
+created 2023-01-23 /
+updated 2025-04-06
+A neovim plugin for interfacing with the freedesktop dark mode standard
+colorschemecolorscheme-switchers
+chrisgrieser/nvim-dr-lsp
+34
+0
+created 2023-06-02 /
+updated 2025-10-13
+Status line component showing the number of LSP definition and reference of the token under the cursor.
+pluginlspstatusline
+cpea2506/relative-toggle.nvim
+34
+1
+created 2023-03-08 /
+updated 2025-07-13
+Toggles smoothly between number and relative number, supports various number combinations
+utility
+niuiic/format.nvim
+34
+0
+created 2023-07-11 /
+updated 2024-05-11
+An asynchronous, multitasking, and highly configurable formatting plugin.
+formatting
+pandasoli/nekovim
+34
+0
+created 2023-07-23 /
+updated 2025-05-05
+Moved to https://git.sr.ht/~elisoli/nekovim
+media
+Willem-J-an/visidata.nvim
+34
+0
+created 2024-03-19 /
+updated 2024-03-19
+A plugin for neovim to render pandas dataframes in nvim-dap using the power of visidata.
+debugging
+2KAbhishek/exercism.nvim
+33
+0
+created 2024-11-13 /
+updated 2025-08-04
+Exercism Meets Neovim 💪🧠
+gamecompetitive-programming
+adigitoleo/haunt.nvim
+33
+0
+created 2024-04-28 /
+updated 2025-01-19
+[MIRROR] Floating windows for terminals, man pages and help buffers
+pluginterminal-integrationutility
+chrisgrieser/nvim-justice
+33
+0
+created 2024-11-18 /
+updated 2025-10-13
+Just an integration of `just` in nvim.
+code-runner
+desdic/macrothis.nvim
+33
+0
+created 2023-08-27 /
+updated 2025-02-12
+Macrothis is a plugin for neovim to save and load macros
+register
+LuxVim/nvim-luxmotion
+33
+0
+created 2025-07-21 /
+updated 2025-09-09
+Smooth, high‑performance motion & scrolling animations — 60fps fluid cursor moves, word jumps, and viewport scrolling, all in one.
+animation
+mrcjkb/haskell-snippets.nvim
+33
+3
+created 2023-05-26 /
+updated 2025-10-06
+My collection of Haskell snippets for LuaSnip. Powered by tree-sitter and LSP.
+snippet
+wurli/split.nvim
+33
+1
+created 2024-10-04 /
+updated 2025-02-06
+⚡️ A simple, powerful Neovim plugin for adding linebreaks ⚡️
+editing-support
+yutkat/confirm-quit.nvim
+33
+0
+created 2021-04-07 /
+updated 2025-04-24
+Check and then exit from Neovim
+utility
+AckslD/nvim-gfold.lua
+32
+0
+created 2022-02-24 /
+updated 2022-10-19
+nvim plugin using gfold to switch repo and have statusline component
+git
+csessh/stopinsert.nvim
+32
+0
+created 2024-10-05 /
+updated 2025-08-01
+Do you often find yourself caught off guard idling in Insert mode instead of escaping to Normal mode like a true Vim user? Let this help you train yourself out of the bad habit. It also boots you out of Insert mode after certain amount of seconds of inactivity
+editing-support
+Nedra1998/nvim-mdlink
+32
+1
+created 2022-12-30 /
+updated 2024-11-06
+Useful functionality for working with links in markdown
+programming-languages-supportmarkdown-and-latex
+neolooong/whichpy.nvim
+32
+1
+created 2024-05-09 /
+updated 2025-05-13
+Python interpreter selector for Neovim. Switch interpreters without restarting LSP.
+programming-languages-support
+ofirgall/goto-breakpoints.nvim
+32
+0
+created 2022-08-18 /
+updated 2023-11-02
+Cycle between breakpoints with keymappings for nvim-dap
+debugging
+Snikimonkd/cmp-go-pkgs
+32
+3
+created 2024-01-07 /
+updated 2025-01-07
+nvim-cmp source for golang packages path.
+programming-languages-supportgolang
+tenxsoydev/nx.nvim
+32
+5
+created 2023-02-14 /
+updated 2024-10-17
+Neovim API utility wrapper for more convenience with Lua keymaps, highlights, autocommands and options.
+utility
+AlejandroSuero/freeze-code.nvim
+31
+2
+created 2024-05-11 /
+updated 2025-03-15
+Take a code screenshot using freeze by https://charm.sh/
+utility
+desdic/greyjoy.nvim
+31
+0
+created 2022-09-08 /
+updated 2025-09-26
+Launcher for Neovim
+code-runner
+desdic/marlin.nvim
+31
+0
+created 2024-02-12 /
+updated 2025-05-28
+Smooth sailing through buffers of interest in neovim
+marks
+you-n-g/simplegpt.nvim
+31
+1
+created 2024-03-06 /
+updated 2025-11-09
+You need customized prompts for your tasks! 🤏SimpleGPT is a Vim plugin designed to provide a simple yet flexible way to customize your prompts for your tasks or building chat on nearly all kinds of LLM APIs.
+ai
+AntonVanAssche/music-controls.nvim
+30
+0
+created 2023-01-06 /
+updated 2025-01-01
+Control you favorite music players with ease from within Neovim.
+media
+attilarepka/header.nvim
+30
+1
+created 2023-07-13 /
+updated 2025-11-17
+Add or update copyright and license headers in any source file—right from Neovim
+utility
+atusy/treemonkey.nvim
+30
+1
+created 2023-12-23 /
+updated 2025-06-08
+null
+motiontree-sitter-based
+konapun/vacuumline.nvim
+30
+1
+created 2021-07-24 /
+updated 2022-03-13
+A prebuilt configuration for galaxyline inspired by airline
+bars-and-linesstatusline
+mawkler/hml.nvim
+30
+0
+created 2024-11-19 /
+updated 2024-11-21
+Neovim plugin that adds H/M/L indicators to your line numbers
+bars-and-lines
+ovk/endec.nvim
+30
+1
+created 2025-03-02 /
+updated 2025-04-06
+Neovim encoder/decoder plugin for Base64, Base64URL, URL (percent encoding)
+utility
+yutkat/git-rebase-auto-diff.nvim
+30
+0
+created 2023-04-03 /
+updated 2025-07-19
+Show diff automatically when git rebase
+git
+EvWilson/slimux.nvim
+29
+0
+created 2023-05-21 /
+updated 2025-11-13
+Send content from the current Neovim buffer to a configurable tmux pane.
+split-and-windowtmux
+nyngwang/NeoNoName.lua
+29
+2
+created 2022-01-10 /
+updated 2023-06-01
+Layout preserving buffer deletion.
+split-and-window
+RutaTang/compter.nvim
+29
+1
+created 2023-05-17 /
+updated 2023-06-01
+Power and extend the ability of  and  with customized patterns.
+utility
+simaxme/java.nvim
+29
+0
+created 2023-11-07 /
+updated 2025-11-02
+A neovim plugin to move and rename java files and do other things.
+programming-languages-support
+aileot/nvim-thyme
+28
+2
+created 2025-05-23 /
+updated 2025-10-28
+🕛 Zero-overhead Fennel JIT compiler at runtime of Neovim with safety rollbacks
+fennel
+brendalf/mix.nvim
+28
+0
+created 2022-01-25 /
+updated 2022-08-22
+A Mix Wrapper for Neovim
+programming-languages-support
+francescarpi/buffon.nvim
+28
+5
+created 2025-01-20 /
+updated 2025-07-23
+Neovim plugin for navigating between buffers
+utility
+guilherme-puida/tesoura.nvim
+28
+0
+created 2024-05-21 /
+updated 2024-06-04
+A flexible snippet system using Neovim's new snippet api.
+snippet
+iamt4nk/smm.nvim
+28
+0
+created 2025-03-14 /
+updated 2025-10-22
+Spotify Music Manager for Neovim
+media
+kiran94/edit-markdown-table.nvim
+28
+0
+created 2023-04-29 /
+updated 2023-05-28
+Edit Markdown Tables from Neovim using Treesitter
+programming-languages-supportmarkdown-and-latex
+kiyoon/haskell-scope-highlighting.nvim
+28
+0
+created 2023-03-06 /
+updated 2025-10-29
+Haskell syntax highlighting that considers variable scopes. Inspired from "Context Coloring" by prof. Douglas Crockford.
+programming-languages-support
+kiyoon/Korean-IME.nvim
+28
+1
+created 2025-03-08 /
+updated 2025-11-03
+한글/한자 입력기 for Neovim. OS-independent Korean input method that converts English inputs to Korean in-place.
+language
+mateuszwieloch/automkdir.nvim
+28
+0
+created 2023-12-13 /
+updated 2025-03-31
+Automatically creates non-existent parent directories when writing a file
+utility
+Mr-LLLLL/cool-chunk.nvim
+28
+0
+created 2024-04-06 /
+updated 2025-01-10
+forked from hlchunk.nvim and removed indent. only chunk and context, simple and faster.
+formattingindent
+niuiic/divider.nvim
+28
+0
+created 2023-01-05 /
+updated 2024-11-18
+Divider line for neovim
+editing-support
+sachinsenal0x64/hot.nvim
+28
+0
+created 2024-04-22 /
+updated 2024-04-26
+🔥 A hot reloader that works with any programming language.
+deployment
+jbyuki/carrot.nvim
+27
+0
+created 2022-05-05 /
+updated 2025-06-01
+Evaluate Neovim Lua inside Markdown
+programming-languages-supportmarkdown-and-latex
+strash/everybody-wants-that-line.nvim
+27
+0
+created 2022-06-17 /
+updated 2024-09-04
+Minimalistic, informative and elegant statusline for neovim.
+statusline
+zongben/dbout.nvim
+27
+0
+created 2025-09-15 /
+updated 2025-10-21
+Manage database connections and run SQL queries directly in Neovim with JSON results.
+database
+altermo/iedit.nvim
+26
+1
+created 2024-03-09 /
+updated 2024-07-25
+Edit one occurrence of text and simultaneously have other selected occurrences edited in the same way.
+editing-support
+desdic/telescope-rooter.nvim
+26
+0
+created 2022-11-26 /
+updated 2024-05-18
+Change directory to project folder when using telescope and restore afterwards
+project
+legobeat/l7-devenv
+26
+33
+created 2024-06-03 /
+updated 2025-03-27
+Secure terminal-based IDE for local JS development
+preconfigured-configuration
+loganswartz/polychrome.nvim
+26
+0
+created 2023-08-01 /
+updated 2025-01-26
+A colorscheme creation micro-framework for Neovim
+colorschemecolorscheme-creation
+mikesmithgh/git-prompt-string-lualine.nvim
+26
+1
+created 2024-04-08 /
+updated 2024-04-21
+📍Add git-prompt-string to your Neovim statusline!
+bars-and-linesstatusline
+titanzero/zephyrium
+26
+0
+created 2021-12-28 /
+updated 2022-02-20
+A dark color scheme for Vim, based on Zephyr, written in Lua
+colorschemetreesitter-colorschemes
+y3owk1n/nvs
+26
+0
+created 2025-03-05 /
+updated 2025-08-28
+A lightweight Neovim Version & Config Manager CLI tool to install, switch, list, uninstall, and reset Neovim versions.
+externalversion-manager
+yanskun/gotests.nvim
+26
+1
+created 2022-03-13 /
+updated 2024-07-10
+that runs gotests with Neovim
+programming-languages-supportgolang
+zeioth/none-ls-autoload.nvim
+26
+0
+created 2024-05-20 /
+updated 2025-06-24
+Modern alternative to the plugin mason-null-ls with support for external sources.
+lsp
+calind/selenized.nvim
+25
+3
+created 2023-05-29 /
+updated 2025-08-06
+Lua port of Selenized theme for Neovim with support for Tree-sitter, nvim-cmp, GitSigns and some more
+colorschemetreesitter-colorschemes
+danielpieper/telescope-tmuxinator.nvim
+25
+0
+created 2021-01-30 /
+updated 2023-12-17
+Integration for tmuxinator with telescope.nvim.
+split-and-windowtmux
+lfilho/note2cal.nvim
+25
+0
+created 2025-01-21 /
+updated 2025-10-26
+Quickly schedule calendar events from neovim
+note-taking
+Ostralyan/scribe.nvim
+25
+0
+created 2022-10-14 /
+updated 2023-02-01
+An easy note taking plugin
+note-taking
+saifulapm/neotree-file-nesting-config
+25
+0
+created 2024-06-04 /
+updated 2025-03-06
+null
+file-explorer
+tenxsoydev/tabs-vs-spaces.nvim
+25
+1
+created 2023-03-20 /
+updated 2024-09-22
+Hint and fix deviating indentation.
+formatting
+9seconds/repolink.nvim
+24
+0
+created 2023-08-15 /
+updated 2023-12-08
+Create HTTP permalinks to your Git web frontend hosts
+git
+alexmozaidze/palenight.nvim
+24
+0
+created 2023-07-21 /
+updated 2025-11-08
+Palenight colorscheme for NeoVim written in Fennel.
+colorschemetreesitter-colorschemes
+heilgar/bookmarks.nvim
+24
+1
+created 2025-01-05 /
+updated 2025-07-25
+A Neovim plugin for managing line bookmarks with Telescope integration and SQLite storage. Mark, organize, and quickly navigate between important locations in your codebase.
+marks
+hinell/duplicate.nvim
+24
+0
+created 2023-09-24 /
+updated 2023-10-23
+Duplicate visual selection, lines, and textobjects
+editing-support
+massix/termux.nvim
+24
+1
+created 2024-02-15 /
+updated 2024-02-22
+Neovim plugin to interact with the Termux APIs, useful for displaying various information in the statusline
+externalos-specific
+niuiic/track.nvim
+24
+0
+created 2024-05-10 /
+updated 2024-11-18
+Neovim plugin to track the thought process of reading source code.
+marks
+ryo33/nvim-cmp-rust
+24
+0
+created 2023-06-11 /
+updated 2023-08-04
+Useful nvim-cmp comparators for rust-analyzer
+plugincompletion
+aPeoplesCalendar/apc.nvim
+23
+2
+created 2023-03-10 /
+updated 2024-05-08
+Plugin providing "A People's Calendar" for Neovim, written in lua.
+utility
+Erl-koenig/theme-hub.nvim
+23
+0
+created 2025-08-22 /
+updated 2025-10-19
+Manage and install neovim themes via telescope-pickers
+colorschemecolorscheme-switchers
+karshPrime/tmux-compile.nvim
+23
+0
+created 2024-05-19 /
+updated 2025-06-02
+Neovim plugin to compile and run programs in TMUX panes/window
+split-and-windowtmux
+linrongbin16/gentags.nvim
+23
+1
+created 2023-12-07 /
+updated 2025-08-20
+Tags generator/management for old school vimers in Neovim.
+utility
+logicmagix/tide42
+23
+0
+created 2025-05-24 /
+updated 2025-09-29
+An ultra-efficient Neovim based IDE for Python and C/C++ prototyping.
+terminal-integration
+mawkler/jsx-element.nvim
+23
+1
+created 2025-03-14 /
+updated 2025-03-14
+JSX/TSX text-objects and motions
+programming-languages-supportweb-development
+nfrid/markdown-togglecheck
+23
+1
+created 2022-11-07 /
+updated 2023-09-04
+Simple neovim plugin to toggle checkboxes in markdown
+programming-languages-supportmarkdown-and-latex
+walkersumida/fusen.nvim
+23
+1
+created 2025-08-16 /
+updated 2025-11-15
+Sticky note bookmarks for Neovim, per Git branch with hover annotations and Telescope integration
+marks
+wurli/cobalt.nvim
+23
+0
+created 2024-04-09 /
+updated 2025-10-14
+A Neovim port of the classic blue theme from TextMate 💙
+colorschemetreesitter-colorschemes
+gaborvecsei/cryptoprice.nvim
+22
+0
+created 2021-11-07 /
+updated 2025-11-03
+NeoVim plugin with which you can check the price of your favourite cryptos
+utility
+hat0uma/prelive.nvim
+22
+0
+created 2024-07-29 /
+updated 2025-10-05
+A simple luv-based development server with live reloading for Neovim.
+utility
+jim-at-jibba/ariake.nvim
+22
+0
+created 2024-04-20 /
+updated 2025-11-11
+Port of my Vimscript theme to Lua
+colorschemetreesitter-colorschemes
+markgandolfo/lightswitch.nvim
+22
+1
+created 2025-06-04 /
+updated 2025-06-29
+Toggle plugins/commands on or off using a simple interface.e
+utility
+romus204/referencer.nvim
+22
+2
+created 2025-06-09 /
+updated 2025-10-24
+Lightweight, asynchronous Neovim plugin that uses the LSP to show references to functions, methods, types and other
+lsp
+ta-tikoma/php.easy.nvim
+22
+1
+created 2023-04-08 /
+updated 2025-11-03
+Helper for simplify work with PHP - projects
+programming-languages-supportphp
+jyscao/ventana.nvim
+21
+0
+created 2023-10-12 /
+updated 2025-04-01
+Convenient flips & shifts for your windows layout
+split-and-window
+Kenzo-Wada/boundary.nvim
+21
+0
+created 2025-10-19 /
+updated 2025-10-25
+A Neovim plugin that surfaces React 'use client' boundaries by marking JSX usages of client components via virtual text, with smart import resolution and auto-refresh.
+programming-languages-supportweb-development
+loganswartz/sunburn.nvim
+21
+0
+created 2023-08-01 /
+updated 2025-03-26
+A Neovim colorscheme emphasizing readability above all else.
+colorschemetreesitter-colorschemes
+moyiz/command-and-cursor.nvim
+21
+0
+created 2024-04-03 /
+updated 2025-03-30
+Highlight cursor and visual selections in current buffer when entering command mode.
+color
+pianocomposer321/officer.nvim
+21
+1
+created 2024-01-08 /
+updated 2025-09-09
+Like dispatch.vim but using overseer.nvim
+code-runner
+wsdjeg/nvim-plug
+21
+1
+created 2025-02-04 /
+updated 2025-11-09
+simple neovim plugin manager written in Lua
+plugin-manager
+bgaillard/readonly.nvim
+20
+0
+created 2023-06-13 /
+updated 2025-07-11
+A plugin to prevent editing files containing sensible information.
+utility
+chrsm/paramount-ng.nvim
+20
+0
+created 2022-05-11 /
+updated 2022-06-18
+neovim-first paramount colorscheme
+colorschemetreesitter-colorschemes
+daltongd/yanklock.nvim
+20
+0
+created 2024-11-30 /
+updated 2025-01-03
+🔒 A simple neovim plugin that allows the user to temporarily lock the paste register to "0, and use 'd', 'c', 'x', and 's' motions while keeping the most recent yanked content easily accessible.
+editing-support
+Massolari/forem.nvim
+20
+0
+created 2022-06-22 /
+updated 2025-03-21
+Neovim plugin to read, write and post articles on dev.to
+utility
+Mr-LLLLL/lualine-ext.nvim
+20
+0
+created 2024-03-10 /
+updated 2025-10-20
+Show more information on lualine
+bars-and-linesstatusline
+niuiic/git-log.nvim
+20
+0
+created 2023-09-28 /
+updated 2025-02-26
+Check git log of the selected code.
+git
+nxhung2304/lastplace.nvim
+20
+0
+created 2025-06-27 /
+updated 2025-06-29
+Nvim plugin that intelligently reopens files at your last edit position.
+utility
+qaptoR-nvim/chocolatier.nvim
+20
+0
+created 2024-07-02 /
+updated 2025-08-02
+Espresso-, Kimbie-, Grivbox- inspired Neovim Colorscheme
+colorschemetreesitter-colorschemes
+rlychrisg/truncateline.nvim
+20
+0
+created 2024-08-18 /
+updated 2024-09-30
+Show the start of long lines when scrolling way off to the right.
+utility
+vzze/cmdline.nvim
+20
+0
+created 2023-01-27 /
+updated 2025-04-03
+Wildmenu replacement for Neovim inspired by Helix
+command-line
+wsdjeg/scrollbar.nvim
+20
+0
+created 2020-09-21 /
+updated 2025-10-31
+floating scrollbar plugin for neovim
+scrollingscrollbar
+y3owk1n/dotmd.nvim
+20
+0
+created 2025-04-09 /
+updated 2025-08-10
+📓 Organize. Navigate. Create. Markdown. Keep all your notes, todos, and journals inside Neovim without ever leaving the editor.
+note-taking
+heilgar/nvim-http-client
+19
+0
+created 2024-09-08 /
+updated 2025-10-05
+Easy to use HTTP client plugin for neovim.  Same syntax as IntelliJ HTTP client
+programming-languages-supportweb-development
+idanarye/nvim-moonicipal
+19
+1
+created 2022-10-24 /
+updated 2025-11-03
+Task runner with focus on rapidly changing personal tasks
+code-runner
+ingur/floatty.nvim
+19
+0
+created 2024-11-20 /
+updated 2025-09-12
+A tiny (<200 LOC) but highly customizable floating terminal manager.
+terminal-integration
+niuiic/terminal.nvim
+19
+0
+created 2023-10-20 /
+updated 2024-11-13
+Simple and highly configurable terminal plugin for neovim.
+terminal-integration
+tmillr/sos.nvim
+19
+13
+created 2022-10-18 /
+updated 2024-12-07
+Never manually save/write a buffer again!
+editing-support
+vodchella/hodur.nvim
+19
+0
+created 2025-04-26 /
+updated 2025-11-10
+Plugin for Neovim that allows you to quickly open a file located under the cursor
+file-explorer
+zongben/navimark.nvim
+19
+0
+created 2024-12-30 /
+updated 2025-09-17
+An easy and powerful bookmark manager with telescope
+marks
+3v0k4/exit.nvim
+18
+3
+created 2024-07-02 /
+updated 2024-12-19
+Prompt LLMs to write neovim commands
+ai
+saghen/filler-begone.nvim
+18
+0
+created 2025-09-12 /
+updated 2025-10-30
+Prevents neovim from showing filler lines unnecessarily due to scrolling beyond buffer content
+scrolling
+Wansmer/binary-swap.nvim
+18
+1
+created 2022-11-12 /
+updated 2023-08-06
+Neovim plugin for swapping operands and operators in binary expressions
+editing-support
+Yu-Leo/blame-column.nvim
+18
+5
+created 2025-01-21 /
+updated 2025-04-15
+Neovim plugin for displaying git blame information
+git
+zhisme/copy_with_context.nvim
+18
+5
+created 2025-03-18 /
+updated 2025-11-05
+Copy lines in nvim with file path and line number metadata. Perfect for sharing code snippets with context.
+editing-support
+2KAbhishek/template.nvim
+17
+0
+created 2024-09-14 /
+updated 2025-08-05
+Ready to go Neovim template 🏗️✈️
+externalboilerplate
+bakageddy/alduin.nvim
+17
+0
+created 2024-01-15 /
+updated 2024-01-27
+A Stupid Implementation of Alduin Colorscheme for Neovim
+colorschemetreesitter-colorschemes
+Carcuis/dap-breakpoints.nvim
+17
+0
+created 2024-07-30 /
+updated 2025-07-19
+A Lua plugin for Neovim that helps manage breakpoints, create advanced breakpoints using vim.ui.input, and display breakpoint properties as virtual text with nvim-dap
+debugging
+ChuufMaster/markdown-toc
+17
+1
+created 2024-06-13 /
+updated 2025-05-27
+Generate inteligent customisable markdown TOC with affordances for emojis and relative file paths.
+programming-languages-supportmarkdown-and-latex
+github-main-user/lytmode.nvim
+17
+0
+created 2025-06-15 /
+updated 2025-11-09
+Neovim color scheme inspired by LYT-Mode theme for Obsidian
+colorschemetreesitter-colorschemes
+k2589/lluminate.nvim
+17
+0
+created 2024-09-20 /
+updated 2024-10-10
+Neovim plugin for automaticaly passing extra context for LLM on code snippet copy to clipboard
+ai
+niuiic/scroll.nvim
+17
+0
+created 2024-04-29 /
+updated 2024-05-24
+Smooth scroll for neovim.
+scrolling
+piersolenski/brewfile.nvim
+17
+0
+created 2025-08-08 /
+updated 2025-11-03
+Manage your Homebrew Brewfile directly from Neovim
+utility
+ragnarok22/whereami.nvim
+17
+0
+created 2023-07-01 /
+updated 2025-08-21
+A simple plugin for neovim to get the current location
+utility
+sQVe/bufignore.nvim
+17
+0
+created 2023-04-13 /
+updated 2024-01-29
+Unlist hidden buffers matching specified ignore sources.
+utility
+benoror/gpg.nvim
+16
+3
+created 2025-05-24 /
+updated 2025-10-11
+Edit GPG encrypted files symmetrically in NeoVIM
+terminal-integration
+johannww/tts.nvim
+16
+3
+created 2025-03-12 /
+updated 2025-11-04
+null
+utility
+judaew/ronny.nvim
+16
+0
+created 2023-08-31 /
+updated 2025-11-02
+Neovim/Vim color scheme inspired by Monokai theme
+colorschemetreesitter-colorschemes
+juselara1/tmutils.nvim
+16
+0
+created 2024-11-24 /
+updated 2024-12-21
+Tmux utilities that enable sending lines, capturing content, creating terminals, and managing REPLs within Neovim.
+split-and-windowtmux
+NeViRAIDE/nekifoch.nvim
+16
+0
+created 2023-08-31 /
+updated 2024-09-30
+Neovim Kitty Font Changer
+terminal-integration
+qwavies/smart-backspace.nvim
+16
+0
+created 2025-08-16 /
+updated 2025-11-14
+A lightweight neovim plugin giving you context-aware backspace, handling pairs, whitespace and indentation. Make your neovim feel more like an IDE!
+editing-support
+svermeulen/nvim-lusc
+16
+1
+created 2023-10-16 /
+updated 2024-02-23
+Structured Async/Concurrency in Neovim
+neovim-lua-development
+wsdjeg/rooter.nvim
+16
+1
+created 2025-02-19 /
+updated 2025-11-02
+cd project root automatically
+project
+bennorichters/taal.nvim
+15
+0
+created 2024-08-23 /
+updated 2025-11-17
+A Neovim plugin that uses LLMs to improve the grammar and spelling of natural language text.
+language
+markgandolfo/dartboard.nvim
+15
+0
+created 2025-05-20 /
+updated 2025-06-07
+A harpoon  inspired quick file switcher with first class telescope integration
+marks
+MisanthropicBit/neotest-busted
+15
+6
+created 2024-01-26 /
+updated 2025-10-23
+Neotest adapter for running busted tests using neovim as a lua interpreter
+test
+niuiic/todo.nvim
+15
+0
+created 2024-07-20 /
+updated 2024-07-26
+Simple but powerful todo manager based on text.
+utility
+romus204/go-tagger.nvim
+15
+1
+created 2025-06-04 /
+updated 2025-08-20
+Lightweight Neovim plugin to manage struct field tags in Go source files.
+programming-languages-supportgolang
+sonjiku/yawnc.nvim
+15
+1
+created 2023-06-22 /
+updated 2023-06-25
+Yet Another pyWal Neovim Colorscheme
+colorschemetreesitter-colorschemes
+tigion/swap.nvim
+15
+0
+created 2025-02-07 /
+updated 2025-10-08
+A Neovim plugin to quickly switch a word under the cursor or a pattern in the current line.
+editing-support
+xiaoshihou514/squirrel.nvim
+15
+0
+created 2023-11-05 /
+updated 2024-01-04
+Jump around quickly using treesitter!
+motion
+kiyoon/tmux-send.nvim
+14
+0
+created 2025-03-10 /
+updated 2025-08-14
+Copy and paste buffer content or file path in Nvim-Tree, Neo-Tree, Oil to another tmux pane in Neovim.
+split-and-windowtmux
+MisanthropicBit/winmove.nvim
+14
+2
+created 2023-08-05 /
+updated 2025-09-27
+A neovim plugin that makes it easy to move, swap, and resize windows
+split-and-window
+abidibo/nvim-httpyac
+13
+0
+created 2024-06-21 /
+updated 2025-11-07
+A simple plugin which integrates HttpYac in Neovim
+programming-languages-supportweb-development
+atomicptr/defold.nvim
+13
+12
+created 2025-07-15 /
+updated 2025-11-04
+Batteries-included development environment for the Defold game engine, powered by Neovim
+programming-languages-support
+ChuufMaster/buffer-vacuum
+13
+0
+created 2024-06-12 /
+updated 2025-08-18
+A neovim plugin to vacuum up unused file buffers
+utility
+hinell/move.nvim
+13
+0
+created 2023-01-26 /
+updated 2023-10-25
+Gain the power to move lines and blocks and auto-indent them! Updated fork of  fedepujol/move.nvim
+editing-support
+niuiic/part-edit.nvim
+13
+0
+created 2023-01-16 /
+updated 2024-05-11
+Edit a part of a file individually
+editing-support
+saifulapm/commasemi.nvim
+13
+0
+created 2024-11-13 /
+updated 2025-03-06
+Toggle comma and semicolon in Neovim
+utility
+StratOS-Linux/StratVIM
+13
+1
+created 2023-10-02 /
+updated 2025-10-14
+An opinionated Neovim distribution made for StratOS Linux
+preconfigured-configuration
+SunnyTamang/pendulum.nvim
+13
+2
+created 2024-07-31 /
+updated 2024-08-22
+pendulum is a simple timer plugin for Neovim designed to assist competitive programmers or coders in general who wants to practice coding for interviews.
+utility
+timantipov/md-table-tidy.nvim
+13
+1
+created 2025-05-14 /
+updated 2025-08-19
+A lightweight Neovim plugin for formatting markdown tables.
+programming-languages-supportmarkdown-and-latex
+uhs-robert/oasis.nvim
+13
+0
+created 2025-08-18 /
+updated 2025-11-16
+🌵 A collection of 18 desert-inspired Neovim colorschemes. Let there be light in the desert and dark in the oasis.
+colorschemetreesitter-colorschemes
+uhs-robert/sshfs.nvim
+13
+0
+created 2025-02-14 /
+updated 2025-11-11
+📡 sshfs.nvim integrates with Neovim, using SSHFS to mount and unmount remote systems via your preferred picker; letting you browse, preview, and edit single files or entire directories as if they were local.
+remote-development
+wsdjeg/flygrep.nvim
+13
+0
+created 2023-06-20 /
+updated 2025-11-03
+Neovim plugin to search text in floating window asynchronously
+search
+wsdjeg/format.nvim
+13
+1
+created 2024-12-19 /
+updated 2025-11-14
+asynchronous code formatting plugin
+formatting
+athar-qadri/scratchpad.nvim
+12
+0
+created 2024-12-31 /
+updated 2025-03-09
+Effortlessly manage scratchpads in Neovim
+note-taking
+athar-qadri/weather.nvim
+12
+0
+created 2025-03-10 /
+updated 2025-07-27
+Realtime Weather and Earthquake alerts in Neovim
+utility
+chatvim/chatvim.nvim
+12
+0
+created 2025-06-02 /
+updated 2025-10-02
+AI chat with markdown files in Neovim.
+ai
+chrisgve/databox.nvim
+12
+0
+created 2025-05-22 /
+updated 2025-05-23
+Simple encrypted databox plugin for neovim
+neovim-lua-development
+claydugo/browsher.nvim
+12
+0
+created 2024-10-08 /
+updated 2025-11-10
+🌐 Create commit pinned links to git(hub | lab) hosted files/lines directly from Neovim
+gitgithub
+Enigama/miss.nvim
+12
+0
+created 2025-02-15 /
+updated 2025-08-17
+Plugin for changed files that could be missed from adding somewhere
+file-explorer
+flashcodes-themayankjha/Fknotes.nvim
+12
+0
+created 2025-07-17 /
+updated 2025-10-16
+FkNotes.nvim is a lightweight and modern note-taking and task management plugin for Neovim, designed to help you organize tasks, reminders, and notes without leaving your editor. Built as part of the FkVim ecosystem, it emphasizes simplicity, speed, and a clean, interactive UI.
+note-taking
+jceb/blinds.nvim
+12
+0
+created 2017-09-23 /
+updated 2025-05-16
+blinds.nvim emphasizes the current window by shading the non-active windows
+color
+jkeresman01/spring-initializr.nvim
+12
+49
+created 2025-06-12 /
+updated 2025-11-16
+The Spring Initializr for Neovim.
+externalboilerplate
+niuiic/quickfix.nvim
+12
+0
+created 2023-04-28 /
+updated 2024-11-01
+Neovim plugin providing extended functionality for quickfix.
+debuggingquickfix
+ravsii/nvim-dap-envfile
+12
+0
+created 2025-10-21 /
+updated 2025-11-03
+Support for envFile expanding for nvim-dap configurations
+debugging
+ravsii/timers.nvim
+12
+1
+created 2025-08-26 /
+updated 2025-10-13
+Simple yet customizable timer manager for Neovim
+utility
+SunnyTamang/neodoc.nvim
+12
+1
+created 2025-02-11 /
+updated 2025-06-26
+null
+lsp
+zongben/capsoff.nvim
+12
+0
+created 2024-05-23 /
+updated 2024-12-27
+Turns off CapsLock when you leaving insert mode.
+editing-support
+cunderw/nvim
+11
+0
+created 2022-08-18 /
+updated 2024-04-02
+null
+preconfigured-configuration
+heilgar/nochat.nvim
+11
+0
+created 2025-03-12 /
+updated 2025-03-13
+Effortless Natural Language Generation: Ollama, Anthropic (Calude), ChatGTP
+ai
+imranZERO/multiterm.nvim
+11
+0
+created 2025-07-21 /
+updated 2025-09-09
+Effortlessly manage multiple floating terminal windows.
+terminal-integration
+jaytyrrell13/static.nvim
+11
+0
+created 2023-08-04 /
+updated 2023-12-29
+Plugin for Neovim to enhance the experience of developing a site using a static site generator.
+code-runner
+karshPrime/only-tmux.nvim
+11
+0
+created 2024-04-14 /
+updated 2024-06-18
+have a keybind in nvim for :only that also works for tmux panes
+split-and-windowtmux
+rlychrisg/keepcursor.nvim
+11
+0
+created 2024-05-29 /
+updated 2024-08-23
+A collection of functions to control how the screen is positioned around the cursor.
+scrolling
+tanloong/interlaced.nvim
+11
+0
+created 2023-08-09 /
+updated 2025-07-21
+Neovim plugin for aligning bilingual parallel texts
+language
+y3owk1n/warp.nvim
+11
+0
+created 2025-07-24 /
+updated 2025-08-10
+⚡️ Warp is a lightweight project-local file list for Neovim — add, view, jump, reorder, and remove files, all from a floating window or a keymap away.
+marks
+ycdzj/win-mover.nvim
+11
+0
+created 2024-12-10 /
+updated 2025-01-10
+Neovim window mover that avoids moving side windows
+split-and-window
+2KAbhishek/utils.nvim
+10
+0
+created 2024-10-01 /
+updated 2025-07-27
+Powerful Utilities for Neovim Plugin Devs 🛠️🧰
+neovim-lua-development
+404pilo/aicommits.nvim
+10
+3
+created 2025-10-10 /
+updated 2025-10-18
+Generate conventional commit messages using AI, directly in Neovim
+git
+farias-hecdin/CSSVarViewer
+10
+1
+created 2024-05-02 /
+updated 2024-10-01
+📌 This plugin allows you to easily identify the value of a CSS variable from any other files.
+programming-languages-supportweb-development
+idanarye/nvim-buffls
+10
+1
+created 2022-11-18 /
+updated 2025-07-20
+Add LSP functionality to specific Neovim buffers
+lsp
+LucasTavaresA/simpleIndentGuides.nvim
+10
+0
+created 2022-11-07 /
+updated 2024-11-24
+Indentation guides using the builtin variables.
+formattingindent
+mohseenrm/marko.nvim
+10
+0
+created 2025-02-14 /
+updated 2025-03-24
+Behind the scene, project based mark management 🪝
+marks
+mrloop/telescope-git-branch.nvim
+10
+0
+created 2024-07-05 /
+updated 2024-07-08
+Find which files and preview what changes have been made on your git branch across multiple commits
+git
+niuiic/cp-image.nvim
+10
+0
+created 2023-01-05 /
+updated 2024-05-11
+Quickly insert image in neovim
+media
+pmouraguedes/neodarcula.nvim
+10
+0
+created 2025-02-19 /
+updated 2025-10-24
+A discrete color theme - based on Intellij's default dark theme - with support for transparency, dimming, LSP, treesitter and other plugins.
+colorschemetreesitter-colorschemes
+Saverio976/music.nvim
+10
+0
+created 2022-06-28 /
+updated 2024-02-07
+play music/video on neovim
+mediautility
+sontungexpt/vietnamese.nvim
+10
+1
+created 2025-06-14 /
+updated 2025-10-25
+IME giúp bạn gõ tiếng việt trực tiếp trong neovim một cách native
+language
+theKnightsOfRohan/hexer.nvim
+10
+0
+created 2024-12-13 /
+updated 2025-11-05
+A simple way to make working with different binary representations painless, fast, and efficient.
+utility
+yagiziskirik/AirSupport.nvim
+10
+0
+created 2023-01-03 /
+updated 2023-05-25
+A NeoVim addon which helps you to write your own shortcut reminders and forget them.
+utility
+Zeioth/distroupdate.nvim
+10
+0
+created 2024-01-23 /
+updated 2025-08-11
+Neovim plugin to update your current distro from its github remote
+utility
+zongben/proot.nvim
+10
+0
+created 2025-01-16 /
+updated 2025-10-15
+Lightweight project navigator
+project
+BibekBhusal0/nvim-shadcn
+9
+0
+created 2025-03-22 /
+updated 2025-10-30
+Neovim plugin to add shadcn UI component easily with telescope
+programming-languages-supportweb-development
+flashcodes-themayankjha/fkthemes.nvim
+9
+1
+created 2025-09-21 /
+updated 2025-11-14
+fkthemes.nvim is a highly customizable and intuitive theme manager plugin designed to bring a seamless theming experience to Neovim users. With Fkthemes.nvim, you can effortlessly switch between multiple themes, enable transparency in various UI components, and even create custom keybindings to cycle through your favorite themes
+colorschemecolorscheme-switchers
+kevinm6/kurayami.nvim
+9
+0
+created 2022-12-30 /
+updated 2025-11-01
+Dark only theme for Neovim with treesitter support
+colorschemetreesitter-colorschemes
+leblocks/hopcsharp.nvim
+9
+9
+created 2025-04-25 /
+updated 2025-11-08
+cached treesitter navigation on a big projects, an attempt to make navigation in large c# projects better
+programming-languages-support
+LucasTavaresA/SingleComment.nvim
+9
+1
+created 2023-01-08 /
+updated 2025-08-27
+Always single line, comment sensitive, indentation preserving commenting.
+editing-supportcomment
+LuxVim/nvim-luxterm
+9
+0
+created 2025-07-18 /
+updated 2025-08-22
+A floating-window terminal session manager, offering elegant multi-terminal organization, live previews, and intuitive navigation with modern UI design. Manage, switch, and customize multiple terminals effortlessly.
+terminal-integration
+Mauritz8/gitstatus.nvim
+9
+5
+created 2024-06-14 /
+updated 2025-11-14
+Interactive Git status window in Neovim
+git
+Mr-LLLLL/treesitter-outer
+9
+0
+created 2023-09-13 /
+updated 2024-06-10
+Jump outer node smartly
+motion
+nfrid/treesitter-utils
+9
+0
+created 2022-11-07 /
+updated 2024-06-13
+Treesitter methods to make my life less miserable
+neovim-lua-development
+niuiic/multiple-session.nvim
+9
+0
+created 2023-01-07 /
+updated 2024-05-25
+Session manager for neovim
+session
+onlyati/quadlet-lsp.nvim
+9
+0
+created 2025-08-01 /
+updated 2025-11-11
+Neovim plugin for Quadlet LSP
+programming-languages-support
+piersolenski/plugin-addict.nvim
+9
+0
+created 2025-08-15 /
+updated 2025-11-03
+For those who just can't help themselves
+plugin-manager
+ptdewey/monalisa-nvim
+9
+0
+created 2025-04-09 /
+updated 2025-08-20
+Mona Lisa inspired colorscheme for Neovim
+colorschemetreesitter-colorschemes
+Silletr/LazyDeveloperHelper
+9
+0
+created 2025-07-07 /
+updated 2025-11-16
+Too lazy for write "pip install -r requirements.txt", or "cargo add ...".. or maybe.. "luarocks install .." and writing it to requirements file? Thats plugin or you!
+dependency-management
+timseriakov/spamguard.nvim
+9
+0
+created 2025-04-21 /
+updated 2025-05-05
+null
+motion
+blob42/codegpt-ng.nvim
+8
+0
+created 2025-05-12 /
+updated 2025-11-08
+Minimalist command based AI plugin  to interact with LLM backends like Ollama and OpenAI with a powerful template system
+ai
+hat0uma/doxygen-previewer.nvim
+8
+1
+created 2023-06-13 /
+updated 2025-09-16
+A Neovim plugin for previewing doxygen documentation.
+utility
+jrychn/ModuleVim
+8
+0
+created 2021-05-23 /
+updated 2025-10-31
+A NeoVim configuration
+preconfigured-configuration
+kobbikobb/move-lines.nvim
+8
+1
+created 2024-12-28 /
+updated 2025-01-01
+Simple Neovim plugin to move selected lines up or down
+editing-support
+koenverburg/cmd-palette.nvim
+8
+0
+created 2022-05-17 /
+updated 2022-12-22
+A simple function to trigger other plugins, commands and custom functions
+utility
+ktunprasert/gui-font-resize.nvim
+8
+0
+created 2022-07-03 /
+updated 2025-03-28
+Plugin for Neovim to easily resize all guifont option including the fallbacks fonts
+utility
+mahyarmirrashed/search-and-replace.nvim
+8
+0
+created 2025-06-15 /
+updated 2025-07-04
+Search and replace functionality in Neovim.
+search
+sontungexpt/bim.nvim
+8
+1
+created 2025-06-29 /
+updated 2025-07-16
+A plugin that enhances insert-mode keymapping by showing typed keys in real time, without waiting for timeoutlen. It provides a responsive and intuitive insert-mode experience, ideal for complex input workflows such as ime.
+keybinding
+wsdjeg/picker.nvim
+8
+1
+created 2025-10-05 /
+updated 2025-11-16
+highly customizable and extensible Neovim fuzzy finder
+fuzzy-finder
+3ZsForInsomnia/code-companion-picker
+7
+1
+created 2025-09-19 /
+updated 2025-10-20
+Nice previews of your prompts!
+ai
+3ZsForInsomnia/revman.nvim
+7
+0
+created 2025-06-06 /
+updated 2025-11-15
+An easier way to track multiple PRs that you are reviewing
+gitgithub
+alyxshang/nuwa.nvim
+7
+0
+created 2025-08-31 /
+updated 2025-09-11
+A light Neovim package manager. :package: :swan:
+plugin-manager
+Beargruug/skipper.nvim
+7
+0
+created 2024-02-23 /
+updated 2025-08-26
+skip: Trough files like a pirate
+marks
+idanarye/nvim-channelot
+7
+2
+created 2022-11-02 /
+updated 2025-10-26
+Operate Neovim jobs from Lua coroutines
+terminal-integration
+julwrites/llm-nvim
+7
+7
+created 2025-04-14 /
+updated 2025-08-25
+Neovim plugin for llm CLI
+ai
+kuri-sun/yoda.nvim
+7
+0
+created 2025-10-07 /
+updated 2025-10-27
+Muted green palette for focused, balanced editing.
+colorschemetreesitter-colorschemes
+mkajsjo/windowcolumns.nvim
+7
+0
+created 2025-05-29 /
+updated 2025-06-07
+Neovim plugin for column-first window management.
+split-and-window
+paul-louyot/toggle-quotes.nvim
+7
+1
+created 2022-03-05 /
+updated 2024-11-29
+null
+formatting
+speelbarrow/spLauncher.nvim
+7
+0
+created 2024-04-04 /
+updated 2024-07-02
+A Neovim plugin for launching tasks, I guess.
+code-runner
+stephansama/fzf-nerdfont.nvim
+7
+2
+created 2025-10-06 /
+updated 2025-10-12
+Fzf Nerdfont picker
+icon
+wsdjeg/git.nvim
+7
+1
+created 2025-04-03 /
+updated 2025-11-07
+git.nvim is a plugin to use git command in neovim
+git
+wsdjeg/mru.nvim
+7
+1
+created 2025-02-19 /
+updated 2025-11-15
+MRU(Most Recently Used) Files for Neovim
+utility
+3ZsForInsomnia/token-count.nvim
+6
+0
+created 2025-08-08 /
+updated 2025-10-22
+Shows you the number of tokens in your current buffer for your configured AI model
+ai
+adigitoleo/overview.nvim
+6
+0
+created 2024-01-29 /
+updated 2024-05-03
+[MIRROR] View and navigate a table of contents for markup files
+pluginmarkdown-and-latexnavigation
+chuwy/ucm.nvim
+6
+2
+created 2023-07-31 /
+updated 2023-08-23
+A Neovim plugin helping to navigate in Unison codebase
+programming-languages-support
+elentok/togglr.nvim
+6
+0
+created 2013-10-14 /
+updated 2023-10-26
+Vim plugin that toggles values in the text
+pluginediting-supportutility
+farias-hecdin/CSSVarHighlight
+6
+0
+created 2024-04-20 /
+updated 2024-09-23
+📌 A plugin that will help you easily identify the colors defined in CSS variables
+programming-languages-supportweb-development
+m15a/nvim-srcerite
+6
+2
+created 2024-02-07 /
+updated 2025-01-17
+Neovim colorscheme inspired by Srcery
+colorschemetreesitter-colorschemes
+niuiic/omega.nvim
+6
+0
+created 2024-10-10 /
+updated 2025-03-13
+Neovim lua utils
+neovim-lua-development
+niuiic/task.nvim
+6
+0
+created 2024-05-21 /
+updated 2024-10-31
+Task manager for neovim.
+code-runner
+ok97465/ipybridge.nvim
+6
+3
+created 2021-12-28 /
+updated 2025-11-16
+Neovim plugin that launches a Jupyter/IPython console in a split to run files, lines, and Spyder‑IDE‑style runcells, with a ZMQ‑powered variable explorer and data viewer.
+code-runner
+tashikomaaa/neomongo.nvim
+6
+0
+created 2025-10-15 /
+updated 2025-11-03
+Manage your MongoDB databases directly from Neovim — connect, query, and explore data without leaving your editor.
+database
+wsdjeg/ctags.nvim
+6
+0
+created 2025-03-23 /
+updated 2025-11-16
+ctags integration for neovim
+utility
+zkucekovic/tdd.nvim
+6
+0
+created 2025-04-29 /
+updated 2025-11-05
+A simple Neovim plugin for easier Test Driven Development in PHP.
+test
+Axot017/multiterm.nvim
+5
+0
+created 2024-12-27 /
+updated 2025-04-29
+A lightweight Neovim plugin for managing multiple terminal instances with key bindings.
+terminal-integration
+BrunoCiccarino/gardenal
+5
+0
+created 2024-08-09 /
+updated 2024-10-31
+A plugin for vim and neovim that allows you to define keyboard shortcuts for switching between themes.
+colorschemecolorscheme-switchers
+csessh/aoc.nvim
+5
+1
+created 2024-12-05 /
+updated 2025-08-13
+Neovim's Christmas Elf who fetches puzzle input
+game
+doodleEsc/translator.nvim
+5
+0
+created 2025-03-26 /
+updated 2025-09-01
+translator powered by LLm
+language
+elentok/scriptify.nvim
+5
+0
+created 2023-07-09 /
+updated 2024-06-25
+Creates scripts files by adding shebang and making them executable
+pluginutility
+koenverburg/minimal-tabline.nvim
+5
+0
+created 2022-01-28 /
+updated 2022-12-22
+A minimal tabline, that's it
+tabline
+Kohei-Wada/yadm-git.nvim
+5
+0
+created 2025-06-01 /
+updated 2025-11-01
+Lightweight Neovim plugin for managing yadm‑tracked dotfiles
+git
+ntk148v/slack.nvim
+5
+1
+created 2023-04-20 /
+updated 2025-06-12
+A colorscheme ported from Slack colorscheme
+colorschemetreesitter-colorschemes
+pewpewnor/pilot.nvim
+5
+0
+created 2025-03-20 /
+updated 2025-08-12
+✈️ Run your projects and files quickly with placeholder support, and configure how to run them on the fly!
+code-runner
+Who5673/who5673-nasm
+5
+1
+created 2025-07-10 /
+updated 2025-10-31
+This is a plugin for programming NASM language if you are using LazyVim.
+programming-languages-supportassembly
+y3owk1n/base16-pro-max.nvim
+5
+0
+created 2025-09-10 /
+updated 2025-09-18
+Base16 for modern Neovim — not just colors.
+colorschemetreesitter-colorschemes
+3ZsForInsomnia/vs-code-companion
+4
+2
+created 2025-08-16 /
+updated 2025-10-22
+A CodeCompanion extension for using VS Code Copilot prompts and Chat Mode prompts
+ai
+azratul/expose-localhost.nvim
+4
+0
+created 2025-03-28 /
+updated 2025-03-28
+Expose your localhost to the internet from inside Neovim (for the truly lazy among us)
+programming-languages-supportweb-development
+comatory/gh-co.nvim
+4
+0
+created 2022-12-14 /
+updated 2025-08-08
+GIthub CODEOWNERS plugin for Neovim
+gitgithub
+happyeric77/joplin.nvim
+4
+0
+created 2025-09-07 /
+updated 2025-09-07
+null
+note-taking
+hiberabyss/bzlops.vim
+4
+0
+created 2023-12-12 /
+updated 2023-12-21
+null
+editing-support
+iquzart/toggleword.nvim
+4
+0
+created 2025-07-14 /
+updated 2025-07-25
+Smart word toggling under the cursor for Neovim
+utility
+LucasTavaresA/headers.nvim
+4
+2
+created 2024-11-27 /
+updated 2025-08-30
+Zero-config header/footer warnings.
+project
+mong8se/buffish.nvim
+4
+0
+created 2022-06-13 /
+updated 2025-10-13
+A buffer switcher in the spirit of dirvish or vinegar.
+utility
+nishu-murmu/ThemeSwitch.nvim
+4
+0
+created 2025-06-26 /
+updated 2025-06-26
+🎨 Light weight colorscheme switcher for neovim.
+colorschemecolorscheme-switchers
+tttol/md-outline.nvim
+4
+2
+created 2025-10-30 /
+updated 2025-11-10
+This is a NeoVim plugin that displays the outline of markdown file neovim
+programming-languages-supportmarkdown-and-latex
+Yu-Leo/cmp-go-pkgs
+4
+0
+created 2025-03-01 /
+updated 2025-03-04
+nvim-cmp source providing the names of Go packages to import
+programming-languages-supportgolang
+Yu-Leo/gosigns.nvim
+4
+0
+created 2025-02-23 /
+updated 2025-03-08
+Neovim plugin that visualizes some Go hints
+programming-languages-supportgolang
+bennypowers/svgo.nvim
+3
+0
+created 2023-06-20 /
+updated 2023-11-17
+Optimize SVGs in Neovim
+formatting
+BibekBhusal0/bufstack.nvim
+3
+0
+created 2025-03-18 /
+updated 2025-04-04
+Track Recently visited and closed buffers
+utility
+cd-4/git-needy.nvim
+3
+0
+created 2025-04-11 /
+updated 2025-04-14
+A neovim plugin to keep track of GitHub pending workflow runs
+gitgithub
+cxwx/lazyUrlUpdate.nvim
+3
+0
+created 2024-12-14 /
+updated 2025-04-30
+a neovim plug for easy update plugins using lazy.nvim
+utility
+jkeresman01/tmux-switch.nvim
+3
+1
+created 2024-07-19 /
+updated 2025-10-09
+Switch between multiple tmux sessions right from Neovim.
+split-and-windowtmux
+mahyarmirrashed/famous-quotes.nvim
+3
+0
+created 2025-05-06 /
+updated 2025-07-01
+Famous quotes from history, as a Neovim plugin.
+utility
+millerjason/neovimacs.nvim
+3
+1
+created 2024-08-09 /
+updated 2025-01-18
+Vimacs for the Neovim era.
+motion
+njayman/season.nvim
+3
+0
+created 2024-10-13 /
+updated 2025-11-03
+A lightweight Neovim plugin to manage session based on current working directory
+session
+Penaz91/MiniDYM
+3
+0
+created 2022-01-17 /
+updated 2025-08-05
+A small Lua "Did you mean?" plugin for NeoVim
+utility
+salorak/libtmux.nvim
+3
+0
+created 2025-10-29 /
+updated 2025-11-07
+null
+split-and-windowtmux
+TheLazyCat00/simple-format
+3
+0
+created 2025-03-23 /
+updated 2025-05-20
+Plugin for formatting with custom rules
+formatting
+3ZsForInsomnia/pacer.nvim
+2
+0
+created 2025-04-27 /
+updated 2025-10-20
+A reading pacer for Neovim
+color
+TimotheeSai/git-sessions.nvim
+2
+0
+created 2022-11-18 /
+updated 2023-02-01
+Use nvim sessions with git branch
+sessiongit
+ymich9963/mdnotes.nvim
+2
+0
+created 2025-10-26 /
+updated 2025-11-16
+Simple and improved Markdown note taking.
+note-taking
+neur1n/noline.nvim
+1
+0
+created 2022-03-16 /
+updated 2025-07-11
+No constraints, no options, noline.
+bars-and-lines
+TheLazyCat00/replace-nvim
+1
+0
+created 2025-04-24 /
+updated 2025-05-07
+Neovim plugin for replacing parts of code.
+editing-support

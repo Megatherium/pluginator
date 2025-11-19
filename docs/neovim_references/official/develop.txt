@@ -1,0 +1,12 @@
+Develop - Neovim docs
+Develop
+Nvim :help pages, generated
+from source
+using the tree-sitter-vimdoc parser.
+Document moved to: dev
+Document moved
+Document moved to: dev
+Main
+Commands index
+Quick reference
+Document moved

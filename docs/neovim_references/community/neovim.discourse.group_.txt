@@ -1,0 +1,157 @@
+Neovim Discourse
+Topic
+Replies
+Views
+Activity
+Use https://github.com/neovim/neovim/discussions
+Neovim
+This domain is not owned by a Neovim core team member, and is not monitored by Neovim core team.
+We recommend using github discussions instead:
+2
+1417
+August 12, 2024
+Welcome to the Neovim Discourse
+0
+3159
+February 25, 2021
+A lot of spam is being posted
+Meta
+5
+131
+September 8, 2025
+Live / Hot Reloading of unsaved buffer NVim Code running for lua python etc
+Neovim
+0
+32
+August 15, 2025
+Nvim grep dap scopes
+Neovim
+1
+19
+August 10, 2025
+What is the current and future state of AI integration in Neovim?
+Neovim
+4
+3421
+July 22, 2025
+Disable lsp in diff
+Language Server Protocol (LSP)
+3
+1626
+July 18, 2025
+LuaSnip and Languages
+Plugins
+0
+20
+July 17, 2025
+Press any key to continue …
+Neovim
+1
+70
+July 14, 2025
+How to set theme from .vim to nvim in lua config
+0
+17
+July 5, 2025
+SOLVED: Vue LSP Attaches but No Features Working (Tried Everything)
+Language Server Protocol (LSP)
+2
+626
+July 5, 2025
+VS Code-like remote development over SSH
+Neovim
+3
+12165
+July 4, 2025
+Motivation for asymmetry in movement bindings
+Neovim
+0
+20
+July 2, 2025
+Thank you Neovim ❤️
+0
+28
+July 1, 2025
+How to set Leader key in Lua?
+Lua
+7
+39379
+July 1, 2025
+Should user-set options like shiftwidth & tabstop be overriden by built-in "recommended styles"?
+Neovim
+3
+99
+June 29, 2025
+The 300 line init.lua challenge
+Neovim
+16
+14382
+June 26, 2025
+Checkhealth throwing unneccessary error on missing lazy-rocks/hererocks
+Neovim
+luarocks
+3
+8491
+June 25, 2025
+LSP not starting?
+Language Server Protocol (LSP)
+2
+103
+June 24, 2025
+How to suppress warning: undefined global `vim`?
+Lua
+16
+39591
+June 21, 2025
+Configuring python-lsp for linting and everything
+Language Server Protocol (LSP)
+0
+449
+June 16, 2025
+Clangd error: trying to get AST for non-added document
+Language Server Protocol (LSP)
+5
+2994
+June 15, 2025
+Codegpt-ng.nvim: a minimalist command based LLM plugin for Ollama and OpenAI with a powerful template system
+Plugins
+0
+59
+June 13, 2025
+neovim-cpp-runner - Compile/Run C++ with F5 and I/O support
+Plugins
+gui
+1
+44
+June 13, 2025
+Hello neovim world
+Neovim
+0
+25
+June 12, 2025
+Brew install --HEAD neovim failing for some time on macOS
+Neovim
+0
+36
+June 11, 2025
+How do I copy snacks.nvim messages to clipboard?
+Plugins
+3
+96
+June 9, 2025
+LSP format request on save woes…
+Language Server Protocol (LSP)
+1
+143
+June 9, 2025
+LSP for Typst (tinymist) configuration woes
+Language Server Protocol (LSP)
+1
+248
+June 5, 2025
+How can I pipe from shell to a scratch buffer (without file)?
+Neovim
+3
+652
+June 3, 2025
+next page →

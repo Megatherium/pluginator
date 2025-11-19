@@ -1,0 +1,43 @@
+{
+  "official": [
+    "https://neovim.io/doc/user/api.html",
+    "https://neovim.io/doc/user/develop.html",
+    "https://neovim.io/doc/user/plugins.html",
+    "https://neovim.io/doc/user/lua.html",
+    "https://neovim.io/doc/user/vimscript.html",
+    "https://neovim.io/doc/user/",
+    "https://neovim.io/doc/user/config.html",
+    "https://neovim.io/doc/user/autocmd.html",
+    "https://neovim.io/doc/user/map.html"
+  ],
+  "best-practices": [
+    "https://github.com/lumen-oss/nvim-best-practices",
+    "https://github.com/greggh/neovim-plugin-template",
+    "https://github.com/rockerBOO/awesome-neovim",
+    "https://miguelcrespo.co/posts/how-to-write-a-neovim-plugin-in-lua/",
+    "https://alpha2phi.medium.com/writing-neovim-plugins-a-beginner-guide-part-i-e169d5fd1a58",
+    "https://www.linode.com/docs/guides/write-a-neovim-plugin-with-lua/",
+    "https://dev.to/iamgoncaloalves/how-i-developed-my-first-neovim-plugin-a-step-by-step-guide-1lcb"
+  ],
+  "testing": [
+    "https://github.com/nvim-lua/plenary.nvim",
+    "https://lunarmodules.github.io/busted/",
+    "https://github.com/kampfkarren/selene",
+    "https://github.com/JohnnyMorganz/StyLua"
+  ],
+  "distribution": [
+    "https://github.com/wbthomason/packer.nvim",
+    "https://github.com/folke/lazy.nvim",
+    "https://github.com/junegunn/vim-plug",
+    "https://luarocks.org/",
+    "https://neovimcraft.com/"
+  ],
+  "community": [
+    "https://www.reddit.com/r/neovim/",
+    "https://neovim.discourse.group/",
+    "https://poltora.dev/neovim-for-developers/",
+    "https://alpha2phi.medium.com/learn-neovim-the-practical-way-8818fcf483f",
+    "https://vonheikemen.github.io/devlog/tools/neovim-plugins-to-get-started/",
+    "https://github.com/luarocks/lua-style-guide"
+  ]
+}
